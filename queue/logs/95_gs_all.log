@@ -1,0 +1,822 @@
+== 1. GeneralSparse synthetic grid, N=8 first (the paper's main N), then 32, then 16
+25 invocations, 525 already done
+[1/25] gs|iid|4096x4096|50|N8
+   generation: 530 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=166.91 p10_us=165.79 p90_us=167.94 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=165.18 p10_us=164.86 p90_us=166.62 sm_mhz=600 max_rel_err=4.79e-02
+   COLD median_us=164.86 p10_us=163.14 p90_us=165.89 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=71.97 p10_us=70.88 p90_us=73.44 sm_mhz=2535 max_rel_err=inf
+   FAILED rc=1: arse_llm/research/baselines/generalsparse/GeneralSparse/data_source/912192953
+format_bytes=33612102
+COLD median_us=164.86 p10_us=163.14 p90_us=165.89 sm_mhz=2535 max_rel_err=4.79e-02
+   cold check failed (max_rel_err 4.79e-02); trying the next candidate
+candidate (warm, self-timed): 59.75 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/71452855
+format_bytes=35148180
+COLD median_us=71.97 p10_us=70.88 p90_us=73.44 sm_mhz=2535 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[2/25] gs|iid|4096x4096|60|N8
+   generation: 439 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=130.05 p10_us=129.02 p90_us=131.07 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=60: cold 130.05 us (warm self-timed 45.26), 12.83 b/w, err 0.0e+00
+[3/25] gs|iid|4096x4096|70|N8
+   generation: 359 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=100.51 p10_us=100.35 p90_us=101.50 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 100.51 us (warm self-timed 36.80), 9.63 b/w, err 0.0e+00
+[4/25] gs|iid|4096x4096|80|N8
+   generation: 274 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=68.61 p10_us=67.58 p90_us=69.02 sm_mhz=600 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=80: cold 68.61 us (warm self-timed 26.38), 6.43 b/w, err 0.0e+00
+[5/25] gs|iid|4096x4096|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=34.82 p10_us=33.79 p90_us=35.46 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 34.82 us (warm self-timed 17.66), 3.23 b/w, err 0.0e+00
+[6/25] gs|iid|11008x4096|50|N8
+   generation: 1273 s, 29 candidate programs, 29 ran; rc=0
+   cold run: CUDA error
+   cold run: CUDA error
+   COLD median_us=173.12 p10_us=172.03 p90_us=174.85 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=186.50 p10_us=186.30 p90_us=187.39 sm_mhz=525 max_rel_err=4.58e-04
+   generalsparse M=11008 K=4096 N=8 sp=50: cold 186.50 us (warm self-timed 175.38), 16.01 b/w, err 4.6e-04
+[7/25] gs|iid|11008x4096|60|N8
+   generation: 1031 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=287.74 p10_us=285.89 p90_us=288.77 sm_mhz=540 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=8 sp=60: cold 287.74 us (warm self-timed 78.78), 12.84 b/w, err 0.0e+00
+[8/25] gs|iid|11008x4096|70|N8
+   generation: 796 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=176.13 p10_us=175.10 p90_us=177.86 sm_mhz=450 max_rel_err=inf
+   COLD median_us=212.99 p10_us=211.97 p90_us=214.02 sm_mhz=465 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=8 sp=70: cold 212.99 us (warm self-timed 43.45), 9.64 b/w, err 0.0e+00
+[9/25] gs|iid|11008x4096|80|N8
+   generation: 572 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=135.17 p10_us=134.11 p90_us=136.19 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=8 sp=80: cold 135.17 us (warm self-timed 32.51), 6.44 b/w, err 0.0e+00
+[10/25] gs|iid|11008x4096|90|N8
+   generation: 344 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=57.31 p10_us=56.32 p90_us=57.34 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=8 sp=90: cold 57.31 us (warm self-timed 21.21), 3.24 b/w, err 0.0e+00
+[11/25] gs|iid|4096x11008|50|N8
+   generation: 1303 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=187.39 p10_us=186.40 p90_us=188.51 sm_mhz=525 max_rel_err=5.27e-04
+   generalsparse M=4096 K=11008 N=8 sp=50: cold 187.39 us (warm self-timed 177.28), 16.00 b/w, err 5.3e-04
+[12/25] gs|iid|4096x11008|60|N8
+   generation: 1056 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=158.40 p10_us=157.70 p90_us=159.07 sm_mhz=450 max_rel_err=6.55e-04
+   generalsparse M=4096 K=11008 N=8 sp=60: cold 158.40 us (warm self-timed 145.51), 12.80 b/w, err 6.6e-04
+[13/25] gs|iid|4096x11008|70|N8
+   generation: 812 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=274.72 p10_us=273.41 p90_us=276.48 sm_mhz=525 max_rel_err=4.10e-01
+   COLD median_us=277.79 p10_us=276.48 p90_us=279.55 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=285.28 p10_us=284.48 p90_us=286.72 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=337.92 p10_us=336.90 p90_us=339.97 sm_mhz=615 max_rel_err=4.10e-01
+   FAILED rc=1: ch/baselines/generalsparse/GeneralSparse/data_source/1109134662
+format_bytes=54196806
+COLD median_us=285.28 p10_us=284.48 p90_us=286.72 sm_mhz=2535 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+candidate (warm, self-timed): 116.87 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/938597783
+format_bytes=54196806
+COLD median_us=337.92 p10_us=336.90 p90_us=339.97 sm_mhz=615 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[14/25] gs|iid|4096x11008|80|N8
+   generation: 578 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=178.46 p10_us=178.02 p90_us=180.22 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=191.49 p10_us=190.46 p90_us=192.51 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=189.54 p10_us=188.61 p90_us=191.49 sm_mhz=540 max_rel_err=1.29e-01
+   COLD median_us=227.33 p10_us=226.30 p90_us=229.06 sm_mhz=2535 max_rel_err=1.29e-01
+   FAILED rc=1: rch/baselines/generalsparse/GeneralSparse/data_source/599585221
+format_bytes=36160358
+COLD median_us=189.54 p10_us=188.61 p90_us=191.49 sm_mhz=540 max_rel_err=1.29e-01
+   cold check failed (max_rel_err 1.29e-01); trying the next candidate
+candidate (warm, self-timed): 81.33 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1277311642
+format_bytes=36160358
+COLD median_us=227.33 p10_us=226.30 p90_us=229.06 sm_mhz=2535 max_rel_err=1.29e-01
+   cold check failed (max_rel_err 1.29e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[15/25] gs|iid|4096x11008|90|N8
+   generation: 341 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=88.74 p10_us=88.06 p90_us=89.09 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=11008 N=8 sp=90: cold 88.74 us (warm self-timed 35.72), 3.21 b/w, err 0.0e+00
+[16/25] gs|iid|16384x4096|50|N8
+   generation: 1844 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=247.81 p10_us=245.76 p90_us=248.83 sm_mhz=210 max_rel_err=inf
+   COLD median_us=274.24 p10_us=273.41 p90_us=274.43 sm_mhz=2535 max_rel_err=4.60e-04
+   generalsparse M=16384 K=4096 N=8 sp=50: cold 274.24 us (warm self-timed 255.53), 16.01 b/w, err 4.6e-04
+[17/25] gs|iid|16384x4096|60|N8
+   generation: 1489 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=224.48 p10_us=224.26 p90_us=225.28 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=8 sp=60: cold 224.48 us (warm self-timed 211.31), 12.81 b/w, err 0.0e+00
+[18/25] gs|iid|16384x4096|70|N8
+   generation: 1156 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=178.18 p10_us=177.15 p90_us=178.18 sm_mhz=540 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=8 sp=70: cold 178.18 us (warm self-timed 166.60), 9.61 b/w, err 0.0e+00
+[19/25] gs|iid|16384x4096|80|N8
+   generation: 800 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=204.80 p10_us=203.78 p90_us=205.98 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=8 sp=80: cold 204.80 us (warm self-timed 36.81), 6.44 b/w, err 0.0e+00
+[20/25] gs|iid|16384x4096|90|N8
+   generation: 463 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=91.14 p10_us=91.14 p90_us=92.16 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=8 sp=90: cold 91.14 us (warm self-timed 24.25), 3.24 b/w, err 0.0e+00
+[21/25] gs|iid|4096x16384|50|N8
+   generation: 1905 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=276.29 p10_us=274.43 p90_us=277.50 sm_mhz=2535 max_rel_err=8.29e-04
+   generalsparse M=4096 K=16384 N=8 sp=50: cold 276.29 us (warm self-timed 261.22), 16.00 b/w, err 8.3e-04
+[22/25] gs|iid|4096x16384|60|N8
+   generation: 1540 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=231.42 p10_us=230.40 p90_us=233.47 sm_mhz=390 max_rel_err=4.40e-04
+   generalsparse M=4096 K=16384 N=8 sp=60: cold 231.42 us (warm self-timed 219.89), 12.80 b/w, err 4.4e-04
+[23/25] gs|iid|4096x16384|70|N8
+   generation: 1188 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=186.37 p10_us=185.31 p90_us=187.39 sm_mhz=315 max_rel_err=5.84e-04
+   generalsparse M=4096 K=16384 N=8 sp=70: cold 186.37 us (warm self-timed 173.90), 9.60 b/w, err 5.8e-04
+[24/25] gs|iid|4096x16384|80|N8
+   generation: 809 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=270.05 p10_us=268.48 p90_us=271.36 sm_mhz=525 max_rel_err=4.10e-01
+   COLD median_us=277.50 p10_us=275.46 p90_us=279.55 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=286.69 p10_us=284.67 p90_us=287.74 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=340.99 p10_us=339.84 p90_us=343.04 sm_mhz=570 max_rel_err=4.10e-01
+   FAILED rc=1: ch/baselines/generalsparse/GeneralSparse/data_source/230239617
+format_bytes=53777542
+COLD median_us=286.69 p10_us=284.67 p90_us=287.74 sm_mhz=2535 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+candidate (warm, self-timed): 117.63 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1134361999
+format_bytes=53777542
+COLD median_us=340.99 p10_us=339.84 p90_us=343.04 sm_mhz=570 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[25/25] gs|iid|4096x16384|90|N8
+   generation: 455 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=131.07 p10_us=130.05 p90_us=132.10 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=16384 N=8 sp=90: cold 131.07 us (warm self-timed 48.54), 3.21 b/w, err 0.0e+00
+new-baselines sweep done
+== 2. GeneralSparse on real masks, N=8: block 16 of both models at wanda 70% (all matrices), 4096x4096 at 50/90%, llama sparsegpt 50%
+13 invocations, 546 already done
+[1/13] gs|llama2-7b-nm50,layer16_q_proj,wanda|70|N8
+   generation: 359 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=95.62 p10_us=95.20 p90_us=96.26 sm_mhz=480 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 95.62 us (warm self-timed 31.77), 9.52 b/w, err 0.0e+00
+[2/13] gs|llama2-7b-nm50,layer16_k_proj,wanda|70|N8
+   generation: 355 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=97.28 p10_us=96.32 p90_us=98.30 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 97.28 us (warm self-timed 33.98), 9.44 b/w, err 0.0e+00
+[3/13] gs|llama2-7b-nm50,layer16_v_proj,wanda|70|N8
+   generation: 362 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=84.99 p10_us=83.97 p90_us=86.02 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 84.99 us (warm self-timed 31.58), 9.64 b/w, err 0.0e+00
+[4/13] gs|llama2-7b-nm50,layer16_o_proj,wanda|70|N8
+   generation: 360 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=82.94 p10_us=81.92 p90_us=83.55 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 82.94 us (warm self-timed 31.06), 9.64 b/w, err 0.0e+00
+[5/13] gs|llama2-7b-nm50,layer16_gate_proj,wanda|70|N8
+   generation: 800 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=208.03 p10_us=205.82 p90_us=210.94 sm_mhz=420 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=8 sp=70: cold 208.03 us (warm self-timed 40.92), 9.64 b/w, err 0.0e+00
+[6/13] gs|llama2-7b-nm50,layer16_up_proj,wanda|70|N8
+   generation: 798 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=204.80 p10_us=203.78 p90_us=206.72 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=8 sp=70: cold 204.80 us (warm self-timed 40.82), 9.64 b/w, err 0.0e+00
+[7/13] gs|llama2-7b-nm50,layer16_down_proj,wanda|70|N8
+   generation: 808 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=249.86 p10_us=247.81 p90_us=253.95 sm_mhz=480 max_rel_err=3.80e-01
+   COLD median_us=280.45 p10_us=278.53 p90_us=282.62 sm_mhz=555 max_rel_err=3.80e-01
+   COLD median_us=275.46 p10_us=274.43 p90_us=277.15 sm_mhz=2535 max_rel_err=3.80e-01
+   COLD median_us=326.30 p10_us=325.34 p90_us=327.68 sm_mhz=555 max_rel_err=3.80e-01
+   FAILED rc=1: rch/baselines/generalsparse/GeneralSparse/data_source/370300825
+format_bytes=54144438
+COLD median_us=275.46 p10_us=274.43 p90_us=277.15 sm_mhz=2535 max_rel_err=3.80e-01
+   cold check failed (max_rel_err 3.80e-01); trying the next candidate
+candidate (warm, self-timed): 114.07 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/460610777
+format_bytes=54144518
+COLD median_us=326.30 p10_us=325.34 p90_us=327.68 sm_mhz=555 max_rel_err=3.80e-01
+   cold check failed (max_rel_err 3.80e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[8/13] gs|opt-6.7b,layer16_k_proj,wanda|70|N8
+   generation: 362 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=75.78 p10_us=75.78 p90_us=76.80 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 75.78 us (warm self-timed 31.18), 9.64 b/w, err 0.0e+00
+[9/13] gs|opt-6.7b,layer16_v_proj,wanda|70|N8
+   generation: 362 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=75.78 p10_us=75.78 p90_us=76.80 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 75.78 us (warm self-timed 30.74), 9.64 b/w, err 0.0e+00
+[10/13] gs|opt-6.7b,layer16_q_proj,wanda|70|N8
+   generation: 360 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=76.58 p10_us=75.78 p90_us=76.80 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 76.58 us (warm self-timed 31.53), 9.64 b/w, err 0.0e+00
+[11/13] gs|opt-6.7b,layer16_out_proj,wanda|70|N8
+   generation: 362 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=75.78 p10_us=75.46 p90_us=76.42 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 75.78 us (warm self-timed 30.92), 9.64 b/w, err 0.0e+00
+[12/13] gs|opt-6.7b,layer16_fc1,wanda|70|N8
+   generation: 1157 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=172.03 p10_us=171.07 p90_us=172.74 sm_mhz=345 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=8 sp=70: cold 172.03 us (warm self-timed 160.05), 9.61 b/w, err 0.0e+00
+[13/13] gs|opt-6.7b,layer16_fc2,wanda|70|N8
+   generation: 1181 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=179.26 p10_us=178.18 p90_us=180.22 sm_mhz=2535 max_rel_err=6.10e-04
+   generalsparse M=4096 K=16384 N=8 sp=70: cold 179.26 us (warm self-timed 168.40), 9.60 b/w, err 6.1e-04
+new-baselines sweep done
+16 invocations, 558 already done
+[1/16] gs|llama2-7b-nm50,layer16_q_proj,wanda|50|N8
+   generation: 480 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=162.82 p10_us=161.79 p90_us=163.84 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 162.82 us (warm self-timed 50.53), 14.42 b/w, err 0.0e+00
+[2/16] gs|llama2-7b-nm50,layer16_q_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=36.86 p10_us=36.22 p90_us=37.06 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 36.86 us (warm self-timed 16.59), 3.27 b/w, err 0.0e+00
+[3/16] gs|llama2-7b-nm50,layer16_k_proj,wanda|50|N8
+   generation: 474 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=160.77 p10_us=159.74 p90_us=161.79 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 160.77 us (warm self-timed 50.01), 14.22 b/w, err 0.0e+00
+[4/16] gs|llama2-7b-nm50,layer16_k_proj,wanda|90|N8
+   generation: 192 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=38.91 p10_us=37.89 p90_us=39.94 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 38.91 us (warm self-timed 16.55), 3.26 b/w, err 0.0e+00
+[5/16] gs|llama2-7b-nm50,layer16_v_proj,wanda|50|N8
+   generation: 513 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=104.61 p10_us=103.65 p90_us=106.50 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=167.94 p10_us=166.91 p90_us=168.96 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 167.94 us (warm self-timed 52.06), 15.53 b/w, err 0.0e+00
+[6/16] gs|llama2-7b-nm50,layer16_v_proj,wanda|90|N8
+   generation: 192 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=31.74 p10_us=31.68 p90_us=31.94 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 31.74 us (warm self-timed 16.54), 3.27 b/w, err 0.0e+00
+[7/16] gs|llama2-7b-nm50,layer16_o_proj,wanda|50|N8
+   generation: 520 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=172.03 p10_us=171.01 p90_us=173.06 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 172.03 us (warm self-timed 53.16), 15.90 b/w, err 0.0e+00
+[8/16] gs|llama2-7b-nm50,layer16_o_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=32.77 p10_us=32.45 p90_us=32.90 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 32.77 us (warm self-timed 16.35), 3.27 b/w, err 0.0e+00
+[9/16] gs|opt-6.7b,layer16_k_proj,wanda|50|N8
+   generation: 517 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=153.41 p10_us=152.58 p90_us=154.62 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 153.41 us (warm self-timed 46.27), 16.02 b/w, err 0.0e+00
+[10/16] gs|opt-6.7b,layer16_k_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=31.74 p10_us=30.88 p90_us=31.74 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 31.74 us (warm self-timed 16.48), 3.27 b/w, err 0.0e+00
+[11/16] gs|opt-6.7b,layer16_v_proj,wanda|50|N8
+   generation: 519 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=153.47 p10_us=151.55 p90_us=154.94 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 153.47 us (warm self-timed 47.14), 16.02 b/w, err 0.0e+00
+[12/16] gs|opt-6.7b,layer16_v_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=31.74 p10_us=31.07 p90_us=31.84 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 31.74 us (warm self-timed 16.51), 3.27 b/w, err 0.0e+00
+[13/16] gs|opt-6.7b,layer16_q_proj,wanda|50|N8
+   generation: 518 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=152.58 p10_us=150.88 p90_us=154.34 sm_mhz=540 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 152.58 us (warm self-timed 46.46), 16.02 b/w, err 0.0e+00
+[14/16] gs|opt-6.7b,layer16_q_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=31.74 p10_us=31.01 p90_us=31.94 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 31.74 us (warm self-timed 16.49), 3.27 b/w, err 0.0e+00
+[15/16] gs|opt-6.7b,layer16_out_proj,wanda|50|N8
+   generation: 518 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=152.58 p10_us=151.55 p90_us=153.60 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 152.58 us (warm self-timed 46.34), 16.02 b/w, err 0.0e+00
+[16/16] gs|opt-6.7b,layer16_out_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=32.54 p10_us=31.74 p90_us=32.77 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 32.54 us (warm self-timed 16.30), 3.27 b/w, err 0.0e+00
+new-baselines sweep done
+7 invocations, 574 already done
+[1/7] gs|llama2-7b-nm50,layer16_q_proj,sparsegpt_retrained|50|N8
+   generation: 531 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=72.70 p10_us=71.90 p90_us=73.73 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=74.75 p10_us=73.73 p90_us=75.78 sm_mhz=2535 max_rel_err=3.14e-04
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.75 us (warm self-timed 66.87), 16.01 b/w, err 3.1e-04
+[2/7] gs|llama2-7b-nm50,layer16_k_proj,sparsegpt_retrained|50|N8
+   generation: 531 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=105.47 p10_us=104.45 p90_us=106.50 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=73.44 p10_us=72.03 p90_us=73.73 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=74.75 p10_us=74.46 p90_us=75.81 sm_mhz=2535 max_rel_err=3.35e-04
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.75 us (warm self-timed 67.32), 16.01 b/w, err 3.4e-04
+[3/7] gs|llama2-7b-nm50,layer16_v_proj,sparsegpt_retrained|50|N8
+   generation: 529 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=72.54 p10_us=71.58 p90_us=73.73 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=176.90 p10_us=175.30 p90_us=179.20 sm_mhz=2535 max_rel_err=1.64e-01
+   COLD median_us=185.34 p10_us=184.32 p90_us=187.39 sm_mhz=2535 max_rel_err=1.64e-01
+   COLD median_us=181.25 p10_us=180.10 p90_us=182.27 sm_mhz=2535 max_rel_err=1.64e-01
+   FAILED rc=1: ch/baselines/generalsparse/GeneralSparse/data_source/396585812
+format_bytes=33644806
+COLD median_us=185.34 p10_us=184.32 p90_us=187.39 sm_mhz=2535 max_rel_err=1.64e-01
+   cold check failed (max_rel_err 1.64e-01); trying the next candidate
+candidate (warm, self-timed): 65.42 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1962871492
+format_bytes=33612054
+COLD median_us=181.25 p10_us=180.10 p90_us=182.27 sm_mhz=2535 max_rel_err=1.64e-01
+   cold check failed (max_rel_err 1.64e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[4/7] gs|llama2-7b-nm50,layer16_o_proj,sparsegpt_retrained|50|N8
+   generation: 532 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=72.42 p10_us=71.68 p90_us=72.96 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=74.75 p10_us=74.75 p90_us=75.78 sm_mhz=585 max_rel_err=3.03e-04
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.75 us (warm self-timed 67.35), 16.01 b/w, err 3.0e-04
+[5/7] gs|llama2-7b-nm50,layer16_gate_proj,sparsegpt_retrained|50|N8
+   generation: 1279 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=174.08 p10_us=173.06 p90_us=175.10 sm_mhz=405 max_rel_err=inf
+   COLD median_us=183.07 p10_us=182.27 p90_us=183.55 sm_mhz=495 max_rel_err=3.04e-04
+   generalsparse M=11008 K=4096 N=8 sp=50: cold 183.07 us (warm self-timed 172.47), 16.01 b/w, err 3.0e-04
+[6/7] gs|llama2-7b-nm50,layer16_up_proj,sparsegpt_retrained|50|N8
+   generation: 1278 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=174.08 p10_us=173.06 p90_us=175.10 sm_mhz=300 max_rel_err=inf
+   COLD median_us=183.10 p10_us=182.27 p90_us=184.06 sm_mhz=630 max_rel_err=3.95e-04
+   generalsparse M=11008 K=4096 N=8 sp=50: cold 183.10 us (warm self-timed 171.92), 16.01 b/w, err 4.0e-04
+[7/7] gs|llama2-7b-nm50,layer16_down_proj,sparsegpt_retrained|50|N8
+   generation: 1309 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=188.32 p10_us=186.72 p90_us=189.44 sm_mhz=300 max_rel_err=3.68e-04
+   generalsparse M=4096 K=11008 N=8 sp=50: cold 188.32 us (warm self-timed 177.74), 16.00 b/w, err 3.7e-04
+new-baselines sweep done
+== 3. merge after N=8 so partial results are visible
+1876 rows -> results/baselines.csv; BASELINES.md written
+BASELINES_REAL.md written
+1876 rows -> results/baselines.csv; BASELINES.md written
+wrote /home/shehroz/sparse_llm/research/results/RESULTS.md tables: 12 figures: 14
+== 4. N=32 then N=16 synthetic
+25 invocations, 580 already done
+[1/25] gs|iid|4096x4096|50|N32
+   generation: 627 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=156.86 p10_us=156.58 p90_us=158.72 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=159.74 p10_us=158.72 p90_us=160.77 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=188.42 p10_us=187.62 p90_us=189.50 sm_mhz=570 max_rel_err=4.79e-02
+   COLD median_us=139.36 p10_us=138.24 p90_us=141.09 sm_mhz=2535 max_rel_err=4.79e-02
+   FAILED rc=1: ch/baselines/generalsparse/GeneralSparse/data_source/1629948907
+format_bytes=33645382
+COLD median_us=188.42 p10_us=187.62 p90_us=189.50 sm_mhz=570 max_rel_err=4.79e-02
+   cold check failed (max_rel_err 4.79e-02); trying the next candidate
+candidate (warm, self-timed): 95.49 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1609373319
+format_bytes=33612102
+COLD median_us=139.36 p10_us=138.24 p90_us=141.09 sm_mhz=2535 max_rel_err=4.79e-02
+   cold check failed (max_rel_err 4.79e-02); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[2/25] gs|iid|4096x4096|60|N32
+   generation: 521 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=128.19 p10_us=127.20 p90_us=130.05 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=32 sp=60: cold 128.19 us (warm self-timed 48.66), 12.84 b/w, err 0.0e+00
+[3/25] gs|iid|4096x4096|70|N32
+   generation: 419 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=96.26 p10_us=95.23 p90_us=96.96 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=32 sp=70: cold 96.26 us (warm self-timed 38.40), 9.64 b/w, err 0.0e+00
+[4/25] gs|iid|4096x4096|80|N32
+   generation: 313 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=66.27 p10_us=65.47 p90_us=66.66 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=32 sp=80: cold 66.27 us (warm self-timed 27.54), 6.44 b/w, err 0.0e+00
+[5/25] gs|iid|4096x4096|90|N32
+   generation: 209 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=33.79 p10_us=33.12 p90_us=34.82 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=32 sp=90: cold 33.79 us (warm self-timed 16.99), 3.23 b/w, err 0.0e+00
+[6/25] gs|iid|11008x4096|50|N32
+   generation: 1539 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=358.40 p10_us=357.38 p90_us=360.26 sm_mhz=300 max_rel_err=inf
+   COLD median_us=351.46 p10_us=347.14 p90_us=356.45 sm_mhz=540 max_rel_err=6.14e-02
+   COLD median_us=365.57 p10_us=363.81 p90_us=366.59 sm_mhz=570 max_rel_err=inf
+   COLD median_us=362.78 p10_us=360.45 p90_us=367.62 sm_mhz=2535 max_rel_err=6.14e-02
+   FAILED rc=1: llm/research/baselines/generalsparse/GeneralSparse/data_source/335150661
+format_bytes=94507700
+COLD median_us=365.57 p10_us=363.81 p90_us=366.59 sm_mhz=570 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 359.00 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1917845893
+format_bytes=90418918
+COLD median_us=362.78 p10_us=360.45 p90_us=367.62 sm_mhz=2535 max_rel_err=6.14e-02
+   cold check failed (max_rel_err 6.14e-02); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[7/25] gs|iid|11008x4096|60|N32
+   generation: 1240 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=301.06 p10_us=299.01 p90_us=304.13 sm_mhz=435 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=32 sp=60: cold 301.06 us (warm self-timed 120.27), 12.84 b/w, err 0.0e+00
+[8/25] gs|iid|11008x4096|70|N32
+   generation: 953 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=214.18 p10_us=212.99 p90_us=216.06 sm_mhz=585 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=32 sp=70: cold 214.18 us (warm self-timed 93.30), 9.64 b/w, err 0.0e+00
+[9/25] gs|iid|11008x4096|80|N32
+   generation: 674 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=134.18 p10_us=133.12 p90_us=135.17 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=32 sp=80: cold 134.18 us (warm self-timed 61.11), 6.44 b/w, err 0.0e+00
+[10/25] gs|iid|11008x4096|90|N32
+   generation: 395 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=68.61 p10_us=67.58 p90_us=69.28 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=32 sp=90: cold 68.61 us (warm self-timed 29.11), 3.24 b/w, err 0.0e+00
+[11/25] gs|iid|4096x11008|50|N32
+   generation: 1563 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=375.46 p10_us=373.76 p90_us=377.57 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=382.98 p10_us=381.95 p90_us=385.02 sm_mhz=495 max_rel_err=inf
+   COLD median_us=393.34 p10_us=392.19 p90_us=427.01 sm_mhz=405 max_rel_err=inf
+   COLD median_us=427.01 p10_us=421.60 p90_us=431.07 sm_mhz=525 max_rel_err=6.40e-01
+   FAILED rc=1: llm/research/baselines/generalsparse/GeneralSparse/data_source/1574032195
+format_bytes=93706804
+COLD median_us=393.34 p10_us=392.19 p90_us=427.01 sm_mhz=405 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 423.22 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1550746477
+format_bytes=90234822
+COLD median_us=427.01 p10_us=421.60 p90_us=431.07 sm_mhz=525 max_rel_err=6.40e-01
+   cold check failed (max_rel_err 6.40e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[12/25] gs|iid|4096x11008|60|N32
+   generation: 1252 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=359.42 p10_us=357.38 p90_us=362.50 sm_mhz=390 max_rel_err=5.53e-01
+   COLD median_us=356.03 p10_us=353.28 p90_us=357.38 sm_mhz=600 max_rel_err=5.53e-01
+   COLD median_us=415.74 p10_us=413.70 p90_us=418.82 sm_mhz=450 max_rel_err=5.53e-01
+   COLD median_us=327.49 p10_us=324.61 p90_us=330.75 sm_mhz=615 max_rel_err=5.53e-01
+   FAILED rc=1: arch/baselines/generalsparse/GeneralSparse/data_source/461288523
+format_bytes=72231526
+COLD median_us=415.74 p10_us=413.70 p90_us=418.82 sm_mhz=450 max_rel_err=5.53e-01
+   cold check failed (max_rel_err 5.53e-01); trying the next candidate
+candidate (warm, self-timed): 227.86 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/399197044
+format_bytes=72199222
+COLD median_us=327.49 p10_us=324.61 p90_us=330.75 sm_mhz=615 max_rel_err=5.53e-01
+   cold check failed (max_rel_err 5.53e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[13/25] gs|iid|4096x11008|70|N32
+   generation: 955 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=260.10 p10_us=259.07 p90_us=262.14 sm_mhz=450 max_rel_err=4.10e-01
+   COLD median_us=266.24 p10_us=265.22 p90_us=267.94 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=309.25 p10_us=307.20 p90_us=310.27 sm_mhz=450 max_rel_err=4.10e-01
+   COLD median_us=236.54 p10_us=234.82 p90_us=239.62 sm_mhz=630 max_rel_err=4.10e-01
+   FAILED rc=1: rch/baselines/generalsparse/GeneralSparse/data_source/2054148135
+format_bytes=54196806
+COLD median_us=309.25 p10_us=307.20 p90_us=310.27 sm_mhz=450 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+candidate (warm, self-timed): 159.41 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/986587899
+format_bytes=54164278
+COLD median_us=236.54 p10_us=234.82 p90_us=239.62 sm_mhz=630 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[14/25] gs|iid|4096x11008|80|N32
+   generation: 674 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=184.32 p10_us=181.25 p90_us=185.34 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=174.30 p10_us=173.06 p90_us=175.10 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=210.75 p10_us=209.92 p90_us=211.94 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=159.74 p10_us=157.70 p90_us=161.79 sm_mhz=2535 max_rel_err=1.29e-01
+   FAILED rc=1: /baselines/generalsparse/GeneralSparse/data_source/1640448235
+format_bytes=36160358
+COLD median_us=210.75 p10_us=209.92 p90_us=211.94 sm_mhz=2535 max_rel_err=1.29e-01
+   cold check failed (max_rel_err 1.29e-01); trying the next candidate
+candidate (warm, self-timed): 105.48 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1383507482
+format_bytes=36128022
+COLD median_us=159.74 p10_us=157.70 p90_us=161.79 sm_mhz=2535 max_rel_err=1.29e-01
+   cold check failed (max_rel_err 1.29e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[15/25] gs|iid|4096x11008|90|N32
+   generation: 388 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=87.04 p10_us=86.02 p90_us=88.06 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=11008 N=32 sp=90: cold 87.04 us (warm self-timed 38.49), 3.21 b/w, err 0.0e+00
+[16/25] gs|iid|16384x4096|50|N32
+   generation: 2234 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=524.58 p10_us=523.23 p90_us=526.34 sm_mhz=210 max_rel_err=inf
+   COLD median_us=535.55 p10_us=532.48 p90_us=539.65 sm_mhz=210 max_rel_err=inf
+   COLD median_us=518.14 p10_us=513.02 p90_us=522.46 sm_mhz=2535 max_rel_err=5.88e-02
+   COLD median_us=573.44 p10_us=532.26 p90_us=577.54 sm_mhz=315 max_rel_err=inf
+   FAILED rc=1: /research/baselines/generalsparse/GeneralSparse/data_source/1556497283
+format_bytes=134446454
+COLD median_us=518.14 p10_us=513.02 p90_us=522.46 sm_mhz=2535 max_rel_err=5.88e-02
+   cold check failed (max_rel_err 5.88e-02); trying the next candidate
+candidate (warm, self-timed): 534.19 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1821838504
+format_bytes=140813196
+COLD median_us=573.44 p10_us=532.26 p90_us=577.54 sm_mhz=315 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[17/25] gs|iid|16384x4096|60|N32
+   generation: 1802 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=396.29 p10_us=392.19 p90_us=401.41 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=32 sp=60: cold 396.29 us (warm self-timed 392.61), 12.83 b/w, err 0.0e+00
+[18/25] gs|iid|16384x4096|70|N32
+   generation: 1388 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=331.78 p10_us=328.77 p90_us=333.82 sm_mhz=510 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=32 sp=70: cold 331.78 us (warm self-timed 246.15), 9.63 b/w, err 0.0e+00
+[19/25] gs|iid|16384x4096|80|N32
+   generation: 950 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=199.68 p10_us=198.82 p90_us=200.86 sm_mhz=465 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=32 sp=80: cold 199.68 us (warm self-timed 98.92), 6.44 b/w, err 0.0e+00
+[20/25] gs|iid|16384x4096|90|N32
+   generation: 536 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=87.04 p10_us=86.02 p90_us=87.87 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=32 sp=90: cold 87.04 us (warm self-timed 50.76), 3.23 b/w, err 0.0e+00
+[21/25] gs|iid|4096x16384|50|N32
+   generation: 2283 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=557.86 p10_us=555.01 p90_us=560.06 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=568.32 p10_us=566.27 p90_us=571.01 sm_mhz=345 max_rel_err=inf
+   COLD median_us=584.45 p10_us=582.66 p90_us=586.75 sm_mhz=360 max_rel_err=inf
+   COLD median_us=616.45 p10_us=611.33 p90_us=621.57 sm_mhz=330 max_rel_err=7.58e-01
+   FAILED rc=1: lm/research/baselines/generalsparse/GeneralSparse/data_source/166774164
+format_bytes=139202656
+COLD median_us=584.45 p10_us=582.66 p90_us=586.75 sm_mhz=360 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 611.35 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1270513529
+format_bytes=134275318
+COLD median_us=616.45 p10_us=611.33 p90_us=621.57 sm_mhz=330 max_rel_err=7.58e-01
+   cold check failed (max_rel_err 7.58e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[22/25] gs|iid|4096x16384|60|N32
+   generation: 1834 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=448.51 p10_us=447.49 p90_us=450.56 sm_mhz=345 max_rel_err=inf
+   COLD median_us=456.70 p10_us=455.52 p90_us=458.75 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=473.25 p10_us=471.90 p90_us=480.26 sm_mhz=360 max_rel_err=inf
+   COLD median_us=493.57 p10_us=489.47 p90_us=500.74 sm_mhz=375 max_rel_err=6.99e-01
+   FAILED rc=1: lm/research/baselines/generalsparse/GeneralSparse/data_source/689210925
+format_bytes=111475120
+COLD median_us=473.25 p10_us=471.90 p90_us=480.26 sm_mhz=360 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 490.70 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1449509740
+format_bytes=107431254
+COLD median_us=493.57 p10_us=489.47 p90_us=500.74 sm_mhz=375 max_rel_err=6.99e-01
+   cold check failed (max_rel_err 6.99e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[23/25] gs|iid|4096x16384|70|N32
+   generation: 1403 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=370.69 p10_us=368.64 p90_us=373.76 sm_mhz=450 max_rel_err=6.01e-01
+   COLD median_us=339.20 p10_us=337.92 p90_us=340.99 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=394.24 p10_us=391.17 p90_us=398.34 sm_mhz=570 max_rel_err=6.01e-01
+   COLD median_us=345.02 p10_us=343.04 p90_us=346.14 sm_mhz=495 max_rel_err=inf
+   FAILED rc=1: _llm/research/baselines/generalsparse/GeneralSparse/data_source/766498695
+format_bytes=80587894
+COLD median_us=394.24 p10_us=391.17 p90_us=398.34 sm_mhz=570 max_rel_err=6.01e-01
+   cold check failed (max_rel_err 6.01e-01); trying the next candidate
+candidate (warm, self-timed): 326.19 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1930893958
+format_bytes=83658388
+COLD median_us=345.02 p10_us=343.04 p90_us=346.14 sm_mhz=495 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[24/25] gs|iid|4096x16384|80|N32
+   generation: 951 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=262.14 p10_us=260.10 p90_us=265.22 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=264.19 p10_us=262.21 p90_us=265.89 sm_mhz=630 max_rel_err=4.10e-01
+   COLD median_us=310.30 p10_us=309.25 p90_us=312.32 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=243.71 p10_us=242.69 p90_us=244.74 sm_mhz=495 max_rel_err=4.10e-01
+   FAILED rc=1: ch/baselines/generalsparse/GeneralSparse/data_source/1797458801
+format_bytes=53777542
+COLD median_us=310.30 p10_us=309.25 p90_us=312.32 sm_mhz=2535 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+candidate (warm, self-timed): 159.24 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/903328061
+format_bytes=53744646
+COLD median_us=243.71 p10_us=242.69 p90_us=244.74 sm_mhz=495 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[25/25] gs|iid|4096x16384|90|N32
+   generation: 526 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=126.98 p10_us=126.34 p90_us=128.13 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=16384 N=32 sp=90: cold 126.98 us (warm self-timed 56.48), 3.21 b/w, err 0.0e+00
+new-baselines sweep done
+25 invocations, 594 already done
+[1/25] gs|iid|4096x4096|50|N16
+   generation: 560 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=164.86 p10_us=163.84 p90_us=165.89 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=162.85 p10_us=161.79 p90_us=164.86 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=165.15 p10_us=164.54 p90_us=166.91 sm_mhz=2535 max_rel_err=4.79e-02
+   COLD median_us=191.49 p10_us=190.46 p90_us=192.64 sm_mhz=2535 max_rel_err=4.79e-02
+   FAILED rc=1: h/baselines/generalsparse/GeneralSparse/data_source/1792522987
+format_bytes=33645382
+COLD median_us=165.15 p10_us=164.54 p90_us=166.91 sm_mhz=2535 max_rel_err=4.79e-02
+   cold check failed (max_rel_err 4.79e-02); trying the next candidate
+candidate (warm, self-timed): 72.86 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1230704569
+format_bytes=33645382
+COLD median_us=191.49 p10_us=190.46 p90_us=192.64 sm_mhz=2535 max_rel_err=4.79e-02
+   cold check failed (max_rel_err 4.79e-02); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[2/25] gs|iid|4096x4096|60|N16
+   generation: 467 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=126.62 p10_us=124.93 p90_us=128.00 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=16 sp=60: cold 126.62 us (warm self-timed 47.35), 12.83 b/w, err 0.0e+00
+[3/25] gs|iid|4096x4096|70|N16
+   generation: 379 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=98.11 p10_us=96.26 p90_us=99.23 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=16 sp=70: cold 98.11 us (warm self-timed 37.71), 9.63 b/w, err 0.0e+00
+[4/25] gs|iid|4096x4096|80|N16
+   generation: 286 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=66.82 p10_us=66.56 p90_us=67.68 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=16 sp=80: cold 66.82 us (warm self-timed 27.87), 6.43 b/w, err 0.0e+00
+[5/25] gs|iid|4096x4096|90|N16
+   generation: 197 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=33.79 p10_us=33.12 p90_us=33.89 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=4096 N=16 sp=90: cold 33.79 us (warm self-timed 19.28), 3.23 b/w, err 0.0e+00
+[6/25] gs|iid|11008x4096|50|N16
+   generation: 1363 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=301.98 p10_us=297.86 p90_us=304.06 sm_mhz=285 max_rel_err=inf
+   COLD median_us=335.87 p10_us=334.85 p90_us=336.90 sm_mhz=480 max_rel_err=inf
+   COLD median_us=361.47 p10_us=360.45 p90_us=363.26 sm_mhz=540 max_rel_err=inf
+   COLD median_us=359.42 p10_us=358.37 p90_us=361.25 sm_mhz=555 max_rel_err=6.14e-02
+   FAILED rc=1: e_llm/research/baselines/generalsparse/GeneralSparse/data_source/733210793
+format_bytes=94462996
+COLD median_us=361.47 p10_us=360.45 p90_us=363.26 sm_mhz=540 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 354.30 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/322798602
+format_bytes=90418918
+COLD median_us=359.42 p10_us=358.37 p90_us=361.25 sm_mhz=555 max_rel_err=6.14e-02
+   cold check failed (max_rel_err 6.14e-02); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[7/25] gs|iid|11008x4096|60|N16
+   generation: 1102 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=290.82 p10_us=289.79 p90_us=292.77 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=16 sp=60: cold 290.82 us (warm self-timed 82.14), 12.84 b/w, err 0.0e+00
+[8/25] gs|iid|11008x4096|70|N16
+   generation: 848 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=214.02 p10_us=212.99 p90_us=215.36 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=16 sp=70: cold 214.02 us (warm self-timed 47.20), 9.64 b/w, err 0.0e+00
+[9/25] gs|iid|11008x4096|80|N16
+   generation: 603 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=151.55 p10_us=151.52 p90_us=152.58 sm_mhz=2535 max_rel_err=5.49e+01
+   COLD median_us=136.19 p10_us=134.50 p90_us=136.42 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=16 sp=80: cold 136.19 us (warm self-timed 36.05), 6.44 b/w, err 0.0e+00
+[10/25] gs|iid|11008x4096|90|N16
+   generation: 360 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=56.32 p10_us=56.19 p90_us=57.34 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=11008 K=4096 N=16 sp=90: cold 56.32 us (warm self-timed 24.04), 3.24 b/w, err 0.0e+00
+[11/25] gs|iid|4096x11008|50|N16
+   generation: 1385 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=324.61 p10_us=323.58 p90_us=330.75 sm_mhz=270 max_rel_err=inf
+   COLD median_us=341.82 p10_us=339.97 p90_us=343.04 sm_mhz=630 max_rel_err=inf
+   COLD median_us=369.60 p10_us=365.60 p90_us=370.72 sm_mhz=525 max_rel_err=inf
+   COLD median_us=432.51 p10_us=431.10 p90_us=436.32 sm_mhz=360 max_rel_err=inf
+   FAILED rc=1: hroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/993777344
+format_bytes=93573952
+COLD median_us=369.60 p10_us=365.60 p90_us=370.72 sm_mhz=525 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 401.36 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/276205986
+format_bytes=92267558
+COLD median_us=432.51 p10_us=431.10 p90_us=436.32 sm_mhz=360 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[12/25] gs|iid|4096x11008|60|N16
+   generation: 1114 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=367.62 p10_us=365.57 p90_us=371.71 sm_mhz=2535 max_rel_err=5.53e-01
+   COLD median_us=373.70 p10_us=371.71 p90_us=375.81 sm_mhz=405 max_rel_err=5.53e-01
+   COLD median_us=362.24 p10_us=359.42 p90_us=363.52 sm_mhz=480 max_rel_err=5.53e-01
+   COLD median_us=428.03 p10_us=427.01 p90_us=430.08 sm_mhz=630 max_rel_err=5.53e-01
+   FAILED rc=1: arch/baselines/generalsparse/GeneralSparse/data_source/130957182
+format_bytes=72199222
+COLD median_us=362.24 p10_us=359.42 p90_us=363.52 sm_mhz=480 max_rel_err=5.53e-01
+   cold check failed (max_rel_err 5.53e-01); trying the next candidate
+candidate (warm, self-timed): 221.63 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/649062294
+format_bytes=72231526
+COLD median_us=428.03 p10_us=427.01 p90_us=430.08 sm_mhz=630 max_rel_err=5.53e-01
+   cold check failed (max_rel_err 5.53e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[13/25] gs|iid|4096x11008|70|N16
+   generation: 852 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=271.36 p10_us=269.31 p90_us=273.41 sm_mhz=555 max_rel_err=4.10e-01
+   COLD median_us=277.50 p10_us=275.46 p90_us=279.55 sm_mhz=2535 max_rel_err=4.10e-01
+   COLD median_us=273.41 p10_us=271.36 p90_us=276.48 sm_mhz=495 max_rel_err=4.10e-01
+   COLD median_us=321.60 p10_us=320.51 p90_us=323.58 sm_mhz=465 max_rel_err=4.10e-01
+   FAILED rc=1: arch/baselines/generalsparse/GeneralSparse/data_source/253889277
+format_bytes=54164278
+COLD median_us=273.41 p10_us=271.36 p90_us=276.48 sm_mhz=495 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+candidate (warm, self-timed): 115.36 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/392673216
+format_bytes=54196806
+COLD median_us=321.60 p10_us=320.51 p90_us=323.58 sm_mhz=465 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[14/25] gs|iid|4096x11008|80|N16
+   generation: 606 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=175.78 p10_us=174.08 p90_us=177.15 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=180.22 p10_us=179.20 p90_us=181.25 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=185.44 p10_us=185.15 p90_us=187.39 sm_mhz=2535 max_rel_err=1.29e-01
+   COLD median_us=218.88 p10_us=218.11 p90_us=219.81 sm_mhz=2535 max_rel_err=1.29e-01
+   FAILED rc=1: ch/baselines/generalsparse/GeneralSparse/data_source/455519024
+format_bytes=36160358
+COLD median_us=185.44 p10_us=185.15 p90_us=187.39 sm_mhz=2535 max_rel_err=1.29e-01
+   cold check failed (max_rel_err 1.29e-01); trying the next candidate
+candidate (warm, self-timed): 80.94 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1891549576
+format_bytes=36160358
+COLD median_us=218.88 p10_us=218.11 p90_us=219.81 sm_mhz=2535 max_rel_err=1.29e-01
+   cold check failed (max_rel_err 1.29e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[15/25] gs|iid|4096x11008|90|N16
+   generation: 354 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=87.04 p10_us=85.89 p90_us=88.06 sm_mhz=600 max_rel_err=0.00e+00
+   generalsparse M=4096 K=11008 N=16 sp=90: cold 87.04 us (warm self-timed 39.35), 3.21 b/w, err 0.0e+00
+[16/25] gs|iid|16384x4096|50|N16
+   generation: 1982 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=424.96 p10_us=410.62 p90_us=427.01 sm_mhz=255 max_rel_err=inf
+   COLD median_us=527.36 p10_us=526.34 p90_us=528.38 sm_mhz=360 max_rel_err=inf
+   COLD median_us=565.25 p10_us=564.32 p90_us=566.27 sm_mhz=420 max_rel_err=inf
+   COLD median_us=534.53 p10_us=518.14 p90_us=538.62 sm_mhz=2535 max_rel_err=5.88e-02
+   FAILED rc=1: m/research/baselines/generalsparse/GeneralSparse/data_source/429176532
+format_bytes=140613556
+COLD median_us=565.25 p10_us=564.32 p90_us=566.27 sm_mhz=420 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 524.31 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1074594509
+format_bytes=134446454
+COLD median_us=534.53 p10_us=518.14 p90_us=538.62 sm_mhz=2535 max_rel_err=5.88e-02
+   cold check failed (max_rel_err 5.88e-02); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[17/25] gs|iid|16384x4096|60|N16
+   generation: 1598 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=364.54 p10_us=359.42 p90_us=365.57 sm_mhz=300 max_rel_err=inf
+   cold run: CUDA error
+   cold run: CUDA error
+   COLD median_us=427.01 p10_us=425.98 p90_us=429.06 sm_mhz=600 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=16 sp=60: cold 427.01 us (warm self-timed 422.09), 12.83 b/w, err 0.0e+00
+[18/25] gs|iid|16384x4096|70|N16
+   generation: 1237 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=321.54 p10_us=320.16 p90_us=324.29 sm_mhz=480 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=16 sp=70: cold 321.54 us (warm self-timed 221.56), 9.63 b/w, err 0.0e+00
+[19/25] gs|iid|16384x4096|80|N16
+   generation: 848 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=206.85 p10_us=205.54 p90_us=208.03 sm_mhz=585 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=16 sp=80: cold 206.85 us (warm self-timed 45.56), 6.44 b/w, err 0.0e+00
+[20/25] gs|iid|16384x4096|90|N16
+   generation: 486 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=92.26 p10_us=92.10 p90_us=93.18 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=16384 K=4096 N=16 sp=90: cold 92.26 us (warm self-timed 29.27), 3.24 b/w, err 0.0e+00
+[21/25] gs|iid|4096x16384|50|N16
+   generation: 2018 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=495.62 p10_us=493.57 p90_us=498.69 sm_mhz=210 max_rel_err=inf
+   COLD median_us=510.98 p10_us=508.26 p90_us=516.00 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=551.87 p10_us=546.82 p90_us=557.06 sm_mhz=300 max_rel_err=inf
+   COLD median_us=657.41 p10_us=653.15 p90_us=667.39 sm_mhz=2535 max_rel_err=inf
+   FAILED rc=1: /sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1802251986
+format_bytes=139005300
+COLD median_us=551.87 p10_us=546.82 p90_us=557.06 sm_mhz=300 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 610.02 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/584118871
+format_bytes=137064628
+COLD median_us=657.41 p10_us=653.15 p90_us=667.39 sm_mhz=2535 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[22/25] gs|iid|4096x16384|60|N16
+   generation: 1627 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=407.42 p10_us=405.50 p90_us=409.86 sm_mhz=345 max_rel_err=inf
+   COLD median_us=427.01 p10_us=424.96 p90_us=429.06 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=457.73 p10_us=454.66 p90_us=461.82 sm_mhz=2535 max_rel_err=inf
+   COLD median_us=531.46 p10_us=528.19 p90_us=540.67 sm_mhz=360 max_rel_err=inf
+   FAILED rc=1: /sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/832722238
+format_bytes=111317076
+COLD median_us=457.73 p10_us=454.66 p90_us=461.82 sm_mhz=2535 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+candidate (warm, self-timed): 492.35 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1763869508
+format_bytes=109762964
+COLD median_us=531.46 p10_us=528.19 p90_us=540.67 sm_mhz=360 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[23/25] gs|iid|4096x16384|70|N16
+   generation: 1247 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=311.30 p10_us=310.27 p90_us=314.37 sm_mhz=330 max_rel_err=inf
+   COLD median_us=331.78 p10_us=329.73 p90_us=332.80 sm_mhz=495 max_rel_err=inf
+   COLD median_us=407.58 p10_us=403.46 p90_us=411.65 sm_mhz=465 max_rel_err=6.01e-01
+   COLD median_us=354.30 p10_us=353.28 p90_us=356.35 sm_mhz=510 max_rel_err=inf
+   FAILED rc=1: _llm/research/baselines/generalsparse/GeneralSparse/data_source/1649800277
+format_bytes=80587894
+COLD median_us=407.58 p10_us=403.46 p90_us=411.65 sm_mhz=465 max_rel_err=6.01e-01
+   cold check failed (max_rel_err 6.01e-01); trying the next candidate
+candidate (warm, self-timed): 329.82 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/937799284
+format_bytes=83618816
+COLD median_us=354.30 p10_us=353.28 p90_us=356.35 sm_mhz=510 max_rel_err=inf
+   cold check failed (max_rel_err inf); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[24/25] gs|iid|4096x16384|80|N16
+   generation: 849 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=270.50 p10_us=268.61 p90_us=273.41 sm_mhz=420 max_rel_err=4.10e-01
+   COLD median_us=268.51 p10_us=267.26 p90_us=270.34 sm_mhz=480 max_rel_err=4.10e-01
+   COLD median_us=280.58 p10_us=278.50 p90_us=282.62 sm_mhz=630 max_rel_err=4.10e-01
+   COLD median_us=323.58 p10_us=322.56 p90_us=325.63 sm_mhz=585 max_rel_err=4.10e-01
+   FAILED rc=1: arch/baselines/generalsparse/GeneralSparse/data_source/42443613
+format_bytes=53777542
+COLD median_us=280.58 p10_us=278.50 p90_us=282.62 sm_mhz=630 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+candidate (warm, self-timed): 116.44 us  /home/shehroz/sparse_llm/research/baselines/generalsparse/GeneralSparse/data_source/1421468647
+format_bytes=53777542
+COLD median_us=323.58 p10_us=322.56 p90_us=325.63 sm_mhz=585 max_rel_err=4.10e-01
+   cold check failed (max_rel_err 4.10e-01); trying the next candidate
+no candidate passed the cold-L2 correctness check
+
+[25/25] gs|iid|4096x16384|90|N16
+   generation: 473 s, 29 candidate programs, 29 ran; rc=0
+   COLD median_us=129.02 p10_us=128.00 p90_us=130.05 sm_mhz=2535 max_rel_err=0.00e+00
+   generalsparse M=4096 K=16384 N=16 sp=90: cold 129.02 us (warm self-timed 53.05), 3.21 b/w, err 0.0e+00
+new-baselines sweep done
+== 5. final merge + results regeneration
+1904 rows -> results/baselines.csv; BASELINES.md written
+BASELINES_REAL.md written
+1904 rows -> results/baselines.csv; BASELINES.md written
+wrote /home/shehroz/sparse_llm/research/results/RESULTS.md tables: 12 figures: 14
+95_gs_all done Fri Nov 27 02:56:40 PM +03 2026

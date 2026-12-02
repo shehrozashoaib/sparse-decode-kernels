@@ -1,0 +1,880 @@
+== MACKO + DASP on all real masks (resumable via results/newbase_done.txt)
+474 invocations, 89 already done
+[39/474] macko|llama2-7b-nm50,layer00_o_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.62 us (p10    26.34, p90    27.49)    9.78 b/w  eff  770.3 GB/s  dense-eq 1260.3 GB/s  2535 MHz  max_rel_err=8.3e-06;mean_rel_err=1.7e-08;replicas=16;pad
+[40/474] dasp|llama2-7b-nm50,layer00_o_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 39.1 us)  verify=FAILED
+[41/474] macko|llama2-7b-nm50,layer00_o_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.46 us (p10    21.50, p90    22.53)    8.00 b/w  eff  747.3 GB/s  dense-eq 1493.7 GB/s  2535 MHz  max_rel_err=6.6e-05;mean_rel_err=1.2e-07;replicas=19;pad
+[42/474] dasp|llama2-7b-nm50,layer00_o_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.70 us warm (its cusparse 44.8 us)  verify=FAILED
+[43/474] macko|llama2-7b-nm50,layer00_o_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.38, p90    18.43)    6.06 b/w  eff  729.8 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.8e-05;mean_rel_err=3.1e-08;replicas=25;pad
+[44/474] dasp|llama2-7b-nm50,layer00_o_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.60 us warm (its cusparse 20.5 us)  verify=FAILED
+[45/474] macko|llama2-7b-nm50,layer00_o_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.30 us (p10    13.31, p90    15.04)    4.26 b/w  eff  624.8 GB/s  dense-eq 2345.8 GB/s  2535 MHz  max_rel_err=1.1e-06;mean_rel_err=2.0e-09;replicas=36;pad
+[46/474] dasp|llama2-7b-nm50,layer00_o_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.40 us warm (its cusparse 13.8 us)  verify=FAILED
+[47/474] macko|llama2-7b-nm50,layer00_o_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     11.26 us (p10    10.24, p90    12.29)    2.65 b/w  eff  493.3 GB/s  dense-eq 2978.9 GB/s  2535 MHz  max_rel_err=5.1e-06;mean_rel_err=1.1e-08;replicas=57;pad
+[48/474] dasp|llama2-7b-nm50,layer00_o_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.50 us warm (its cusparse 8.6 us)  verify=FAILED
+[49/474] macko|llama2-7b-nm50,layer00_gate_proj,sparsegpt_retrained|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.56 us (p10    66.27, p90    67.58)   10.01 b/w  eff  847.4 GB/s  dense-eq 1354.8 GB/s  2535 MHz  max_rel_err=9.0e-05;mean_rel_err=1.4e-07;replicas=6;padd
+[50/474] dasp|llama2-7b-nm50,layer00_gate_proj,sparsegpt_retrained|50
+   dasp_fp16 M=11008 K=4096 sp=50: 156.50 us warm (its cusparse 151.3 us)  verify=FAILED
+[51/474] macko|llama2-7b-nm50,layer00_gate_proj,wanda|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     64.19 us (p10    63.49, p90    64.51)    9.78 b/w  eff  859.1 GB/s  dense-eq 1404.8 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=1.5e-07;replicas=6;padd
+[52/474] dasp|llama2-7b-nm50,layer00_gate_proj,wanda|50
+   dasp_fp16 M=11008 K=4096 sp=50: 147.00 us warm (its cusparse 148.1 us)  verify=FAILED
+[53/474] macko|llama2-7b-nm50,layer00_gate_proj,wanda|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     53.41 us (p10    53.25, p90    54.27)    8.01 b/w  eff  844.9 GB/s  dense-eq 1688.5 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=1.3e-07;replicas=7;padd
+[54/474] dasp|llama2-7b-nm50,layer00_gate_proj,wanda|60
+   dasp_fp16 M=11008 K=4096 sp=60: 129.70 us warm (its cusparse 120.5 us)  verify=FAILED
+[55/474] macko|llama2-7b-nm50,layer00_gate_proj,wanda|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     40.83 us (p10    39.94, p90    40.96)    6.03 b/w  eff  832.1 GB/s  dense-eq 2208.5 GB/s  2535 MHz  max_rel_err=3.4e-05;mean_rel_err=4.2e-08;replicas=10;pad
+[56/474] dasp|llama2-7b-nm50,layer00_gate_proj,wanda|70
+   dasp_fp16 M=11008 K=4096 sp=70: 93.40 us warm (its cusparse 88.1 us)  verify=FAILED
+[57/474] macko|llama2-7b-nm50,layer00_gate_proj,wanda|80
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=80     31.62 us (p10    30.72, p90    31.74)    4.12 b/w  eff  734.9 GB/s  dense-eq 2852.3 GB/s  2535 MHz  max_rel_err=9.1e-06;mean_rel_err=1.0e-08;replicas=14;pad
+[58/474] dasp|llama2-7b-nm50,layer00_gate_proj,wanda|80
+   dasp_fp16 M=11008 K=4096 sp=80: 28.70 us warm (its cusparse 30.0 us)  verify=FAILED
+[59/474] macko|llama2-7b-nm50,layer00_gate_proj,wanda|90
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=90     20.45 us (p10    19.46, p90    20.58)    2.46 b/w  eff  678.6 GB/s  dense-eq 4410.1 GB/s  2535 MHz  max_rel_err=4.2e-05;mean_rel_err=3.4e-08;replicas=23;pad
+[60/474] dasp|llama2-7b-nm50,layer00_gate_proj,wanda|90
+   dasp_fp16 M=11008 K=4096 sp=90: 17.60 us warm (its cusparse 15.1 us)  verify=FAILED
+[61/474] macko|llama2-7b-nm50,layer00_up_proj,sparsegpt_retrained|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     65.54 us (p10    65.41, p90    66.56)   10.01 b/w  eff  860.7 GB/s  dense-eq 1376.0 GB/s  2535 MHz  max_rel_err=8.1e-05;mean_rel_err=1.2e-07;replicas=6;padd
+[62/474] dasp|llama2-7b-nm50,layer00_up_proj,sparsegpt_retrained|50
+   dasp_fp16 M=11008 K=4096 sp=50: 156.70 us warm (its cusparse 151.3 us)  verify=FAILED
+[63/474] macko|llama2-7b-nm50,layer00_up_proj,wanda|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     64.29 us (p10    63.49, p90    64.58)    9.82 b/w  eff  860.9 GB/s  dense-eq 1402.7 GB/s  2535 MHz  max_rel_err=8.1e-05;mean_rel_err=1.1e-07;replicas=6;padd
+[64/474] dasp|llama2-7b-nm50,layer00_up_proj,wanda|50
+   dasp_fp16 M=11008 K=4096 sp=50: 147.10 us warm (its cusparse 148.6 us)  verify=FAILED
+[65/474] macko|llama2-7b-nm50,layer00_up_proj,wanda|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     53.63 us (p10    53.25, p90    54.27)    8.01 b/w  eff  841.3 GB/s  dense-eq 1681.4 GB/s  2535 MHz  max_rel_err=7.9e-05;mean_rel_err=6.7e-08;replicas=7;padd
+[66/474] dasp|llama2-7b-nm50,layer00_up_proj,wanda|60
+   dasp_fp16 M=11008 K=4096 sp=60: 129.80 us warm (its cusparse 120.6 us)  verify=FAILED
+[67/474] macko|llama2-7b-nm50,layer00_up_proj,wanda|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     40.77 us (p10    39.94, p90    40.96)    6.03 b/w  eff  833.4 GB/s  dense-eq 2212.0 GB/s  2535 MHz  max_rel_err=3.6e-07;mean_rel_err=4.3e-10;replicas=10;pad
+[68/474] dasp|llama2-7b-nm50,layer00_up_proj,wanda|70
+   dasp_fp16 M=11008 K=4096 sp=70: 93.40 us warm (its cusparse 88.2 us)  verify=FAILED
+[69/474] macko|llama2-7b-nm50,layer00_up_proj,wanda|80
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=80     31.52 us (p10    30.72, p90    31.74)    4.12 b/w  eff  737.1 GB/s  dense-eq 2861.0 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=1.3e-07;replicas=14;pad
+[70/474] dasp|llama2-7b-nm50,layer00_up_proj,wanda|80
+   dasp_fp16 M=11008 K=4096 sp=80: 28.70 us warm (its cusparse 30.0 us)  verify=FAILED
+[71/474] macko|llama2-7b-nm50,layer00_up_proj,wanda|90
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=90     20.45 us (p10    19.46, p90    20.54)    2.46 b/w  eff  678.6 GB/s  dense-eq 4410.1 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=3.0e-07;replicas=23;pad
+[72/474] dasp|llama2-7b-nm50,layer00_up_proj,wanda|90
+   dasp_fp16 M=11008 K=4096 sp=90: 17.60 us warm (its cusparse 15.1 us)  verify=FAILED
+[73/474] macko|llama2-7b-nm50,layer00_down_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     66.56 us (p10    66.21, p90    68.26)   10.00 b/w  eff  847.0 GB/s  dense-eq 1354.8 GB/s  2535 MHz  max_rel_err=6.8e-06;mean_rel_err=2.7e-08;replicas=6;padd
+[74/474] dasp|llama2-7b-nm50,layer00_down_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=11008 sp=50: 150.20 us warm (its cusparse 299.8 us)  verify=FAILED
+[75/474] macko|llama2-7b-nm50,layer00_down_proj,wanda|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     64.16 us (p10    63.49, p90    64.51)    9.91 b/w  eff  870.7 GB/s  dense-eq 1405.5 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=7.5e-07;replicas=6;padd
+[76/474] dasp|llama2-7b-nm50,layer00_down_proj,wanda|50
+   dasp_fp16 M=4096 K=11008 sp=50: 149.20 us warm (its cusparse 295.4 us)  verify=FAILED
+[77/474] macko|llama2-7b-nm50,layer00_down_proj,wanda|60
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=60     53.15 us (p10    52.22, p90    53.47)    8.00 b/w  eff  848.6 GB/s  dense-eq 1696.6 GB/s  2535 MHz  max_rel_err=9.5e-05;mean_rel_err=2.7e-07;replicas=7;padd
+[78/474] dasp|llama2-7b-nm50,layer00_down_proj,wanda|60
+   dasp_fp16 M=4096 K=11008 sp=60: 123.40 us warm (its cusparse 194.7 us)  verify=FAILED
+[79/474] macko|llama2-7b-nm50,layer00_down_proj,wanda|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     39.94 us (p10    39.81, p90    40.96)    6.02 b/w  eff  849.8 GB/s  dense-eq 2258.1 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.8e-07;replicas=10;pad
+[80/474] dasp|llama2-7b-nm50,layer00_down_proj,wanda|70
+   dasp_fp16 M=4096 K=11008 sp=70: 88.60 us warm (its cusparse 115.3 us)  verify=FAILED
+[81/474] macko|llama2-7b-nm50,layer00_down_proj,wanda|80
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=80     28.67 us (p10    28.64, p90    29.70)    4.12 b/w  eff  809.8 GB/s  dense-eq 3145.1 GB/s  2535 MHz  max_rel_err=5.8e-05;mean_rel_err=3.2e-07;replicas=14;pad
+[82/474] dasp|llama2-7b-nm50,layer00_down_proj,wanda|80
+   dasp_fp16 M=4096 K=11008 sp=80: 24.50 us warm (its cusparse 49.0 us)  verify=FAILED
+[83/474] macko|llama2-7b-nm50,layer00_down_proj,wanda|90
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=90     20.10 us (p10    19.46, p90    20.48)    2.46 b/w  eff  689.5 GB/s  dense-eq 4487.3 GB/s  2535 MHz  max_rel_err=2.1e-06;mean_rel_err=9.6e-09;replicas=23;pad
+[84/474] dasp|llama2-7b-nm50,layer00_down_proj,wanda|90
+   dasp_fp16 M=4096 K=11008 sp=90: 16.90 us warm (its cusparse 20.7 us)  verify=FAILED
+[85/474] macko|llama2-7b-nm50,layer16_q_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.42 us (p10    27.65, p90    28.77)   10.01 b/w  eff  739.1 GB/s  dense-eq 1180.8 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=8.9e-08;replicas=15;pad
+[86/474] dasp|llama2-7b-nm50,layer16_q_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 22.80 us warm (its cusparse 42.4 us)  verify=FAILED
+[87/474] macko|llama2-7b-nm50,layer16_q_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     25.60 us (p10    25.31, p90    26.46)    9.02 b/w  eff  738.7 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=3.7e-07;replicas=17;pad
+[88/474] dasp|llama2-7b-nm50,layer16_q_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 20.70 us warm (its cusparse 34.2 us)  verify=FAILED
+[89/474] macko|llama2-7b-nm50,layer16_q_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     21.73 us (p10    21.28, p90    22.50)    7.65 b/w  eff  738.2 GB/s  dense-eq 1544.3 GB/s  2535 MHz  max_rel_err=1.5e-05;mean_rel_err=2.2e-08;replicas=20;pad
+[90/474] dasp|llama2-7b-nm50,layer16_q_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.20 us warm (its cusparse 26.0 us)  verify=FAILED
+[91/474] macko|llama2-7b-nm50,layer16_q_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    16.70, p90    18.43)    5.96 b/w  eff  717.5 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=6.2e-05;mean_rel_err=9.5e-08;replicas=26;pad
+[92/474] dasp|llama2-7b-nm50,layer16_q_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.2 us)  verify=FAILED
+[93/474] macko|llama2-7b-nm50,layer16_q_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.30 us (p10    13.31, p90    14.40)    4.11 b/w  eff  603.0 GB/s  dense-eq 2345.8 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=4.2e-07;replicas=37;pad
+[94/474] dasp|llama2-7b-nm50,layer16_q_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.40 us warm (its cusparse 13.8 us)  verify=FAILED
+[95/474] macko|llama2-7b-nm50,layer16_q_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.60, p90    11.04)    2.46 b/w  eff  504.0 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=6.2e-06;mean_rel_err=7.7e-09;replicas=61;pad
+[96/474] dasp|llama2-7b-nm50,layer16_q_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[97/474] macko|llama2-7b-nm50,layer16_k_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.54 us (p10    27.65, p90    28.67)   10.02 b/w  eff  736.0 GB/s  dense-eq 1175.5 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=4.1e-07;replicas=15;pad
+[98/474] dasp|llama2-7b-nm50,layer16_k_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 25.80 us warm (its cusparse 42.6 us)  verify=FAILED
+[99/474] macko|llama2-7b-nm50,layer16_k_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     25.60 us (p10    24.77, p90    25.63)    8.89 b/w  eff  728.6 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=4.3e-07;replicas=17;pad
+[100/474] dasp|llama2-7b-nm50,layer16_k_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 23.40 us warm (its cusparse 33.5 us)  verify=FAILED
+[101/474] macko|llama2-7b-nm50,layer16_k_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     21.50 us (p10    21.12, p90    22.34)    7.55 b/w  eff  736.7 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=1.7e-07;replicas=20;pad
+[102/474] dasp|llama2-7b-nm50,layer16_k_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 22.00 us warm (its cusparse 25.6 us)  verify=FAILED
+[103/474] macko|llama2-7b-nm50,layer16_k_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.02, p90    18.43)    5.91 b/w  eff  712.2 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=5.0e-07;mean_rel_err=6.8e-10;replicas=26;pad
+[104/474] dasp|llama2-7b-nm50,layer16_k_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 18.60 us warm (its cusparse 20.0 us)  verify=FAILED
+[105/474] macko|llama2-7b-nm50,layer16_k_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.98)    4.11 b/w  eff  600.7 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=5.8e-05;mean_rel_err=1.2e-07;replicas=37;pad
+[106/474] dasp|llama2-7b-nm50,layer16_k_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 16.40 us warm (its cusparse 13.8 us)  verify=FAILED
+[107/474] macko|llama2-7b-nm50,layer16_k_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.30 us (p10     9.89, p90    11.23)    2.46 b/w  eff  501.0 GB/s  dense-eq 3256.4 GB/s  2535 MHz  max_rel_err=7.4e-08;mean_rel_err=1.1e-10;replicas=61;pad
+[108/474] dasp|llama2-7b-nm50,layer16_k_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 12.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[109/474] macko|llama2-7b-nm50,layer16_v_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    27.36, p90    28.64)   10.01 b/w  eff  759.1 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=4.6e-05;mean_rel_err=5.8e-08;replicas=15;pad
+[110/474] dasp|llama2-7b-nm50,layer16_v_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 22.70 us warm (its cusparse 40.4 us)  verify=FAILED
+[111/474] macko|llama2-7b-nm50,layer16_v_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.62 us (p10    26.40, p90    27.36)    9.70 b/w  eff  764.2 GB/s  dense-eq 1260.3 GB/s  2535 MHz  max_rel_err=4.6e-05;mean_rel_err=1.3e-07;replicas=16;pad
+[112/474] dasp|llama2-7b-nm50,layer16_v_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 38.1 us)  verify=FAILED
+[113/474] macko|llama2-7b-nm50,layer16_v_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.40 us (p10    21.50, p90    22.53)    8.01 b/w  eff  749.6 GB/s  dense-eq 1498.0 GB/s  2535 MHz  max_rel_err=4.8e-05;mean_rel_err=1.2e-07;replicas=19;pad
+[114/474] dasp|llama2-7b-nm50,layer16_v_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.70 us warm (its cusparse 27.2 us)  verify=FAILED
+[115/474] macko|llama2-7b-nm50,layer16_v_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.44 us (p10    17.12, p90    18.43)    6.03 b/w  eff  724.9 GB/s  dense-eq 1924.0 GB/s  2535 MHz  max_rel_err=6.9e-06;mean_rel_err=7.8e-09;replicas=25;pad
+[116/474] dasp|llama2-7b-nm50,layer16_v_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.60 us warm (its cusparse 20.5 us)  verify=FAILED
+[117/474] macko|llama2-7b-nm50,layer16_v_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.98)    4.12 b/w  eff  603.0 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=5.6e-05;mean_rel_err=1.1e-07;replicas=37;pad
+[118/474] dasp|llama2-7b-nm50,layer16_v_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.40 us warm (its cusparse 13.9 us)  verify=FAILED
+[119/474] macko|llama2-7b-nm50,layer16_v_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.10)    2.46 b/w  eff  504.1 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=1.0e-06;mean_rel_err=1.3e-09;replicas=61;pad
+[120/474] dasp|llama2-7b-nm50,layer16_v_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[121/474] macko|llama2-7b-nm50,layer16_o_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.52 us (p10    26.62, p90    28.35)   10.01 b/w  eff  762.7 GB/s  dense-eq 1219.3 GB/s  2535 MHz  max_rel_err=2.5e-05;mean_rel_err=6.1e-08;replicas=15;pad
+[122/474] dasp|llama2-7b-nm50,layer16_o_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 22.90 us warm (its cusparse 40.8 us)  verify=FAILED
+[123/474] macko|llama2-7b-nm50,layer16_o_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.78 us (p10    26.62, p90    27.62)    9.93 b/w  eff  777.7 GB/s  dense-eq 1252.8 GB/s  2535 MHz  max_rel_err=1.2e-05;mean_rel_err=1.4e-08;replicas=16;pad
+[124/474] dasp|llama2-7b-nm50,layer16_o_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.90 us warm (its cusparse 40.2 us)  verify=FAILED
+[125/474] macko|llama2-7b-nm50,layer16_o_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.53 us (p10    21.50, p90    22.72)    8.03 b/w  eff  747.1 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=6.7e-06;mean_rel_err=1.7e-08;replicas=19;pad
+[126/474] dasp|llama2-7b-nm50,layer16_o_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.70 us warm (its cusparse 27.2 us)  verify=FAILED
+[127/474] macko|llama2-7b-nm50,layer16_o_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.22, p90    18.43)    6.08 b/w  eff  732.5 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.3e-07;replicas=25;pad
+[128/474] dasp|llama2-7b-nm50,layer16_o_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.5 us)  verify=FAILED
+[129/474] macko|llama2-7b-nm50,layer16_o_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.24 us (p10    13.31, p90    15.07)    4.21 b/w  eff  619.9 GB/s  dense-eq 2356.4 GB/s  2535 MHz  max_rel_err=1.4e-05;mean_rel_err=2.3e-08;replicas=36;pad
+[130/474] dasp|llama2-7b-nm50,layer16_o_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.40 us warm (its cusparse 13.9 us)  verify=FAILED
+[131/474] macko|llama2-7b-nm50,layer16_o_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     11.26 us (p10    10.24, p90    12.19)    2.54 b/w  eff  472.0 GB/s  dense-eq 2978.9 GB/s  2535 MHz  max_rel_err=1.5e-05;mean_rel_err=2.1e-08;replicas=60;pad
+[132/474] dasp|llama2-7b-nm50,layer16_o_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[133/474] macko|llama2-7b-nm50,layer16_gate_proj,sparsegpt_retrained|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.14 us (p10    65.54, p90    66.56)   10.01 b/w  eff  852.8 GB/s  dense-eq 1363.4 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=1.3e-07;replicas=6;padd
+[134/474] dasp|llama2-7b-nm50,layer16_gate_proj,sparsegpt_retrained|50
+   dasp_fp16 M=11008 K=4096 sp=50: 156.20 us warm (its cusparse 151.4 us)  verify=FAILED
+[135/474] macko|llama2-7b-nm50,layer16_gate_proj,wanda|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     63.17 us (p10    62.46, p90    63.49)    9.63 b/w  eff  859.6 GB/s  dense-eq 1427.6 GB/s  2535 MHz  max_rel_err=6.2e-05;mean_rel_err=6.6e-08;replicas=6;padd
+[136/474] dasp|llama2-7b-nm50,layer16_gate_proj,wanda|50
+   dasp_fp16 M=11008 K=4096 sp=50: 146.50 us warm (its cusparse 145.3 us)  verify=FAILED
+[137/474] macko|llama2-7b-nm50,layer16_gate_proj,wanda|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     53.44 us (p10    53.25, p90    54.27)    8.00 b/w  eff  844.1 GB/s  dense-eq 1687.5 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=4.6e-08;replicas=7;padd
+[138/474] dasp|llama2-7b-nm50,layer16_gate_proj,wanda|60
+   dasp_fp16 M=11008 K=4096 sp=60: 129.60 us warm (its cusparse 120.5 us)  verify=FAILED
+[139/474] macko|llama2-7b-nm50,layer16_gate_proj,wanda|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     40.77 us (p10    39.94, p90    40.99)    6.03 b/w  eff  833.4 GB/s  dense-eq 2212.0 GB/s  2535 MHz  max_rel_err=7.2e-06;mean_rel_err=1.1e-08;replicas=10;pad
+[140/474] dasp|llama2-7b-nm50,layer16_gate_proj,wanda|70
+   dasp_fp16 M=11008 K=4096 sp=70: 93.50 us warm (its cusparse 88.2 us)  verify=FAILED
+[141/474] macko|llama2-7b-nm50,layer16_gate_proj,wanda|80
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=80     31.42 us (p10    30.72, p90    31.74)    4.12 b/w  eff  739.2 GB/s  dense-eq 2869.7 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=9.2e-08;replicas=14;pad
+[142/474] dasp|llama2-7b-nm50,layer16_gate_proj,wanda|80
+   dasp_fp16 M=11008 K=4096 sp=80: 28.70 us warm (its cusparse 30.0 us)  verify=FAILED
+[143/474] macko|llama2-7b-nm50,layer16_gate_proj,wanda|90
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=90     20.35 us (p10    19.46, p90    20.58)    2.46 b/w  eff  681.6 GB/s  dense-eq 4430.9 GB/s  2535 MHz  max_rel_err=9.9e-05;mean_rel_err=7.8e-08;replicas=23;pad
+[144/474] dasp|llama2-7b-nm50,layer16_gate_proj,wanda|90
+   dasp_fp16 M=11008 K=4096 sp=90: 17.50 us warm (its cusparse 15.1 us)  verify=FAILED
+[145/474] macko|llama2-7b-nm50,layer16_up_proj,sparsegpt_retrained|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     65.54 us (p10    65.38, p90    66.50)   10.01 b/w  eff  860.7 GB/s  dense-eq 1376.0 GB/s  2535 MHz  max_rel_err=7.5e-05;mean_rel_err=9.1e-08;replicas=6;padd
+[146/474] dasp|llama2-7b-nm50,layer16_up_proj,sparsegpt_retrained|50
+   dasp_fp16 M=11008 K=4096 sp=50: 157.00 us warm (its cusparse 151.2 us)  verify=FAILED
+[147/474] macko|llama2-7b-nm50,layer16_up_proj,wanda|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     63.78 us (p10    63.49, p90    64.51)    9.82 b/w  eff  867.5 GB/s  dense-eq 1414.0 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=1.5e-07;replicas=6;padd
+[148/474] dasp|llama2-7b-nm50,layer16_up_proj,wanda|50
+   dasp_fp16 M=11008 K=4096 sp=50: 147.70 us warm (its cusparse 148.4 us)  verify=FAILED
+[149/474] macko|llama2-7b-nm50,layer16_up_proj,wanda|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     53.41 us (p10    53.25, p90    54.27)    8.01 b/w  eff  844.9 GB/s  dense-eq 1688.5 GB/s  2535 MHz  max_rel_err=3.1e-04;mean_rel_err=2.5e-07;replicas=7;padd
+[150/474] dasp|llama2-7b-nm50,layer16_up_proj,wanda|60
+   dasp_fp16 M=11008 K=4096 sp=60: 130.50 us warm (its cusparse 120.5 us)  verify=FAILED
+[151/474] macko|llama2-7b-nm50,layer16_up_proj,wanda|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     40.90 us (p10    39.94, p90    41.28)    6.03 b/w  eff  830.8 GB/s  dense-eq 2205.0 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=3.2e-08;replicas=10;pad
+[152/474] dasp|llama2-7b-nm50,layer16_up_proj,wanda|70
+   dasp_fp16 M=11008 K=4096 sp=70: 94.20 us warm (its cusparse 88.1 us)  verify=FAILED
+[153/474] macko|llama2-7b-nm50,layer16_up_proj,wanda|80
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=80     31.39 us (p10    30.72, p90    31.74)    4.12 b/w  eff  740.0 GB/s  dense-eq 2872.6 GB/s  2535 MHz  max_rel_err=3.9e-05;mean_rel_err=5.9e-08;replicas=14;pad
+[154/474] dasp|llama2-7b-nm50,layer16_up_proj,wanda|80
+   dasp_fp16 M=11008 K=4096 sp=80: 28.50 us warm (its cusparse 29.8 us)  verify=FAILED
+[155/474] macko|llama2-7b-nm50,layer16_up_proj,wanda|90
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=90     20.32 us (p10    19.46, p90    20.67)    2.46 b/w  eff  682.6 GB/s  dense-eq 4437.9 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=2.4e-08;replicas=23;pad
+[156/474] dasp|llama2-7b-nm50,layer16_up_proj,wanda|90
+   dasp_fp16 M=11008 K=4096 sp=90: 17.50 us warm (its cusparse 15.1 us)  verify=FAILED
+[157/474] macko|llama2-7b-nm50,layer16_down_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     65.54 us (p10    64.58, p90    66.56)   10.00 b/w  eff  860.3 GB/s  dense-eq 1376.0 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=4.2e-08;replicas=6;padd
+[158/474] dasp|llama2-7b-nm50,layer16_down_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=11008 sp=50: 149.70 us warm (its cusparse 298.4 us)  verify=FAILED
+[159/474] macko|llama2-7b-nm50,layer16_down_proj,wanda|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     64.45 us (p10    63.49, p90    65.12)    9.94 b/w  eff  869.5 GB/s  dense-eq 1399.2 GB/s  2535 MHz  max_rel_err=1.4e-05;mean_rel_err=2.2e-08;replicas=6;padd
+[160/474] dasp|llama2-7b-nm50,layer16_down_proj,wanda|50
+   dasp_fp16 M=4096 K=11008 sp=50: 149.50 us warm (its cusparse 296.6 us)  verify=FAILED
+[161/474] macko|llama2-7b-nm50,layer16_down_proj,wanda|60
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=60     53.15 us (p10    52.22, p90    53.98)    7.99 b/w  eff  847.7 GB/s  dense-eq 1696.6 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=4.1e-07;replicas=7;padd
+[162/474] dasp|llama2-7b-nm50,layer16_down_proj,wanda|60
+   dasp_fp16 M=4096 K=11008 sp=60: 123.30 us warm (its cusparse 193.1 us)  verify=FAILED
+[163/474] macko|llama2-7b-nm50,layer16_down_proj,wanda|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     39.94 us (p10    39.90, p90    40.96)    6.02 b/w  eff  849.6 GB/s  dense-eq 2258.1 GB/s  2535 MHz  max_rel_err=8.0e-06;mean_rel_err=8.8e-09;replicas=10;pad
+[164/474] dasp|llama2-7b-nm50,layer16_down_proj,wanda|70
+   dasp_fp16 M=4096 K=11008 sp=70: 88.60 us warm (its cusparse 114.6 us)  verify=FAILED
+[165/474] macko|llama2-7b-nm50,layer16_down_proj,wanda|80
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=80     28.67 us (p10    28.61, p90    29.63)    4.12 b/w  eff  809.7 GB/s  dense-eq 3145.1 GB/s  2535 MHz  max_rel_err=7.1e-05;mean_rel_err=1.5e-07;replicas=14;pad
+[166/474] dasp|llama2-7b-nm50,layer16_down_proj,wanda|80
+   dasp_fp16 M=4096 K=11008 sp=80: 24.40 us warm (its cusparse 48.5 us)  verify=FAILED
+[167/474] macko|llama2-7b-nm50,layer16_down_proj,wanda|90
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=90     19.81 us (p10    19.36, p90    20.48)    2.46 b/w  eff  699.4 GB/s  dense-eq 4552.6 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=2.7e-07;replicas=23;pad
+[168/474] dasp|llama2-7b-nm50,layer16_down_proj,wanda|90
+   dasp_fp16 M=4096 K=11008 sp=90: 16.90 us warm (its cusparse 20.5 us)  verify=FAILED
+[169/474] macko|llama2-7b-nm50,layer31_q_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.26 us (p10    27.58, p90    28.67)   10.01 b/w  eff  743.1 GB/s  dense-eq 1187.5 GB/s  2535 MHz  max_rel_err=6.6e-05;mean_rel_err=1.3e-07;replicas=15;pad
+[170/474] dasp|llama2-7b-nm50,layer31_q_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 22.60 us warm (its cusparse 41.4 us)  verify=FAILED
+[171/474] macko|llama2-7b-nm50,layer31_q_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     25.60 us (p10    25.60, p90    26.62)    9.23 b/w  eff  756.5 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=1.8e-07;replicas=17;pad
+[172/474] dasp|llama2-7b-nm50,layer31_q_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 20.90 us warm (its cusparse 35.1 us)  verify=FAILED
+[173/474] macko|llama2-7b-nm50,layer31_q_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     21.50 us (p10    21.50, p90    22.53)    7.76 b/w  eff  757.1 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=7.6e-06;mean_rel_err=1.5e-08;replicas=20;pad
+[174/474] dasp|llama2-7b-nm50,layer31_q_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.20 us warm (its cusparse 26.2 us)  verify=FAILED
+[175/474] macko|llama2-7b-nm50,layer31_q_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.22, p90    18.43)    5.98 b/w  eff  720.0 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=5.6e-07;mean_rel_err=7.2e-10;replicas=26;pad
+[176/474] dasp|llama2-7b-nm50,layer31_q_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.40 us warm (its cusparse 20.2 us)  verify=FAILED
+[177/474] macko|llama2-7b-nm50,layer31_q_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.18 us (p10    13.31, p90    14.34)    4.12 b/w  eff  609.1 GB/s  dense-eq 2367.0 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=2.1e-07;replicas=37;pad
+[178/474] dasp|llama2-7b-nm50,layer31_q_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[179/474] macko|llama2-7b-nm50,layer31_q_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.14)    2.46 b/w  eff  504.1 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=1.9e-05;mean_rel_err=3.0e-08;replicas=61;pad
+[180/474] dasp|llama2-7b-nm50,layer31_q_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[181/474] macko|llama2-7b-nm50,layer31_k_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.48 us (p10    27.65, p90    28.70)   10.01 b/w  eff  737.5 GB/s  dense-eq 1178.2 GB/s  2535 MHz  max_rel_err=1.4e-05;mean_rel_err=3.9e-08;replicas=15;pad
+[182/474] dasp|llama2-7b-nm50,layer31_k_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 26.30 us warm (its cusparse 41.4 us)  verify=FAILED
+[183/474] macko|llama2-7b-nm50,layer31_k_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     25.86 us (p10    25.60, p90    26.62)    9.14 b/w  eff  741.0 GB/s  dense-eq 1297.7 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=6.2e-08;replicas=17;pad
+[184/474] dasp|llama2-7b-nm50,layer31_k_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 24.30 us warm (its cusparse 34.6 us)  verify=FAILED
+[185/474] macko|llama2-7b-nm50,layer31_k_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     21.76 us (p10    21.31, p90    22.53)    7.69 b/w  eff  741.4 GB/s  dense-eq 1542.0 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=3.6e-07;replicas=20;pad
+[186/474] dasp|llama2-7b-nm50,layer31_k_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 22.80 us warm (its cusparse 25.9 us)  verify=FAILED
+[187/474] macko|llama2-7b-nm50,layer31_k_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    16.77, p90    18.43)    5.95 b/w  eff  716.9 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=9.8e-07;mean_rel_err=2.9e-09;replicas=26;pad
+[188/474] dasp|llama2-7b-nm50,layer31_k_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 19.30 us warm (its cusparse 20.0 us)  verify=FAILED
+[189/474] macko|llama2-7b-nm50,layer31_k_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.21 us (p10    13.31, p90    15.10)    4.11 b/w  eff  607.2 GB/s  dense-eq 2361.7 GB/s  2535 MHz  max_rel_err=8.4e-06;mean_rel_err=1.3e-08;replicas=37;pad
+[190/474] dasp|llama2-7b-nm50,layer31_k_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 17.00 us warm (its cusparse 13.8 us)  verify=FAILED
+[191/474] macko|llama2-7b-nm50,layer31_k_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.17)    2.46 b/w  eff  504.2 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=4.3e-06;mean_rel_err=7.5e-09;replicas=61;pad
+[192/474] dasp|llama2-7b-nm50,layer31_k_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 13.00 us warm (its cusparse 8.7 us)  verify=FAILED
+[193/474] macko|llama2-7b-nm50,layer31_v_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    26.62, p90    28.22)   10.01 b/w  eff  759.1 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=4.1e-05;mean_rel_err=6.4e-08;replicas=15;pad
+[194/474] dasp|llama2-7b-nm50,layer31_v_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 22.60 us warm (its cusparse 39.9 us)  verify=FAILED
+[195/474] macko|llama2-7b-nm50,layer31_v_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.62 us (p10    26.46, p90    27.46)    9.70 b/w  eff  763.8 GB/s  dense-eq 1260.3 GB/s  2535 MHz  max_rel_err=5.2e-06;mean_rel_err=6.6e-09;replicas=16;pad
+[196/474] dasp|llama2-7b-nm50,layer31_v_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.40 us warm (its cusparse 37.7 us)  verify=FAILED
+[197/474] macko|llama2-7b-nm50,layer31_v_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.53 us (p10    21.50, p90    22.53)    7.99 b/w  eff  743.4 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=1.6e-07;mean_rel_err=2.3e-10;replicas=19;pad
+[198/474] dasp|llama2-7b-nm50,layer31_v_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.0 us)  verify=FAILED
+[199/474] macko|llama2-7b-nm50,layer31_v_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.06, p90    18.43)    6.03 b/w  eff  726.2 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=6.5e-07;mean_rel_err=8.4e-10;replicas=25;pad
+[200/474] dasp|llama2-7b-nm50,layer31_v_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[201/474] macko|llama2-7b-nm50,layer31_v_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.24 us (p10    13.31, p90    14.53)    4.12 b/w  eff  607.0 GB/s  dense-eq 2356.4 GB/s  2535 MHz  max_rel_err=1.6e-06;mean_rel_err=1.9e-09;replicas=37;pad
+[202/474] dasp|llama2-7b-nm50,layer31_v_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[203/474] macko|llama2-7b-nm50,layer31_v_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.07)    2.46 b/w  eff  504.1 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=2.4e-07;mean_rel_err=2.8e-10;replicas=61;pad
+[204/474] dasp|llama2-7b-nm50,layer31_v_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[205/474] macko|llama2-7b-nm50,layer31_o_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    26.66, p90    28.67)   10.01 b/w  eff  759.1 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=8.2e-08;mean_rel_err=4.4e-10;replicas=15;pad
+[206/474] dasp|llama2-7b-nm50,layer31_o_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=4096 sp=50: 22.60 us warm (its cusparse 40.6 us)  verify=FAILED
+[207/474] macko|llama2-7b-nm50,layer31_o_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.62 us (p10    26.56, p90    27.65)    9.92 b/w  eff  781.2 GB/s  dense-eq 1260.3 GB/s  2535 MHz  max_rel_err=2.5e-06;mean_rel_err=6.8e-09;replicas=16;pad
+[208/474] dasp|llama2-7b-nm50,layer31_o_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 39.8 us)  verify=FAILED
+[209/474] macko|llama2-7b-nm50,layer31_o_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.53 us (p10    21.50, p90    23.14)    8.02 b/w  eff  746.7 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=9.5e-06;mean_rel_err=5.9e-08;replicas=19;pad
+[210/474] dasp|llama2-7b-nm50,layer31_o_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[211/474] macko|llama2-7b-nm50,layer31_o_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.18, p90    18.43)    6.09 b/w  eff  734.0 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=4.1e-05;mean_rel_err=1.2e-07;replicas=25;pad
+[212/474] dasp|llama2-7b-nm50,layer31_o_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[213/474] macko|llama2-7b-nm50,layer31_o_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.53)    4.26 b/w  eff  622.6 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=9.1e-05;mean_rel_err=3.7e-07;replicas=36;pad
+[214/474] dasp|llama2-7b-nm50,layer31_o_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.40 us warm (its cusparse 13.8 us)  verify=FAILED
+[215/474] macko|llama2-7b-nm50,layer31_o_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     11.26 us (p10    10.85, p90    12.00)    2.64 b/w  eff  492.3 GB/s  dense-eq 2978.9 GB/s  2535 MHz  max_rel_err=5.0e-05;mean_rel_err=1.7e-07;replicas=57;pad
+[216/474] dasp|llama2-7b-nm50,layer31_o_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.50 us warm (its cusparse 8.6 us)  verify=FAILED
+[217/474] macko|llama2-7b-nm50,layer31_gate_proj,sparsegpt_retrained|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.56 us (p10    65.54, p90    67.30)   10.01 b/w  eff  847.5 GB/s  dense-eq 1354.8 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=1.6e-07;replicas=6;padd
+[218/474] dasp|llama2-7b-nm50,layer31_gate_proj,sparsegpt_retrained|50
+   dasp_fp16 M=11008 K=4096 sp=50: 154.30 us warm (its cusparse 151.3 us)  verify=FAILED
+[219/474] macko|llama2-7b-nm50,layer31_gate_proj,wanda|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     62.62 us (p10    62.46, p90    63.49)    9.65 b/w  eff  868.5 GB/s  dense-eq 1440.0 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=2.5e-07;replicas=6;padd
+[220/474] dasp|llama2-7b-nm50,layer31_gate_proj,wanda|50
+   dasp_fp16 M=11008 K=4096 sp=50: 146.70 us warm (its cusparse 145.7 us)  verify=FAILED
+[221/474] macko|llama2-7b-nm50,layer31_gate_proj,wanda|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     53.25 us (p10    52.99, p90    54.21)    8.00 b/w  eff  846.6 GB/s  dense-eq 1693.5 GB/s  2535 MHz  max_rel_err=2.6e-05;mean_rel_err=4.5e-08;replicas=7;padd
+[222/474] dasp|llama2-7b-nm50,layer31_gate_proj,wanda|60
+   dasp_fp16 M=11008 K=4096 sp=60: 129.70 us warm (its cusparse 120.4 us)  verify=FAILED
+[223/474] macko|llama2-7b-nm50,layer31_gate_proj,wanda|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     40.83 us (p10    39.94, p90    40.96)    6.03 b/w  eff  832.1 GB/s  dense-eq 2208.5 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.8e-07;replicas=10;pad
+[224/474] dasp|llama2-7b-nm50,layer31_gate_proj,wanda|70
+   dasp_fp16 M=11008 K=4096 sp=70: 93.30 us warm (its cusparse 88.0 us)  verify=FAILED
+[225/474] macko|llama2-7b-nm50,layer31_gate_proj,wanda|80
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=80     30.82 us (p10    30.72, p90    31.74)    4.12 b/w  eff  753.8 GB/s  dense-eq 2926.3 GB/s  2535 MHz  max_rel_err=6.3e-05;mean_rel_err=7.9e-08;replicas=14;pad
+[226/474] dasp|llama2-7b-nm50,layer31_gate_proj,wanda|80
+   dasp_fp16 M=11008 K=4096 sp=80: 28.60 us warm (its cusparse 29.8 us)  verify=FAILED
+[227/474] macko|llama2-7b-nm50,layer31_gate_proj,wanda|90
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=90     20.48 us (p10    19.46, p90    23.52)    2.46 b/w  eff  677.3 GB/s  dense-eq 4403.2 GB/s  2535 MHz  max_rel_err=3.5e-05;mean_rel_err=2.5e-08;replicas=23;pad
+[228/474] dasp|llama2-7b-nm50,layer31_gate_proj,wanda|90
+   dasp_fp16 M=11008 K=4096 sp=90: 17.50 us warm (its cusparse 15.1 us)  verify=FAILED
+[229/474] macko|llama2-7b-nm50,layer31_up_proj,sparsegpt_retrained|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.21 us (p10    65.54, p90    66.56)   10.01 b/w  eff  852.0 GB/s  dense-eq 1362.0 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=1.6e-07;replicas=6;padd
+[230/474] dasp|llama2-7b-nm50,layer31_up_proj,sparsegpt_retrained|50
+   dasp_fp16 M=11008 K=4096 sp=50: 158.10 us warm (its cusparse 151.2 us)  verify=FAILED
+[231/474] macko|llama2-7b-nm50,layer31_up_proj,wanda|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     63.49 us (p10    63.17, p90    64.42)    9.75 b/w  eff  865.9 GB/s  dense-eq 1420.4 GB/s  2535 MHz  max_rel_err=5.9e-05;mean_rel_err=5.6e-08;replicas=6;padd
+[232/474] dasp|llama2-7b-nm50,layer31_up_proj,wanda|50
+   dasp_fp16 M=11008 K=4096 sp=50: 146.00 us warm (its cusparse 147.2 us)  verify=FAILED
+[233/474] macko|llama2-7b-nm50,layer31_up_proj,wanda|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     53.25 us (p10    53.06, p90    54.18)    7.98 b/w  eff  845.1 GB/s  dense-eq 1693.5 GB/s  2535 MHz  max_rel_err=9.9e-06;mean_rel_err=2.9e-08;replicas=7;padd
+[234/474] dasp|llama2-7b-nm50,layer31_up_proj,wanda|60
+   dasp_fp16 M=11008 K=4096 sp=60: 129.40 us warm (its cusparse 120.1 us)  verify=FAILED
+[235/474] macko|llama2-7b-nm50,layer31_up_proj,wanda|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     40.77 us (p10    39.94, p90    41.60)    6.02 b/w  eff  832.8 GB/s  dense-eq 2212.0 GB/s  2535 MHz  max_rel_err=4.4e-06;mean_rel_err=7.1e-09;replicas=10;pad
+[236/474] dasp|llama2-7b-nm50,layer31_up_proj,wanda|70
+   dasp_fp16 M=11008 K=4096 sp=70: 93.30 us warm (its cusparse 88.0 us)  verify=FAILED
+[237/474] macko|llama2-7b-nm50,layer31_up_proj,wanda|80
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=80     31.42 us (p10    30.72, p90    31.74)    4.12 b/w  eff  739.3 GB/s  dense-eq 2869.7 GB/s  2535 MHz  max_rel_err=2.7e-05;mean_rel_err=3.3e-08;replicas=14;pad
+[238/474] dasp|llama2-7b-nm50,layer31_up_proj,wanda|80
+   dasp_fp16 M=11008 K=4096 sp=80: 28.70 us warm (its cusparse 29.9 us)  verify=FAILED
+[239/474] macko|llama2-7b-nm50,layer31_up_proj,wanda|90
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=90     20.48 us (p10    19.46, p90    21.12)    2.46 b/w  eff  677.4 GB/s  dense-eq 4403.2 GB/s  2535 MHz  max_rel_err=1.7e-06;mean_rel_err=1.8e-09;replicas=23;pad
+[240/474] dasp|llama2-7b-nm50,layer31_up_proj,wanda|90
+   dasp_fp16 M=11008 K=4096 sp=90: 17.40 us warm (its cusparse 15.0 us)  verify=FAILED
+[241/474] macko|llama2-7b-nm50,layer31_down_proj,sparsegpt_retrained|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     64.51 us (p10    64.22, p90    65.50)   10.00 b/w  eff  873.9 GB/s  dense-eq 1397.8 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.9e-07;replicas=6;padd
+[242/474] dasp|llama2-7b-nm50,layer31_down_proj,sparsegpt_retrained|50
+   dasp_fp16 M=4096 K=11008 sp=50: 150.10 us warm (its cusparse 304.7 us)  verify=FAILED
+[243/474] macko|llama2-7b-nm50,layer31_down_proj,wanda|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     64.32 us (p10    63.49, p90    64.51)    9.94 b/w  eff  870.9 GB/s  dense-eq 1402.0 GB/s  2535 MHz  max_rel_err=5.4e-05;mean_rel_err=6.5e-08;replicas=6;padd
+[244/474] dasp|llama2-7b-nm50,layer31_down_proj,wanda|50
+   dasp_fp16 M=4096 K=11008 sp=50: 149.60 us warm (its cusparse 299.9 us)  verify=FAILED
+[245/474] macko|llama2-7b-nm50,layer31_down_proj,wanda|60
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=60     53.22 us (p10    52.22, p90    54.27)    8.00 b/w  eff  847.8 GB/s  dense-eq 1694.6 GB/s  2535 MHz  max_rel_err=1.5e-05;mean_rel_err=3.5e-08;replicas=7;padd
+[246/474] dasp|llama2-7b-nm50,layer31_down_proj,wanda|60
+   dasp_fp16 M=4096 K=11008 sp=60: 123.50 us warm (its cusparse 191.9 us)  verify=FAILED
+[247/474] macko|llama2-7b-nm50,layer31_down_proj,wanda|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     39.94 us (p10    39.81, p90    40.86)    6.02 b/w  eff  849.9 GB/s  dense-eq 2258.1 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=1.5e-07;replicas=10;pad
+[248/474] dasp|llama2-7b-nm50,layer31_down_proj,wanda|70
+   dasp_fp16 M=4096 K=11008 sp=70: 88.70 us warm (its cusparse 114.6 us)  verify=FAILED
+[249/474] macko|llama2-7b-nm50,layer31_down_proj,wanda|80
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=80     28.67 us (p10    28.48, p90    29.54)    4.12 b/w  eff  809.8 GB/s  dense-eq 3145.1 GB/s  2535 MHz  max_rel_err=2.2e-06;mean_rel_err=2.5e-09;replicas=14;pad
+[250/474] dasp|llama2-7b-nm50,layer31_down_proj,wanda|80
+   dasp_fp16 M=4096 K=11008 sp=80: 24.40 us warm (its cusparse 48.6 us)  verify=FAILED
+[251/474] macko|llama2-7b-nm50,layer31_down_proj,wanda|90
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=90     19.55 us (p10    19.07, p90    20.48)    2.46 b/w  eff  708.5 GB/s  dense-eq 4612.2 GB/s  2535 MHz  max_rel_err=4.5e-05;mean_rel_err=1.9e-07;replicas=23;pad
+[252/474] dasp|llama2-7b-nm50,layer31_down_proj,wanda|90
+   dasp_fp16 M=4096 K=11008 sp=90: 16.90 us warm (its cusparse 20.5 us)  verify=FAILED
+[253/474] macko|llama2-7b-nm70,layer00_q_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     22.53 us (p10    21.50, p90    23.55)    6.11 b/w  eff  568.5 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=2.8e-07;replicas=25;pad
+[254/474] dasp|llama2-7b-nm70,layer00_q_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 21.70 us warm (its cusparse 23.5 us)  verify=FAILED
+[255/474] macko|llama2-7b-nm70,layer00_k_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     21.47 us (p10    20.45, p90    22.24)    6.10 b/w  eff  595.5 GB/s  dense-eq 1562.7 GB/s  2535 MHz  max_rel_err=6.1e-05;mean_rel_err=1.5e-07;replicas=25;pad
+[256/474] dasp|llama2-7b-nm70,layer00_k_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 20.50 us warm (its cusparse 21.8 us)  verify=FAILED
+[257/474] macko|llama2-7b-nm70,layer00_v_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     21.50 us (p10    20.48, p90    22.53)    6.06 b/w  eff  591.4 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=4.0e-07;replicas=25;pad
+[258/474] dasp|llama2-7b-nm70,layer00_v_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 16.10 us warm (its cusparse 23.4 us)  verify=FAILED
+[259/474] macko|llama2-7b-nm70,layer00_o_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    17.41, p90    18.59)    6.03 b/w  eff  686.6 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=2.0e-05;mean_rel_err=3.1e-08;replicas=25;pad
+[260/474] dasp|llama2-7b-nm70,layer00_o_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 16.10 us warm (its cusparse 20.3 us)  verify=FAILED
+[261/474] macko|llama2-7b-nm70,layer00_gate_proj,sparsegpt_retrained|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     43.87 us (p10    43.01, p90    44.06)    6.03 b/w  eff  774.6 GB/s  dense-eq 2055.5 GB/s  2535 MHz  max_rel_err=2.1e-05;mean_rel_err=2.2e-08;replicas=10;pad
+[262/474] dasp|llama2-7b-nm70,layer00_gate_proj,sparsegpt_retrained|70
+   dasp_fp16 M=11008 K=4096 sp=70: 97.60 us warm (its cusparse 88.0 us)  verify=FAILED
+[263/474] macko|llama2-7b-nm70,layer00_up_proj,sparsegpt_retrained|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     41.98 us (p10    41.70, p90    42.66)    6.03 b/w  eff  809.4 GB/s  dense-eq 2147.9 GB/s  2535 MHz  max_rel_err=5.1e-05;mean_rel_err=2.4e-08;replicas=10;pad
+[264/474] dasp|llama2-7b-nm70,layer00_up_proj,sparsegpt_retrained|70
+   dasp_fp16 M=11008 K=4096 sp=70: 97.60 us warm (its cusparse 88.0 us)  verify=FAILED
+[265/474] macko|llama2-7b-nm70,layer00_down_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     45.73 us (p10    45.06, p90    46.08)    6.02 b/w  eff  742.4 GB/s  dense-eq 1972.0 GB/s  2535 MHz  max_rel_err=5.8e-05;mean_rel_err=1.4e-07;replicas=10;pad
+[266/474] dasp|llama2-7b-nm70,layer00_down_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=11008 sp=70: 92.00 us warm (its cusparse 114.8 us)  verify=FAILED
+[267/474] macko|llama2-7b-nm70,layer16_q_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.35)    6.09 b/w  eff  656.4 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=4.5e-08;replicas=25;pad
+[268/474] dasp|llama2-7b-nm70,layer16_q_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 20.50 us warm (its cusparse 20.4 us)  verify=FAILED
+[269/474] macko|llama2-7b-nm70,layer16_k_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.48)    6.10 b/w  eff  658.0 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.7e-05;mean_rel_err=4.9e-08;replicas=25;pad
+[270/474] dasp|llama2-7b-nm70,layer16_k_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 20.60 us warm (its cusparse 20.5 us)  verify=FAILED
+[271/474] macko|llama2-7b-nm70,layer16_v_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    18.11, p90    19.46)    6.03 b/w  eff  686.3 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=1.5e-06;mean_rel_err=3.0e-09;replicas=25;pad
+[272/474] dasp|llama2-7b-nm70,layer16_v_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 16.10 us warm (its cusparse 20.7 us)  verify=FAILED
+[273/474] macko|llama2-7b-nm70,layer16_o_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.39 us (p10    18.43, p90    20.35)    6.03 b/w  eff  652.1 GB/s  dense-eq 1730.3 GB/s  2535 MHz  max_rel_err=1.5e-06;mean_rel_err=3.0e-09;replicas=25;pad
+[274/474] dasp|llama2-7b-nm70,layer16_o_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.70 us warm (its cusparse 20.4 us)  verify=FAILED
+[275/474] macko|llama2-7b-nm70,layer16_gate_proj,sparsegpt_retrained|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     43.14 us (p10    43.01, p90    44.03)    6.04 b/w  eff  788.6 GB/s  dense-eq 2090.5 GB/s  2535 MHz  max_rel_err=5.4e-05;mean_rel_err=3.9e-08;replicas=10;pad
+[276/474] dasp|llama2-7b-nm70,layer16_gate_proj,sparsegpt_retrained|70
+   dasp_fp16 M=11008 K=4096 sp=70: 99.80 us warm (its cusparse 88.0 us)  verify=FAILED
+[277/474] macko|llama2-7b-nm70,layer16_up_proj,sparsegpt_retrained|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     41.98 us (p10    41.73, p90    42.82)    6.03 b/w  eff  809.5 GB/s  dense-eq 2147.9 GB/s  2535 MHz  max_rel_err=3.5e-07;mean_rel_err=6.7e-10;replicas=10;pad
+[278/474] dasp|llama2-7b-nm70,layer16_up_proj,sparsegpt_retrained|70
+   dasp_fp16 M=11008 K=4096 sp=70: 99.20 us warm (its cusparse 88.0 us)  verify=FAILED
+[279/474] macko|llama2-7b-nm70,layer16_down_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     42.88 us (p10    41.98, p90    43.87)    6.02 b/w  eff  791.8 GB/s  dense-eq 2103.0 GB/s  2535 MHz  max_rel_err=8.0e-06;mean_rel_err=9.8e-09;replicas=10;pad
+[280/474] dasp|llama2-7b-nm70,layer16_down_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=11008 sp=70: 91.90 us warm (its cusparse 114.7 us)  verify=FAILED
+[281/474] macko|llama2-7b-nm70,layer31_q_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     20.22 us (p10    18.43, p90    20.48)    6.07 b/w  eff  629.0 GB/s  dense-eq 1659.1 GB/s  2535 MHz  max_rel_err=2.9e-07;mean_rel_err=3.6e-10;replicas=25;pad
+[282/474] dasp|llama2-7b-nm70,layer31_q_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 20.80 us warm (its cusparse 20.2 us)  verify=FAILED
+[283/474] macko|llama2-7b-nm70,layer31_k_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.48)    6.08 b/w  eff  654.9 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=4.9e-07;mean_rel_err=1.1e-09;replicas=25;pad
+[284/474] dasp|llama2-7b-nm70,layer31_k_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 21.00 us warm (its cusparse 20.2 us)  verify=FAILED
+[285/474] macko|llama2-7b-nm70,layer31_v_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.62 us (p10    18.11, p90    19.46)    6.04 b/w  eff  679.6 GB/s  dense-eq 1801.7 GB/s  2535 MHz  max_rel_err=2.1e-05;mean_rel_err=2.6e-08;replicas=25;pad
+[286/474] dasp|llama2-7b-nm70,layer31_v_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 16.10 us warm (its cusparse 20.4 us)  verify=FAILED
+[287/474] macko|llama2-7b-nm70,layer31_o_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.48)    6.03 b/w  eff  649.9 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.6e-05;mean_rel_err=7.9e-08;replicas=25;pad
+[288/474] dasp|llama2-7b-nm70,layer31_o_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.80 us warm (its cusparse 20.4 us)  verify=FAILED
+[289/474] macko|llama2-7b-nm70,layer31_gate_proj,sparsegpt_retrained|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     44.03 us (p10    43.26, p90    44.26)    6.04 b/w  eff  772.8 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=4.3e-04;mean_rel_err=6.6e-07;replicas=10;pad
+[290/474] dasp|llama2-7b-nm70,layer31_gate_proj,sparsegpt_retrained|70
+   dasp_fp16 M=11008 K=4096 sp=70: 100.10 us warm (its cusparse 88.1 us)  verify=FAILED
+[291/474] macko|llama2-7b-nm70,layer31_up_proj,sparsegpt_retrained|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     43.01 us (p10    42.66, p90    43.68)    6.03 b/w  eff  790.7 GB/s  dense-eq 2096.8 GB/s  2550 MHz  max_rel_err=1.2e-04;mean_rel_err=1.5e-07;replicas=10;pad
+[292/474] dasp|llama2-7b-nm70,layer31_up_proj,sparsegpt_retrained|70
+   dasp_fp16 M=11008 K=4096 sp=70: 103.10 us warm (its cusparse 87.9 us)  verify=FAILED
+[293/474] macko|llama2-7b-nm70,layer31_down_proj,sparsegpt_retrained|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     42.66 us (p10    41.76, p90    43.97)    6.02 b/w  eff  795.8 GB/s  dense-eq 2114.1 GB/s  2535 MHz  max_rel_err=5.0e-07;mean_rel_err=7.8e-10;replicas=10;pad
+[294/474] dasp|llama2-7b-nm70,layer31_down_proj,sparsegpt_retrained|70
+   dasp_fp16 M=4096 K=11008 sp=70: 91.80 us warm (its cusparse 114.7 us)  verify=FAILED
+[295/474] macko|opt-6.7b,layer00_k_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.62 us (p10    26.62, p90    27.65)   10.01 b/w  eff  760.0 GB/s  dense-eq 1215.0 GB/s  2535 MHz  max_rel_err=4.4e-05;mean_rel_err=8.8e-08;replicas=15;pad
+[296/474] dasp|opt-6.7b,layer00_k_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[297/474] macko|opt-6.7b,layer00_k_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.43 us (p10    21.50, p90    22.53)    8.01 b/w  eff  748.7 GB/s  dense-eq 1495.8 GB/s  2535 MHz  max_rel_err=3.5e-04;mean_rel_err=6.5e-07;replicas=19;pad
+[298/474] dasp|opt-6.7b,layer00_k_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[299/474] macko|opt-6.7b,layer00_k_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.02, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=6.0e-06;mean_rel_err=1.1e-08;replicas=25;pad
+[300/474] dasp|opt-6.7b,layer00_k_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.4 us)  verify=FAILED
+[301/474] macko|opt-6.7b,layer00_k_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    15.01)    4.12 b/w  eff  603.1 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=6.0e-07;replicas=37;pad
+[302/474] dasp|opt-6.7b,layer00_k_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[303/474] macko|opt-6.7b,layer00_k_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.17)    2.46 b/w  eff  504.4 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=1.8e-06;mean_rel_err=5.7e-09;replicas=61;pad
+[304/474] dasp|opt-6.7b,layer00_k_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[305/474] macko|opt-6.7b,layer00_v_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.49 us (p10    26.62, p90    27.65)   10.01 b/w  eff  763.5 GB/s  dense-eq 1220.7 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=1.1e-06;replicas=15;pad
+[306/474] dasp|opt-6.7b,layer00_v_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[307/474] macko|opt-6.7b,layer00_v_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.40 us (p10    21.50, p90    23.20)    8.01 b/w  eff  749.7 GB/s  dense-eq 1498.0 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=2.0e-07;replicas=19;pad
+[308/474] dasp|opt-6.7b,layer00_v_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[309/474] macko|opt-6.7b,layer00_v_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.15, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=6.9e-05;mean_rel_err=2.4e-07;replicas=25;pad
+[310/474] dasp|opt-6.7b,layer00_v_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.4 us)  verify=FAILED
+[311/474] macko|opt-6.7b,layer00_v_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.30 us (p10    13.31, p90    15.04)    4.12 b/w  eff  604.4 GB/s  dense-eq 2345.8 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=2.8e-07;replicas=37;pad
+[312/474] dasp|opt-6.7b,layer00_v_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[313/474] macko|opt-6.7b,layer00_v_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.41, p90    11.04)    2.46 b/w  eff  504.2 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=1.4e-07;replicas=61;pad
+[314/474] dasp|opt-6.7b,layer00_v_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[315/474] macko|opt-6.7b,layer00_q_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.58 us (p10    26.62, p90    27.65)   10.01 b/w  eff  760.9 GB/s  dense-eq 1216.4 GB/s  2535 MHz  max_rel_err=7.6e-05;mean_rel_err=3.0e-07;replicas=15;pad
+[316/474] dasp|opt-6.7b,layer00_q_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[317/474] macko|opt-6.7b,layer00_q_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.43 us (p10    21.50, p90    22.53)    8.01 b/w  eff  748.7 GB/s  dense-eq 1495.8 GB/s  2535 MHz  max_rel_err=8.2e-05;mean_rel_err=2.2e-07;replicas=19;pad
+[318/474] dasp|opt-6.7b,layer00_q_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[319/474] macko|opt-6.7b,layer00_q_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.12, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.2e-05;mean_rel_err=4.3e-08;replicas=25;pad
+[320/474] dasp|opt-6.7b,layer00_q_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[321/474] macko|opt-6.7b,layer00_q_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.30 us (p10    13.31, p90    15.04)    4.12 b/w  eff  604.3 GB/s  dense-eq 2345.8 GB/s  2535 MHz  max_rel_err=1.5e-05;mean_rel_err=4.1e-08;replicas=37;pad
+[322/474] dasp|opt-6.7b,layer00_q_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[323/474] macko|opt-6.7b,layer00_q_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.44, p90    11.07)    2.46 b/w  eff  504.3 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=1.7e-05;mean_rel_err=2.7e-08;replicas=61;pad
+[324/474] dasp|opt-6.7b,layer00_q_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[325/474] macko|opt-6.7b,layer00_out_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.55 us (p10    26.62, p90    27.65)   10.01 b/w  eff  762.0 GB/s  dense-eq 1217.9 GB/s  2535 MHz  max_rel_err=1.9e-06;mean_rel_err=1.4e-07;replicas=15;pad
+[326/474] dasp|opt-6.7b,layer00_out_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[327/474] macko|opt-6.7b,layer00_out_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.43 us (p10    21.50, p90    22.53)    8.04 b/w  eff  751.4 GB/s  dense-eq 1495.8 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=1.1e-06;replicas=19;pad
+[328/474] dasp|opt-6.7b,layer00_out_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[329/474] macko|opt-6.7b,layer00_out_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.40 us (p10    17.41, p90    18.43)    6.17 b/w  eff  703.6 GB/s  dense-eq 1823.6 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=3.0e-07;replicas=25;pad
+[330/474] dasp|opt-6.7b,layer00_out_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.60 us warm (its cusparse 20.4 us)  verify=FAILED
+[331/474] macko|opt-6.7b,layer00_out_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    15.26)    4.50 b/w  eff  658.4 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=1.3e-06;mean_rel_err=6.0e-08;replicas=34;pad
+[332/474] dasp|opt-6.7b,layer00_out_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.60 us warm (its cusparse 13.8 us)  verify=FAILED
+[333/474] macko|opt-6.7b,layer00_out_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     11.26 us (p10    10.94, p90    12.22)    2.86 b/w  eff  532.9 GB/s  dense-eq 2978.9 GB/s  2535 MHz  max_rel_err=4.2e-08;mean_rel_err=2.1e-10;replicas=53;pad
+[334/474] dasp|opt-6.7b,layer00_out_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.30 us warm (its cusparse 8.5 us)  verify=FAILED
+[335/474] macko|opt-6.7b,layer00_fc1,wanda|50
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=50     95.23 us (p10    95.04, p90    96.26)   10.01 b/w  eff  881.6 GB/s  dense-eq 1409.4 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=2.7e-07;replicas=4;padd
+[336/474] dasp|opt-6.7b,layer00_fc1,wanda|50
+   dasp_fp16 M=16384 K=4096 sp=50: 217.60 us warm (its cusparse 217.7 us)  verify=FAILED
+[337/474] macko|opt-6.7b,layer00_fc1,wanda|60
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=60     77.44 us (p10    76.80, p90    77.82)    8.01 b/w  eff  867.5 GB/s  dense-eq 1733.2 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=1.0e-07;replicas=5;padd
+[338/474] dasp|opt-6.7b,layer00_fc1,wanda|60
+   dasp_fp16 M=16384 K=4096 sp=60: 191.00 us warm (its cusparse 174.5 us)  verify=FAILED
+[339/474] macko|opt-6.7b,layer00_fc1,wanda|70
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=70     59.04 us (p10    58.37, p90    59.39)    6.03 b/w  eff  856.6 GB/s  dense-eq 2273.3 GB/s  2535 MHz  max_rel_err=1.2e-05;mean_rel_err=2.4e-08;replicas=7;padd
+[340/474] dasp|opt-6.7b,layer00_fc1,wanda|70
+   dasp_fp16 M=16384 K=4096 sp=70: 138.20 us warm (its cusparse 132.3 us)  verify=FAILED
+[341/474] macko|opt-6.7b,layer00_fc1,wanda|80
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=80     43.71 us (p10    43.01, p90    44.03)    4.12 b/w  eff  791.2 GB/s  dense-eq 3070.5 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.6e-07;replicas=10;pad
+[342/474] dasp|opt-6.7b,layer00_fc1,wanda|80
+   dasp_fp16 M=16384 K=4096 sp=80: 112.10 us warm (its cusparse 80.8 us)  verify=FAILED
+[343/474] macko|opt-6.7b,layer00_fc1,wanda|90
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=90     27.65 us (p10    27.52, p90    28.67)    2.46 b/w  eff  747.2 GB/s  dense-eq 4854.5 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=1.1e-07;replicas=16;pad
+[344/474] dasp|opt-6.7b,layer00_fc1,wanda|90
+   dasp_fp16 M=16384 K=4096 sp=90: 23.70 us warm (its cusparse 19.5 us)  verify=FAILED
+[345/474] macko|opt-6.7b,layer00_fc2,wanda|50
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=50     95.23 us (p10    94.21, p90    96.26)   10.00 b/w  eff  881.0 GB/s  dense-eq 1409.4 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=8.0e-07;replicas=4;padd
+[346/474] dasp|opt-6.7b,layer00_fc2,wanda|50
+   dasp_fp16 M=4096 K=16384 sp=50: 216.20 us warm (its cusparse 612.3 us)  verify=FAILED
+[347/474] macko|opt-6.7b,layer00_fc2,wanda|60
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=60     75.78 us (p10    74.75, p90    76.74)    8.00 b/w  eff  886.1 GB/s  dense-eq 1771.2 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=3.4e-07;replicas=5;padd
+[348/474] dasp|opt-6.7b,layer00_fc2,wanda|60
+   dasp_fp16 M=4096 K=16384 sp=60: 176.40 us warm (its cusparse 413.4 us)  verify=FAILED
+[349/474] macko|opt-6.7b,layer00_fc2,wanda|70
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=70     58.37 us (p10    58.34, p90    59.39)    6.02 b/w  eff  865.3 GB/s  dense-eq 2299.5 GB/s  2535 MHz  max_rel_err=7.3e-05;mean_rel_err=3.9e-07;replicas=7;padd
+[350/474] dasp|opt-6.7b,layer00_fc2,wanda|70
+   dasp_fp16 M=4096 K=16384 sp=70: 136.70 us warm (its cusparse 229.5 us)  verify=FAILED
+[351/474] macko|opt-6.7b,layer00_fc2,wanda|80
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=80     41.82 us (p10    40.96, p90    41.98)    4.12 b/w  eff  825.7 GB/s  dense-eq 3209.1 GB/s  2535 MHz  max_rel_err=8.6e-06;mean_rel_err=2.4e-08;replicas=10;pad
+[352/474] dasp|opt-6.7b,layer00_fc2,wanda|80
+   dasp_fp16 M=4096 K=16384 sp=80: 88.90 us warm (its cusparse 102.9 us)  verify=FAILED
+[353/474] macko|opt-6.7b,layer00_fc2,wanda|90
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=90     26.62 us (p10    26.27, p90    27.39)    2.46 b/w  eff  773.6 GB/s  dense-eq 5041.2 GB/s  2535 MHz  max_rel_err=3.1e-05;mean_rel_err=7.9e-08;replicas=16;pad
+[354/474] dasp|opt-6.7b,layer00_fc2,wanda|90
+   dasp_fp16 M=4096 K=16384 sp=90: 22.10 us warm (its cusparse 29.8 us)  verify=FAILED
+[355/474] macko|opt-6.7b,layer16_k_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.55 us (p10    26.62, p90    27.65)   10.01 b/w  eff  761.8 GB/s  dense-eq 1217.9 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=2.0e-07;replicas=15;pad
+[356/474] dasp|opt-6.7b,layer16_k_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 36.4 us)  verify=FAILED
+[357/474] macko|opt-6.7b,layer16_k_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.46 us (p10    21.50, p90    22.56)    8.01 b/w  eff  747.6 GB/s  dense-eq 1493.7 GB/s  2535 MHz  max_rel_err=9.9e-05;mean_rel_err=1.2e-07;replicas=19;pad
+[358/474] dasp|opt-6.7b,layer16_k_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[359/474] macko|opt-6.7b,layer16_k_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.02, p90    18.43)    6.03 b/w  eff  726.2 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=2.2e-04;mean_rel_err=2.7e-07;replicas=25;pad
+[360/474] dasp|opt-6.7b,layer16_k_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[361/474] macko|opt-6.7b,layer16_k_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.50)    4.12 b/w  eff  603.0 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=4.4e-07;replicas=37;pad
+[362/474] dasp|opt-6.7b,layer16_k_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[363/474] macko|opt-6.7b,layer16_k_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.86, p90    11.26)    2.46 b/w  eff  504.0 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=3.2e-05;mean_rel_err=4.9e-08;replicas=61;pad
+[364/474] dasp|opt-6.7b,layer16_k_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[365/474] macko|opt-6.7b,layer16_v_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.62 us (p10    26.62, p90    27.65)   10.01 b/w  eff  760.0 GB/s  dense-eq 1215.0 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=3.7e-07;replicas=15;pad
+[366/474] dasp|opt-6.7b,layer16_v_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 36.4 us)  verify=FAILED
+[367/474] macko|opt-6.7b,layer16_v_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.27 us (p10    21.50, p90    22.53)    8.01 b/w  eff  754.1 GB/s  dense-eq 1506.6 GB/s  2535 MHz  max_rel_err=3.2e-05;mean_rel_err=4.3e-08;replicas=19;pad
+[368/474] dasp|opt-6.7b,layer16_v_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[369/474] macko|opt-6.7b,layer16_v_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.15, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=3.1e-05;mean_rel_err=5.9e-08;replicas=25;pad
+[370/474] dasp|opt-6.7b,layer16_v_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[371/474] macko|opt-6.7b,layer16_v_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.50)    4.12 b/w  eff  603.1 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=3.0e-05;mean_rel_err=5.0e-08;replicas=37;pad
+[372/474] dasp|opt-6.7b,layer16_v_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[373/474] macko|opt-6.7b,layer16_v_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.14)    2.46 b/w  eff  504.1 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=5.2e-05;mean_rel_err=5.5e-08;replicas=61;pad
+[374/474] dasp|opt-6.7b,layer16_v_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[375/474] macko|opt-6.7b,layer16_q_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.62 us (p10    26.62, p90    27.65)   10.01 b/w  eff  760.0 GB/s  dense-eq 1215.0 GB/s  2535 MHz  max_rel_err=3.1e-04;mean_rel_err=5.5e-07;replicas=15;pad
+[376/474] dasp|opt-6.7b,layer16_q_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 36.4 us)  verify=FAILED
+[377/474] macko|opt-6.7b,layer16_q_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.43 us (p10    21.50, p90    22.59)    8.01 b/w  eff  748.7 GB/s  dense-eq 1495.8 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=4.6e-07;replicas=19;pad
+[378/474] dasp|opt-6.7b,layer16_q_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[379/474] macko|opt-6.7b,layer16_q_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.18, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=4.9e-05;mean_rel_err=1.2e-07;replicas=25;pad
+[380/474] dasp|opt-6.7b,layer16_q_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[381/474] macko|opt-6.7b,layer16_q_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.24 us (p10    13.31, p90    15.01)    4.12 b/w  eff  607.1 GB/s  dense-eq 2356.4 GB/s  2535 MHz  max_rel_err=5.6e-05;mean_rel_err=6.5e-08;replicas=37;pad
+[382/474] dasp|opt-6.7b,layer16_q_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[383/474] macko|opt-6.7b,layer16_q_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.20)    2.46 b/w  eff  504.0 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=3.3e-05;mean_rel_err=5.9e-08;replicas=61;pad
+[384/474] dasp|opt-6.7b,layer16_q_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[385/474] macko|opt-6.7b,layer16_out_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.58 us (p10    26.62, p90    27.65)   10.03 b/w  eff  762.7 GB/s  dense-eq 1216.4 GB/s  2535 MHz  max_rel_err=9.1e-07;mean_rel_err=1.9e-09;replicas=15;pad
+[386/474] dasp|opt-6.7b,layer16_out_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.70 us warm (its cusparse 36.4 us)  verify=FAILED
+[387/474] macko|opt-6.7b,layer16_out_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.50 us (p10    21.50, p90    22.53)    8.06 b/w  eff  751.1 GB/s  dense-eq 1491.6 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=4.2e-07;replicas=19;pad
+[388/474] dasp|opt-6.7b,layer16_out_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[389/474] macko|opt-6.7b,layer16_out_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.14 us (p10    17.28, p90    18.43)    6.11 b/w  eff  706.1 GB/s  dense-eq 1849.3 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=3.7e-07;replicas=25;pad
+[390/474] dasp|opt-6.7b,layer16_out_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[391/474] macko|opt-6.7b,layer16_out_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.30 us (p10    13.31, p90    14.72)    4.24 b/w  eff  621.4 GB/s  dense-eq 2345.8 GB/s  2535 MHz  max_rel_err=7.7e-06;mean_rel_err=2.5e-08;replicas=36;pad
+[392/474] dasp|opt-6.7b,layer16_out_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[393/474] macko|opt-6.7b,layer16_out_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     11.26 us (p10    10.24, p90    12.29)    2.56 b/w  eff  475.7 GB/s  dense-eq 2978.9 GB/s  2535 MHz  max_rel_err=8.3e-06;mean_rel_err=4.7e-08;replicas=59;pad
+[394/474] dasp|opt-6.7b,layer16_out_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[395/474] macko|opt-6.7b,layer16_fc1,wanda|50
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=50     95.23 us (p10    94.88, p90    95.97)   10.01 b/w  eff  881.6 GB/s  dense-eq 1409.4 GB/s  2535 MHz  max_rel_err=9.3e-05;mean_rel_err=6.5e-08;replicas=4;padd
+[396/474] dasp|opt-6.7b,layer16_fc1,wanda|50
+   dasp_fp16 M=16384 K=4096 sp=50: 217.70 us warm (its cusparse 217.5 us)  verify=FAILED
+[397/474] macko|opt-6.7b,layer16_fc1,wanda|60
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=60     76.83 us (p10    76.80, p90    77.82)    8.01 b/w  eff  874.3 GB/s  dense-eq 1746.9 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=2.7e-07;replicas=5;padd
+[398/474] dasp|opt-6.7b,layer16_fc1,wanda|60
+   dasp_fp16 M=16384 K=4096 sp=60: 191.00 us warm (its cusparse 174.5 us)  verify=FAILED
+[399/474] macko|opt-6.7b,layer16_fc1,wanda|70
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=70     58.59 us (p10    58.37, p90    59.39)    6.03 b/w  eff  863.1 GB/s  dense-eq 2290.7 GB/s  2535 MHz  max_rel_err=9.9e-05;mean_rel_err=7.2e-08;replicas=7;padd
+[400/474] dasp|opt-6.7b,layer16_fc1,wanda|70
+   dasp_fp16 M=16384 K=4096 sp=70: 138.10 us warm (its cusparse 132.3 us)  verify=FAILED
+[401/474] macko|opt-6.7b,layer16_fc1,wanda|80
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=80     43.68 us (p10    43.01, p90    44.03)    4.12 b/w  eff  791.6 GB/s  dense-eq 3072.8 GB/s  2535 MHz  max_rel_err=2.5e-05;mean_rel_err=2.5e-08;replicas=10;pad
+[402/474] dasp|opt-6.7b,layer16_fc1,wanda|80
+   dasp_fp16 M=16384 K=4096 sp=80: 111.80 us warm (its cusparse 80.8 us)  verify=FAILED
+[403/474] macko|opt-6.7b,layer16_fc1,wanda|90
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=90     27.71 us (p10    27.58, p90    28.61)    2.46 b/w  eff  745.1 GB/s  dense-eq 4843.3 GB/s  2535 MHz  max_rel_err=1.7e-05;mean_rel_err=6.1e-09;replicas=16;pad
+[404/474] dasp|opt-6.7b,layer16_fc1,wanda|90
+   dasp_fp16 M=16384 K=4096 sp=90: 23.70 us warm (its cusparse 19.6 us)  verify=FAILED
+[405/474] macko|opt-6.7b,layer16_fc2,wanda|50
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=50     95.23 us (p10    94.88, p90    96.26)   10.00 b/w  eff  881.0 GB/s  dense-eq 1409.4 GB/s  2535 MHz  max_rel_err=5.7e-05;mean_rel_err=1.5e-07;replicas=4;padd
+[406/474] dasp|opt-6.7b,layer16_fc2,wanda|50
+   dasp_fp16 M=4096 K=16384 sp=50: 216.20 us warm (its cusparse 604.8 us)  verify=FAILED
+[407/474] macko|opt-6.7b,layer16_fc2,wanda|60
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=60     75.78 us (p10    74.75, p90    76.58)    8.00 b/w  eff  886.1 GB/s  dense-eq 1771.2 GB/s  2745 MHz  max_rel_err=2.1e-04;mean_rel_err=1.0e-06;replicas=5;padd
+[408/474] dasp|opt-6.7b,layer16_fc2,wanda|60
+   dasp_fp16 M=4096 K=16384 sp=60: 176.40 us warm (its cusparse 407.0 us)  verify=FAILED
+[409/474] macko|opt-6.7b,layer16_fc2,wanda|70
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=70     59.36 us (p10    58.37, p90    59.71)    6.02 b/w  eff  851.0 GB/s  dense-eq 2261.1 GB/s  2535 MHz  max_rel_err=5.9e-05;mean_rel_err=1.7e-07;replicas=7;padd
+[410/474] dasp|opt-6.7b,layer16_fc2,wanda|70
+   dasp_fp16 M=4096 K=16384 sp=70: 136.70 us warm (its cusparse 229.6 us)  verify=FAILED
+[411/474] macko|opt-6.7b,layer16_fc2,wanda|80
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=80     41.70 us (p10    40.96, p90    41.98)    4.12 b/w  eff  828.6 GB/s  dense-eq 3219.0 GB/s  2535 MHz  max_rel_err=1.7e-05;mean_rel_err=6.0e-08;replicas=10;pad
+[412/474] dasp|opt-6.7b,layer16_fc2,wanda|80
+   dasp_fp16 M=4096 K=16384 sp=80: 88.70 us warm (its cusparse 103.0 us)  verify=FAILED
+[413/474] macko|opt-6.7b,layer16_fc2,wanda|90
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=90     26.62 us (p10    25.60, p90    27.58)    2.46 b/w  eff  774.5 GB/s  dense-eq 5041.2 GB/s  2535 MHz  max_rel_err=5.4e-06;mean_rel_err=2.1e-08;replicas=16;pad
+[414/474] dasp|opt-6.7b,layer16_fc2,wanda|90
+   dasp_fp16 M=4096 K=16384 sp=90: 22.20 us warm (its cusparse 29.8 us)  verify=FAILED
+[415/474] macko|opt-6.7b,layer31_k_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.62 us (p10    26.62, p90    27.65)   10.01 b/w  eff  760.0 GB/s  dense-eq 1215.0 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=2.7e-07;replicas=15;pad
+[416/474] dasp|opt-6.7b,layer31_k_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[417/474] macko|opt-6.7b,layer31_k_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.40 us (p10    21.50, p90    22.53)    8.01 b/w  eff  749.7 GB/s  dense-eq 1498.0 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=3.5e-07;replicas=19;pad
+[418/474] dasp|opt-6.7b,layer31_k_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[419/474] macko|opt-6.7b,layer31_k_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.28, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.9e-07;replicas=25;pad
+[420/474] dasp|opt-6.7b,layer31_k_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.4 us)  verify=FAILED
+[421/474] macko|opt-6.7b,layer31_k_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.98)    4.12 b/w  eff  603.0 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=4.7e-07;replicas=37;pad
+[422/474] dasp|opt-6.7b,layer31_k_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[423/474] macko|opt-6.7b,layer31_k_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.22, p90    11.26)    2.46 b/w  eff  504.3 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=4.4e-05;mean_rel_err=7.7e-08;replicas=61;pad
+[424/474] dasp|opt-6.7b,layer31_k_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[425/474] macko|opt-6.7b,layer31_v_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.55 us (p10    26.78, p90    27.65)   10.01 b/w  eff  761.8 GB/s  dense-eq 1217.9 GB/s  2535 MHz  max_rel_err=3.8e-05;mean_rel_err=6.8e-08;replicas=15;pad
+[426/474] dasp|opt-6.7b,layer31_v_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[427/474] macko|opt-6.7b,layer31_v_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.50 us (p10    21.50, p90    22.53)    8.01 b/w  eff  746.5 GB/s  dense-eq 1491.6 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=3.3e-07;replicas=19;pad
+[428/474] dasp|opt-6.7b,layer31_v_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[429/474] macko|opt-6.7b,layer31_v_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.44 us (p10    16.99, p90    18.43)    6.03 b/w  eff  724.9 GB/s  dense-eq 1924.0 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=2.6e-07;replicas=25;pad
+[430/474] dasp|opt-6.7b,layer31_v_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.60 us warm (its cusparse 20.3 us)  verify=FAILED
+[431/474] macko|opt-6.7b,layer31_v_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.30 us (p10    13.31, p90    15.07)    4.12 b/w  eff  604.4 GB/s  dense-eq 2345.8 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=2.7e-07;replicas=37;pad
+[432/474] dasp|opt-6.7b,layer31_v_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[433/474] macko|opt-6.7b,layer31_v_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10    10.02, p90    11.14)    2.46 b/w  eff  504.2 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=2.3e-07;mean_rel_err=3.0e-10;replicas=61;pad
+[434/474] dasp|opt-6.7b,layer31_v_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[435/474] macko|opt-6.7b,layer31_q_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.58 us (p10    26.62, p90    27.65)   10.01 b/w  eff  760.9 GB/s  dense-eq 1216.4 GB/s  2535 MHz  max_rel_err=5.4e-05;mean_rel_err=1.4e-07;replicas=15;pad
+[436/474] dasp|opt-6.7b,layer31_q_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.4 us)  verify=FAILED
+[437/474] macko|opt-6.7b,layer31_q_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.50 us (p10    21.50, p90    22.53)    8.01 b/w  eff  746.5 GB/s  dense-eq 1491.6 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=9.6e-08;replicas=19;pad
+[438/474] dasp|opt-6.7b,layer31_q_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[439/474] macko|opt-6.7b,layer31_q_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     17.41 us (p10    17.06, p90    18.43)    6.03 b/w  eff  726.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=7.5e-08;replicas=25;pad
+[440/474] dasp|opt-6.7b,layer31_q_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.3 us)  verify=FAILED
+[441/474] macko|opt-6.7b,layer31_q_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.72)    4.12 b/w  eff  602.9 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=4.5e-04;mean_rel_err=8.1e-07;replicas=37;pad
+[442/474] dasp|opt-6.7b,layer31_q_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.30 us warm (its cusparse 13.8 us)  verify=FAILED
+[443/474] macko|opt-6.7b,layer31_q_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     10.24 us (p10     9.92, p90    10.94)    2.46 b/w  eff  504.1 GB/s  dense-eq 3276.8 GB/s  2535 MHz  max_rel_err=7.6e-05;mean_rel_err=1.1e-07;replicas=61;pad
+[444/474] dasp|opt-6.7b,layer31_q_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[445/474] macko|opt-6.7b,layer31_out_proj,wanda|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    26.91, p90    27.65)   10.05 b/w  eff  762.4 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=3.1e-07;replicas=15;pad
+[446/474] dasp|opt-6.7b,layer31_out_proj,wanda|50
+   dasp_fp16 M=4096 K=4096 sp=50: 21.80 us warm (its cusparse 36.5 us)  verify=FAILED
+[447/474] macko|opt-6.7b,layer31_out_proj,wanda|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.53 us (p10    21.50, p90    22.85)    8.11 b/w  eff  754.8 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=2.6e-05;mean_rel_err=4.9e-08;replicas=19;pad
+[448/474] dasp|opt-6.7b,layer31_out_proj,wanda|60
+   dasp_fp16 M=4096 K=4096 sp=60: 19.60 us warm (its cusparse 27.1 us)  verify=FAILED
+[449/474] macko|opt-6.7b,layer31_out_proj,wanda|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    17.41, p90    18.62)    6.20 b/w  eff  705.7 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=1.4e-05;mean_rel_err=6.2e-08;replicas=25;pad
+[450/474] dasp|opt-6.7b,layer31_out_proj,wanda|70
+   dasp_fp16 M=4096 K=4096 sp=70: 15.50 us warm (its cusparse 20.4 us)  verify=FAILED
+[451/474] macko|opt-6.7b,layer31_out_proj,wanda|80
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=80     14.34 us (p10    13.31, p90    14.98)    4.35 b/w  eff  636.6 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=3.8e-07;replicas=35;pad
+[452/474] dasp|opt-6.7b,layer31_out_proj,wanda|80
+   dasp_fp16 M=4096 K=4096 sp=80: 13.50 us warm (its cusparse 13.8 us)  verify=FAILED
+[453/474] macko|opt-6.7b,layer31_out_proj,wanda|90
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=90     11.26 us (p10    10.59, p90    12.19)    2.63 b/w  eff  489.3 GB/s  dense-eq 2978.9 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=2.2e-07;replicas=58;pad
+[454/474] dasp|opt-6.7b,layer31_out_proj,wanda|90
+   dasp_fp16 M=4096 K=4096 sp=90: 9.40 us warm (its cusparse 8.7 us)  verify=FAILED
+[455/474] macko|opt-6.7b,layer31_fc1,wanda|50
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=50     95.23 us (p10    94.21, p90    96.26)   10.01 b/w  eff  881.6 GB/s  dense-eq 1409.4 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.4e-07;replicas=4;padd
+[456/474] dasp|opt-6.7b,layer31_fc1,wanda|50
+   dasp_fp16 M=16384 K=4096 sp=50: 217.70 us warm (its cusparse 217.6 us)  verify=FAILED
+[457/474] macko|opt-6.7b,layer31_fc1,wanda|60
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=60     76.83 us (p10    76.80, p90    77.82)    8.01 b/w  eff  874.3 GB/s  dense-eq 1746.9 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=2.7e-07;replicas=5;padd
+[458/474] dasp|opt-6.7b,layer31_fc1,wanda|60
+   dasp_fp16 M=16384 K=4096 sp=60: 191.00 us warm (its cusparse 174.5 us)  verify=FAILED
+[459/474] macko|opt-6.7b,layer31_fc1,wanda|70
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=70     59.07 us (p10    58.37, p90    59.39)    6.03 b/w  eff  856.1 GB/s  dense-eq 2272.1 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=3.3e-07;replicas=7;padd
+[460/474] dasp|opt-6.7b,layer31_fc1,wanda|70
+   dasp_fp16 M=16384 K=4096 sp=70: 138.20 us warm (its cusparse 132.3 us)  verify=FAILED
+[461/474] macko|opt-6.7b,layer31_fc1,wanda|80
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=80     43.81 us (p10    43.01, p90    44.03)    4.12 b/w  eff  789.3 GB/s  dense-eq 3063.8 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=2.4e-07;replicas=10;pad
+[462/474] dasp|opt-6.7b,layer31_fc1,wanda|80
+   dasp_fp16 M=16384 K=4096 sp=80: 111.80 us warm (its cusparse 80.8 us)  verify=FAILED
+[463/474] macko|opt-6.7b,layer31_fc1,wanda|90
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=90     28.29 us (p10    27.65, p90    28.67)    2.46 b/w  eff  729.9 GB/s  dense-eq 4744.7 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=1.4e-07;replicas=16;pad
+[464/474] dasp|opt-6.7b,layer31_fc1,wanda|90
+   dasp_fp16 M=16384 K=4096 sp=90: 23.70 us warm (its cusparse 19.6 us)  verify=FAILED
+[465/474] macko|opt-6.7b,layer31_fc2,wanda|50
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=50     95.23 us (p10    94.40, p90    96.26)   10.00 b/w  eff  881.0 GB/s  dense-eq 1409.4 GB/s  2535 MHz  max_rel_err=1.9e-05;mean_rel_err=6.0e-08;replicas=4;padd
+[466/474] dasp|opt-6.7b,layer31_fc2,wanda|50
+   dasp_fp16 M=4096 K=16384 sp=50: 216.20 us warm (its cusparse 612.7 us)  verify=FAILED
+[467/474] macko|opt-6.7b,layer31_fc2,wanda|60
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=60     75.78 us (p10    74.75, p90    76.77)    8.00 b/w  eff  886.1 GB/s  dense-eq 1771.2 GB/s  2535 MHz  max_rel_err=8.6e-05;mean_rel_err=3.3e-07;replicas=5;padd
+[468/474] dasp|opt-6.7b,layer31_fc2,wanda|60
+   dasp_fp16 M=4096 K=16384 sp=60: 176.40 us warm (its cusparse 412.5 us)  verify=FAILED
+[469/474] macko|opt-6.7b,layer31_fc2,wanda|70
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=70     59.10 us (p10    58.37, p90    60.35)    6.02 b/w  eff  854.7 GB/s  dense-eq 2270.9 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=6.2e-07;replicas=7;padd
+[470/474] dasp|opt-6.7b,layer31_fc2,wanda|70
+   dasp_fp16 M=4096 K=16384 sp=70: 136.70 us warm (its cusparse 229.6 us)  verify=FAILED
+[471/474] macko|opt-6.7b,layer31_fc2,wanda|80
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=80     41.95 us (p10    40.96, p90    42.21)    4.12 b/w  eff  823.6 GB/s  dense-eq 3199.3 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=3.3e-07;replicas=10;pad
+[472/474] dasp|opt-6.7b,layer31_fc2,wanda|80
+   dasp_fp16 M=4096 K=16384 sp=80: 88.90 us warm (its cusparse 103.0 us)  verify=FAILED
+[473/474] macko|opt-6.7b,layer31_fc2,wanda|90
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=90     26.62 us (p10    26.27, p90    27.58)    2.46 b/w  eff  774.2 GB/s  dense-eq 5041.2 GB/s  2535 MHz  max_rel_err=6.3e-05;mean_rel_err=8.6e-08;replicas=16;pad
+[474/474] dasp|opt-6.7b,layer31_fc2,wanda|90
+   dasp_fp16 M=4096 K=16384 sp=90: 22.30 us warm (its cusparse 29.8 us)  verify=FAILED
+new-baselines sweep done
+== merge
+1855 rows -> results/baselines.csv; BASELINES.md written
+BASELINES_REAL.md written
+1855 rows -> results/baselines.csv; BASELINES.md written
+70_baselines_real_nogs done Thu Nov 26 01:35:52 PM +03 2026

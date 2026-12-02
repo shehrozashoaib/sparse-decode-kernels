@@ -1,0 +1,181 @@
+kernel,source,M,K,N,sparsity,us_median,us_p10,us_p90,format_bits_per_weight,effective_GBps,dense_equiv_GBps,sm_clock_MHz,notes
+cublas_dense_fp16,official,4096,4096,1,50,40.67,39.94,40.96,16.000,825.0,825.0,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,4096,2,50,39.94,39.94,40.77,16.000,840.2,840.2,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,4096,4,50,39.94,39.71,40.77,16.000,840.2,840.2,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,4096,8,50,39.94,39.94,40.80,16.000,840.2,840.2,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,4096,16,50,40.10,39.90,40.93,16.000,836.9,836.9,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,4096,32,50,42.85,41.98,43.01,16.000,783.1,783.1,2535,cublasGemmEx fp16/fp32acc
+flashllm,official,4096,4096,8,50,43.81,43.01,44.03,16.010,766.4,765.9,2535,splitk=8;max_rel_err=3.6e-01;mean_rel_err=2.3e-02;replicas=10;reorder=1;INCORRECT_RESULT
+flashllm,official,4096,4096,16,50,45.06,44.03,46.02,16.010,745.2,744.7,2535,splitk=6;max_rel_err=3.2e-01;mean_rel_err=2.2e-02;replicas=10;reorder=1;INCORRECT_RESULT
+flashllm,official,4096,4096,32,50,45.86,45.06,46.08,16.010,732.2,731.7,2535,splitk=8;max_rel_err=3.0e-01;mean_rel_err=2.2e-02;replicas=10;reorder=1;INCORRECT_RESULT
+flashllm_noreorder,official,4096,4096,8,50,43.01,43.01,43.97,16.010,780.7,780.2,2535,splitk=8;max_rel_err=5.2e-01;mean_rel_err=1.2e-02;replicas=10;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,4096,4096,16,50,44.03,43.78,44.03,16.010,762.5,762.0,2535,splitk=8;max_rel_err=5.2e-01;mean_rel_err=1.2e-02;replicas=10;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,4096,4096,32,50,46.08,45.06,46.94,16.010,728.6,728.2,2535,splitk=8;max_rel_err=5.5e-01;mean_rel_err=1.2e-02;replicas=10;reorder=0;INCORRECT_RESULT
+flashllm,official,4096,4096,8,60,35.78,34.82,35.84,12.810,750.9,937.9,2535,splitk=8;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm,official,4096,4096,16,60,36.64,35.84,36.86,12.810,733.2,915.8,2535,splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=12;reorder=1
+flashllm,official,4096,4096,32,60,37.86,36.86,38.14,12.810,709.6,886.4,2535,splitk=8;max_rel_err=4.6e-04;mean_rel_err=2.9e-04;replicas=12;reorder=1
+flashllm_noreorder,official,4096,4096,8,60,35.84,34.82,36.58,12.810,749.6,936.2,2535,splitk=8;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0
+flashllm_noreorder,official,4096,4096,16,60,36.74,35.84,36.86,12.810,731.3,913.4,2535,splitk=6;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=12;reorder=0
+flashllm_noreorder,official,4096,4096,32,60,37.89,37.12,37.89,12.810,709.0,885.6,2535,splitk=7;max_rel_err=4.6e-04;mean_rel_err=2.9e-04;replicas=12;reorder=0
+flashllm,official,4096,4096,8,70,27.65,27.36,28.35,9.610,728.9,1213.6,2535,splitk=5;max_rel_err=5.3e-04;mean_rel_err=2.0e-04;replicas=16;reorder=1
+flashllm,official,4096,4096,16,70,27.65,27.65,28.67,9.610,728.9,1213.6,2535,splitk=5;max_rel_err=5.3e-04;mean_rel_err=2.0e-04;replicas=16;reorder=1
+flashllm,official,4096,4096,32,70,29.70,29.50,30.40,9.610,678.6,1129.9,2535,splitk=7;max_rel_err=5.1e-04;mean_rel_err=2.9e-04;replicas=16;reorder=1
+flashllm_noreorder,official,4096,4096,8,70,27.65,27.49,28.58,9.610,728.9,1213.6,2535,splitk=4;max_rel_err=5.3e-04;mean_rel_err=2.0e-04;replicas=16;reorder=0
+flashllm_noreorder,official,4096,4096,16,70,28.58,27.65,28.67,9.610,705.2,1174.2,2535,splitk=4;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=16;reorder=0
+flashllm_noreorder,official,4096,4096,32,70,29.66,28.86,29.70,9.610,679.4,1131.1,2535,splitk=5;max_rel_err=5.1e-04;mean_rel_err=2.9e-04;replicas=16;reorder=0
+flashllm,official,4096,4096,8,80,20.48,20.32,21.50,6.410,656.4,1638.4,2535,splitk=5;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=24;reorder=1
+flashllm,official,4096,4096,16,80,21.25,20.48,21.50,6.410,632.6,1579.2,2535,splitk=8;max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=24;reorder=1
+flashllm,official,4096,4096,32,80,22.53,21.50,22.78,6.410,596.7,1489.5,2535,splitk=8;max_rel_err=6.5e-04;mean_rel_err=2.9e-04;replicas=24;reorder=1
+flashllm_noreorder,official,4096,4096,8,80,21.34,20.48,22.11,6.410,629.8,1572.1,2535,splitk=6;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=24;reorder=0
+flashllm_noreorder,official,4096,4096,16,80,21.41,20.48,21.50,6.410,627.9,1567.4,2535,splitk=8;max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=24;reorder=0
+flashllm_noreorder,official,4096,4096,32,80,22.24,21.50,22.53,6.410,604.4,1508.7,2535,splitk=8;max_rel_err=6.5e-04;mean_rel_err=2.9e-04;replicas=24;reorder=0
+flashllm,official,4096,4096,8,90,13.31,11.10,14.30,3.210,505.7,2520.6,2535,splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=47;reorder=1
+flashllm,official,4096,4096,16,90,14.24,12.29,14.34,3.210,472.7,2356.4,2535,splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=47;reorder=1
+flashllm,official,4096,4096,32,90,17.41,16.99,18.37,3.210,386.7,1927.5,2535,splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.9e-04;replicas=47;reorder=1
+flashllm_noreorder,official,4096,4096,8,90,14.05,10.88,14.34,3.210,479.2,2388.6,2535,splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=47;reorder=0
+flashllm_noreorder,official,4096,4096,16,90,14.34,12.29,15.23,3.210,469.5,2340.6,2535,splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=47;reorder=0
+flashllm_noreorder,official,4096,4096,32,90,17.41,16.70,17.63,3.210,386.7,1927.5,2535,splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.9e-04;replicas=47;reorder=0
+cublas_dense_fp16,official,11008,4096,1,50,99.04,98.30,99.33,16.000,910.5,910.5,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,11008,4096,2,50,102.40,102.14,103.42,16.000,880.6,880.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,11008,4096,4,50,103.23,102.40,103.42,16.000,873.5,873.5,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,11008,4096,8,50,100.58,100.35,101.38,16.000,896.6,896.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,11008,4096,16,50,102.11,101.38,102.40,16.000,883.1,883.1,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,11008,4096,32,50,102.40,101.50,103.14,16.000,880.6,880.6,2535,cublasGemmEx fp16/fp32acc
+flashllm,official,11008,4096,8,50,106.27,105.22,107.36,16.010,849.1,848.6,2535,splitk=5;max_rel_err=3.5e-01;mean_rel_err=2.3e-02;replicas=4;reorder=1;INCORRECT_RESULT
+flashllm,official,11008,4096,16,50,108.22,107.42,109.57,16.010,833.8,833.2,2535,splitk=5;max_rel_err=3.3e-01;mean_rel_err=2.3e-02;replicas=4;reorder=1;INCORRECT_RESULT
+flashllm,official,11008,4096,32,50,112.64,111.42,113.66,16.010,801.1,800.6,2535,splitk=5;max_rel_err=3.4e-01;mean_rel_err=2.2e-02;replicas=4;reorder=1;INCORRECT_RESULT
+flashllm_noreorder,official,11008,4096,8,50,106.14,105.28,107.42,16.010,850.1,849.6,2535,splitk=5;max_rel_err=5.2e-01;mean_rel_err=1.3e-02;replicas=4;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,11008,4096,16,50,108.16,107.46,109.57,16.010,834.3,833.7,2535,splitk=5;max_rel_err=6.2e-01;mean_rel_err=1.3e-02;replicas=4;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,11008,4096,32,50,112.45,111.65,112.83,16.010,802.4,801.9,2535,splitk=2;max_rel_err=5.9e-01;mean_rel_err=1.2e-02;replicas=4;reorder=0;INCORRECT_RESULT
+flashllm,official,11008,4096,8,60,83.97,83.78,84.99,12.810,859.8,1074.0,2535,splitk=2;max_rel_err=4.7e-04;mean_rel_err=2.1e-04;replicas=5;reorder=1
+flashllm,official,11008,4096,16,60,85.79,84.99,86.02,12.810,841.5,1051.1,2535,splitk=5;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=5;reorder=1
+flashllm,official,11008,4096,32,60,88.06,87.04,88.80,12.810,819.8,1024.0,2535,splitk=2;max_rel_err=8.8e-04;mean_rel_err=2.1e-04;replicas=5;reorder=1
+flashllm_noreorder,official,11008,4096,8,60,84.10,83.97,84.99,12.810,858.5,1072.3,2535,splitk=5;max_rel_err=4.7e-04;mean_rel_err=2.0e-04;replicas=5;reorder=0
+flashllm_noreorder,official,11008,4096,16,60,85.70,84.99,86.02,12.810,842.5,1052.3,2535,splitk=5;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=5;reorder=0
+flashllm_noreorder,official,11008,4096,32,60,88.06,87.33,88.99,12.810,819.8,1024.0,2535,splitk=2;max_rel_err=8.8e-04;mean_rel_err=2.1e-04;replicas=5;reorder=0
+flashllm,official,11008,4096,8,70,63.39,62.46,63.49,9.610,854.4,1422.5,2535,splitk=2;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm,official,11008,4096,16,70,63.49,63.49,64.48,9.610,853.1,1420.4,2535,splitk=2;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm,official,11008,4096,32,70,65.44,64.51,65.54,9.610,827.7,1378.0,2535,splitk=2;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm_noreorder,official,11008,4096,8,70,63.42,62.46,63.49,9.610,854.0,1421.8,2535,splitk=2;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm_noreorder,official,11008,4096,16,70,63.49,63.46,64.42,9.610,853.1,1420.4,2535,splitk=2;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm_noreorder,official,11008,4096,32,70,65.44,64.67,65.54,9.610,827.7,1378.0,2535,splitk=2;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm,official,11008,4096,8,80,44.90,44.03,45.06,6.410,804.7,2008.6,2535,splitk=2;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=9;reorder=1
+flashllm,official,11008,4096,16,80,45.06,45.02,46.02,6.410,801.8,2001.5,2535,splitk=2;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=9;reorder=1
+flashllm,official,11008,4096,32,80,49.18,49.15,50.02,6.410,734.5,1833.5,2535,splitk=5;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=9;reorder=1
+flashllm_noreorder,official,11008,4096,8,80,44.83,44.03,45.06,6.410,805.8,2011.5,2535,splitk=2;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=9;reorder=0
+flashllm_noreorder,official,11008,4096,16,80,45.06,45.06,45.98,6.410,801.8,2001.5,2535,splitk=2;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=9;reorder=0
+flashllm_noreorder,official,11008,4096,32,80,49.22,49.15,49.95,6.410,734.0,1832.3,2535,splitk=5;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=9;reorder=0
+flashllm,official,11008,4096,8,90,28.58,27.65,28.67,3.210,633.1,3155.7,2535,splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=18;reorder=1
+flashllm,official,11008,4096,16,90,30.37,29.70,30.72,3.210,595.7,2969.5,2535,splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=18;reorder=1
+flashllm,official,11008,4096,32,90,40.96,40.96,41.63,3.210,441.7,2201.6,2535,splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=18;reorder=1
+flashllm_noreorder,official,11008,4096,8,90,28.61,27.71,28.67,3.210,632.4,3152.2,2535,splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=18;reorder=0
+flashllm_noreorder,official,11008,4096,16,90,29.70,29.70,30.72,3.210,609.2,3036.7,2535,splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=18;reorder=0
+flashllm_noreorder,official,11008,4096,32,90,41.15,40.96,41.92,3.210,439.6,2191.3,2535,splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=18;reorder=0
+cublas_dense_fp16,official,4096,11008,1,50,100.13,99.33,101.02,16.000,900.6,900.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,11008,2,50,100.35,99.65,101.18,16.000,898.6,898.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,11008,4,50,100.35,99.71,101.38,16.000,898.6,898.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,11008,8,50,100.64,100.35,101.38,16.000,896.0,896.0,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,11008,16,50,101.38,100.99,102.05,16.000,889.5,889.5,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,11008,32,50,113.95,112.42,115.71,16.000,791.4,791.4,2535,cublasGemmEx fp16/fp32acc
+flashllm,official,4096,11008,8,50,106.14,105.47,106.72,16.010,850.1,849.6,2535,splitk=16;max_rel_err=3.7e-01;mean_rel_err=2.3e-02;replicas=4;reorder=1;INCORRECT_RESULT
+flashllm,official,4096,11008,16,50,108.54,107.52,108.54,16.010,831.3,830.8,2535,splitk=16;max_rel_err=4.4e-01;mean_rel_err=2.3e-02;replicas=4;reorder=1;INCORRECT_RESULT
+flashllm,official,4096,11008,32,50,112.64,111.62,113.60,16.010,801.1,800.6,2535,splitk=5;max_rel_err=3.2e-01;mean_rel_err=2.1e-02;replicas=4;reorder=1;INCORRECT_RESULT
+flashllm_noreorder,official,4096,11008,8,50,106.21,105.47,107.52,16.010,849.6,849.1,2535,splitk=16;max_rel_err=4.4e-01;mean_rel_err=1.3e-02;replicas=4;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,4096,11008,16,50,108.45,107.52,108.54,16.010,832.0,831.5,2535,splitk=16;max_rel_err=6.3e-01;mean_rel_err=1.3e-02;replicas=4;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,4096,11008,32,50,112.58,111.62,113.66,16.010,801.5,801.0,2535,splitk=5;max_rel_err=6.1e-01;mean_rel_err=1.2e-02;replicas=4;reorder=0;INCORRECT_RESULT
+flashllm,official,4096,11008,8,60,84.64,83.97,84.99,12.810,853.0,1065.4,2535,splitk=8;max_rel_err=6.5e-04;mean_rel_err=2.0e-04;replicas=5;reorder=1
+flashllm,official,4096,11008,16,60,86.02,84.96,86.88,12.810,839.3,1048.4,2535,splitk=6;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=5;reorder=1
+flashllm,official,4096,11008,32,60,87.97,87.04,88.16,12.810,820.7,1025.1,2535,splitk=5;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=5;reorder=1
+flashllm_noreorder,official,4096,11008,8,60,84.86,83.97,85.73,12.810,850.7,1062.6,2535,splitk=5;max_rel_err=6.5e-04;mean_rel_err=2.0e-04;replicas=5;reorder=0
+flashllm_noreorder,official,4096,11008,16,60,85.76,84.96,86.02,12.810,841.8,1051.5,2535,splitk=8;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=5;reorder=0
+flashllm_noreorder,official,4096,11008,32,60,87.90,87.04,88.10,12.810,821.3,1025.9,2535,splitk=5;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=5;reorder=0
+flashllm,official,4096,11008,8,70,63.49,63.30,64.51,9.610,853.1,1420.4,2535,splitk=5;max_rel_err=6.7e-04;mean_rel_err=2.0e-04;replicas=6;reorder=1
+flashllm,official,4096,11008,16,70,63.49,63.49,64.51,9.610,853.1,1420.4,2535,splitk=6;max_rel_err=6.4e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm,official,4096,11008,32,70,65.47,64.74,65.60,9.610,827.2,1377.3,2535,splitk=6;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=6;reorder=1
+flashllm_noreorder,official,4096,11008,8,70,63.49,63.42,64.51,9.610,853.1,1420.4,2535,splitk=5;max_rel_err=6.7e-04;mean_rel_err=2.0e-04;replicas=6;reorder=0
+flashllm_noreorder,official,4096,11008,16,70,64.22,63.49,64.51,9.610,843.3,1404.1,2535,splitk=8;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=6;reorder=0
+flashllm_noreorder,official,4096,11008,32,70,65.47,64.74,65.54,9.610,827.2,1377.3,2535,splitk=6;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=6;reorder=0
+flashllm,official,4096,11008,8,80,44.86,44.03,45.06,6.410,805.2,2010.0,2535,splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9;reorder=1
+flashllm,official,4096,11008,16,80,45.06,44.99,46.08,6.410,801.8,2001.5,2535,splitk=6;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9;reorder=1
+flashllm,official,4096,11008,32,80,46.08,46.08,47.01,6.410,784.0,1957.0,2535,splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9;reorder=1
+flashllm_noreorder,official,4096,11008,8,80,44.90,44.03,45.06,6.410,804.7,2008.6,2535,splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9;reorder=0
+flashllm_noreorder,official,4096,11008,16,80,45.06,45.06,46.08,6.410,801.8,2001.5,2535,splitk=6;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9;reorder=0
+flashllm_noreorder,official,4096,11008,32,80,46.08,46.08,47.01,6.410,784.0,1957.0,2535,splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9;reorder=0
+flashllm,official,4096,11008,8,90,26.62,25.60,27.33,3.210,679.5,3387.1,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=18;reorder=1
+flashllm,official,4096,11008,16,90,27.23,26.62,27.65,3.210,664.3,3311.5,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=18;reorder=1
+flashllm,official,4096,11008,32,90,34.82,34.82,35.65,3.210,519.6,2590.1,2535,splitk=8;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=18;reorder=1
+flashllm_noreorder,official,4096,11008,8,90,26.62,26.24,27.33,3.210,679.5,3387.1,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=18;reorder=0
+flashllm_noreorder,official,4096,11008,16,90,27.01,26.62,27.65,3.210,669.8,3338.9,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=18;reorder=0
+flashllm_noreorder,official,4096,11008,32,90,34.82,34.82,35.68,3.210,519.6,2590.1,2535,splitk=8;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=18;reorder=0
+cublas_dense_fp16,official,16384,4096,1,50,144.38,144.26,145.25,16.000,929.6,929.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,16384,4096,2,50,145.70,145.41,146.43,16.000,921.2,921.2,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,16384,4096,4,50,146.30,145.41,146.43,16.000,917.4,917.4,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,16384,4096,8,50,146.43,146.43,147.36,16.000,916.6,916.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,16384,4096,16,50,147.46,147.39,148.38,16.000,910.2,910.2,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,16384,4096,32,50,152.86,151.55,154.62,16.000,878.0,878.0,2535,cublasGemmEx fp16/fp32acc
+flashllm,official,16384,4096,8,50,154.62,153.50,155.74,16.010,868.6,868.0,2535,splitk=1;max_rel_err=3.8e-01;mean_rel_err=2.2e-02;replicas=3;reorder=1;INCORRECT_RESULT
+flashllm,official,16384,4096,16,50,154.62,153.79,155.65,16.010,868.6,868.0,2535,splitk=1;max_rel_err=3.3e-01;mean_rel_err=2.1e-02;replicas=3;reorder=1;INCORRECT_RESULT
+flashllm,official,16384,4096,32,50,161.79,160.77,162.82,16.010,830.1,829.6,2535,splitk=2;max_rel_err=3.5e-01;mean_rel_err=2.2e-02;replicas=3;reorder=1;INCORRECT_RESULT
+flashllm_noreorder,official,16384,4096,8,50,154.62,153.54,155.65,16.010,868.6,868.0,2535,splitk=1;max_rel_err=4.9e-01;mean_rel_err=1.2e-02;replicas=3;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,16384,4096,16,50,154.62,154.40,155.65,16.010,868.6,868.0,2535,splitk=1;max_rel_err=5.9e-01;mean_rel_err=1.1e-02;replicas=3;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,16384,4096,32,50,161.79,160.80,162.82,16.010,830.1,829.6,2535,splitk=1;max_rel_err=6.9e-01;mean_rel_err=1.1e-02;replicas=3;reorder=0;INCORRECT_RESULT
+flashllm,official,16384,4096,8,60,121.86,121.54,122.88,12.810,881.8,1101.4,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3;reorder=1
+flashllm,official,16384,4096,16,60,123.49,122.46,124.70,12.810,870.2,1086.9,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3;reorder=1
+flashllm,official,16384,4096,32,60,129.02,128.00,129.95,12.810,832.8,1040.3,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3;reorder=1
+flashllm_noreorder,official,16384,4096,8,60,121.86,121.54,122.78,12.810,881.8,1101.4,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3;reorder=0
+flashllm_noreorder,official,16384,4096,16,60,123.52,122.75,124.61,12.810,869.9,1086.6,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3;reorder=0
+flashllm_noreorder,official,16384,4096,32,60,129.02,128.00,129.82,12.810,832.8,1040.3,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3;reorder=0
+flashllm,official,16384,4096,8,70,91.14,90.75,91.90,9.610,884.5,1472.7,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4;reorder=1
+flashllm,official,16384,4096,16,70,92.16,91.14,93.02,9.610,874.7,1456.4,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4;reorder=1
+flashllm,official,16384,4096,32,70,96.90,96.26,97.28,9.610,832.0,1385.2,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4;reorder=1
+flashllm_noreorder,official,16384,4096,8,70,91.14,90.91,92.00,9.610,884.5,1472.7,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4;reorder=0
+flashllm_noreorder,official,16384,4096,16,70,92.16,91.14,92.51,9.610,874.7,1456.4,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4;reorder=0
+flashllm_noreorder,official,16384,4096,32,70,96.86,96.26,97.28,9.610,832.2,1385.6,2535,splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4;reorder=0
+flashllm,official,16384,4096,8,80,62.82,62.46,63.39,6.410,856.0,2136.7,2535,splitk=2;max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm,official,16384,4096,16,80,63.49,62.46,63.55,6.410,846.9,2114.1,2535,splitk=2;max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm,official,16384,4096,32,80,65.22,64.51,65.54,6.410,824.5,2058.0,2535,splitk=2;max_rel_err=6.2e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm_noreorder,official,16384,4096,8,80,63.23,62.50,63.49,6.410,850.3,2122.6,2535,splitk=2;max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm_noreorder,official,16384,4096,16,80,63.49,63.26,63.58,6.410,846.9,2114.1,2535,splitk=2;max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm_noreorder,official,16384,4096,32,80,65.25,64.51,65.54,6.410,824.1,2057.0,2535,splitk=2;max_rel_err=6.2e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm,official,16384,4096,8,90,35.84,35.68,35.97,3.210,751.3,3744.9,2535,splitk=2;max_rel_err=4.7e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm,official,16384,4096,16,90,36.61,35.84,36.86,3.210,735.5,3666.3,2535,splitk=2;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm,official,16384,4096,32,90,47.10,47.10,48.06,3.210,571.6,2849.4,2535,splitk=2;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm_noreorder,official,16384,4096,8,90,35.84,35.14,35.87,3.210,751.3,3744.9,2535,splitk=2;max_rel_err=4.7e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0
+flashllm_noreorder,official,16384,4096,16,90,36.54,35.84,36.86,3.210,736.8,3672.8,2535,splitk=2;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0
+flashllm_noreorder,official,16384,4096,32,90,47.20,47.10,48.13,3.210,570.5,2843.6,2535,splitk=2;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0
+cublas_dense_fp16,official,4096,16384,1,50,146.02,145.28,147.23,16.000,919.2,919.2,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,16384,2,50,151.26,150.53,152.58,16.000,887.3,887.3,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,16384,4,50,151.39,150.53,151.65,16.000,886.6,886.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,16384,8,50,151.55,151.33,152.51,16.000,885.6,885.6,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,16384,16,50,152.58,151.55,153.60,16.000,879.7,879.7,2535,cublasGemmEx fp16/fp32acc
+cublas_dense_fp16,official,4096,16384,32,50,163.84,161.79,164.90,16.000,819.2,819.2,2535,cublasGemmEx fp16/fp32acc
+flashllm,official,4096,16384,8,50,154.37,153.60,155.01,16.010,870.0,869.5,2535,splitk=5;max_rel_err=4.0e-01;mean_rel_err=2.3e-02;replicas=3;reorder=1;INCORRECT_RESULT
+flashllm,official,4096,16384,16,50,156.29,154.62,157.50,16.010,859.3,858.8,2535,splitk=5;max_rel_err=3.9e-01;mean_rel_err=2.2e-02;replicas=3;reorder=1;INCORRECT_RESULT
+flashllm,official,4096,16384,32,50,159.84,158.98,160.77,16.010,840.2,839.7,2535,splitk=6;max_rel_err=3.6e-01;mean_rel_err=2.2e-02;replicas=3;reorder=1;INCORRECT_RESULT
+flashllm_noreorder,official,4096,16384,8,50,154.50,153.60,155.39,16.010,869.3,868.7,2535,splitk=5;max_rel_err=5.4e-01;mean_rel_err=1.2e-02;replicas=3;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,4096,16384,16,50,155.74,155.42,157.06,16.010,862.3,861.8,2535,splitk=5;max_rel_err=5.9e-01;mean_rel_err=1.2e-02;replicas=3;reorder=0;INCORRECT_RESULT
+flashllm_noreorder,official,4096,16384,32,50,159.78,159.74,160.77,16.010,840.5,840.0,2535,splitk=6;max_rel_err=5.6e-01;mean_rel_err=1.2e-02;replicas=3;reorder=0;INCORRECT_RESULT
+flashllm,official,4096,16384,8,60,123.90,122.88,124.74,12.810,867.2,1083.2,2535,splitk=16;max_rel_err=9.6e-04;mean_rel_err=2.1e-04;replicas=3;reorder=1
+flashllm,official,4096,16384,16,60,125.63,124.93,126.75,12.810,855.3,1068.3,2535,splitk=4;max_rel_err=9.6e-04;mean_rel_err=2.1e-04;replicas=3;reorder=1
+flashllm,official,4096,16384,32,60,129.02,128.06,129.95,12.810,832.8,1040.3,2535,splitk=6;max_rel_err=9.5e-04;mean_rel_err=2.0e-04;replicas=3;reorder=1
+flashllm_noreorder,official,4096,16384,8,60,123.90,122.88,124.64,12.810,867.2,1083.2,2535,splitk=16;max_rel_err=9.6e-04;mean_rel_err=2.1e-04;replicas=3;reorder=0
+flashllm_noreorder,official,4096,16384,16,60,125.63,124.93,126.75,12.810,855.3,1068.3,2535,splitk=4;max_rel_err=9.6e-04;mean_rel_err=2.1e-04;replicas=3;reorder=0
+flashllm_noreorder,official,4096,16384,32,60,129.02,128.00,129.98,12.810,832.8,1040.3,2535,splitk=6;max_rel_err=9.5e-04;mean_rel_err=2.0e-04;replicas=3;reorder=0
+flashllm,official,4096,16384,8,70,93.79,93.12,94.21,9.610,859.5,1431.0,2535,splitk=4;max_rel_err=5.5e-04;mean_rel_err=2.1e-04;replicas=4;reorder=1
+flashllm,official,4096,16384,16,70,94.88,94.21,95.23,9.610,849.6,1414.6,2535,splitk=4;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=4;reorder=1
+flashllm,official,4096,16384,32,70,97.95,97.28,98.30,9.610,823.0,1370.2,2535,splitk=5;max_rel_err=5.4e-04;mean_rel_err=2.0e-04;replicas=4;reorder=1
+flashllm_noreorder,official,4096,16384,8,70,93.92,93.18,94.21,9.610,858.3,1429.1,2535,splitk=5;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=4;reorder=0
+flashllm_noreorder,official,4096,16384,16,70,94.53,94.21,95.23,9.610,852.8,1419.9,2535,splitk=4;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=4;reorder=0
+flashllm_noreorder,official,4096,16384,32,70,98.11,97.28,98.30,9.610,821.6,1368.0,2535,splitk=6;max_rel_err=5.4e-04;mean_rel_err=2.0e-04;replicas=4;reorder=0
+flashllm,official,4096,16384,8,80,62.46,62.46,63.49,6.410,860.8,2148.7,2535,splitk=8;max_rel_err=6.7e-04;mean_rel_err=2.1e-04;replicas=6;reorder=1
+flashllm,official,4096,16384,16,80,63.49,63.14,63.49,6.410,846.9,2114.1,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=6;reorder=1
+flashllm,official,4096,16384,32,80,64.51,64.42,65.34,6.410,833.5,2080.5,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=6;reorder=1
+flashllm_noreorder,official,4096,16384,8,80,63.14,62.46,63.49,6.410,851.6,2125.9,2535,splitk=8;max_rel_err=6.7e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm_noreorder,official,4096,16384,16,80,63.49,63.49,64.51,6.410,846.9,2114.1,2535,splitk=6;max_rel_err=5.9e-04;mean_rel_err=2.1e-04;replicas=6;reorder=0
+flashllm_noreorder,official,4096,16384,32,80,64.51,64.45,65.41,6.410,833.5,2080.5,2535,splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=6;reorder=0
+flashllm,official,4096,16384,8,90,35.84,35.49,36.58,3.210,751.3,3744.9,2535,splitk=8;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm,official,4096,16384,16,90,35.84,35.84,36.86,3.210,751.3,3744.9,2535,splitk=8;max_rel_err=4.8e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm,official,4096,16384,32,90,47.10,47.10,47.30,3.210,571.6,2849.4,2535,splitk=8;max_rel_err=9.1e-04;mean_rel_err=2.1e-04;replicas=12;reorder=1
+flashllm_noreorder,official,4096,16384,8,90,35.84,34.82,36.67,3.210,751.3,3744.9,2535,splitk=8;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0
+flashllm_noreorder,official,4096,16384,16,90,36.45,35.84,36.86,3.210,738.7,3682.4,2535,splitk=8;max_rel_err=4.8e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0
+flashllm_noreorder,official,4096,16384,32,90,47.10,47.10,47.71,3.210,571.6,2849.4,2535,splitk=8;max_rel_err=9.1e-04;mean_rel_err=2.1e-04;replicas=12;reorder=0

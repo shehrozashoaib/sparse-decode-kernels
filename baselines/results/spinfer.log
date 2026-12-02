@@ -1,0 +1,226 @@
+SpInfer official: M=4096 K=4096 sparsity=50%  (replicas >= 300 MB)
+nnz = 8388602
+spinfer: 8403128 values, 4096 global tiles, max_nnz_intile 2176, 19.0 MB = 9.05 bits/weight, 17 replicas
+spinfer                official  M= 4096 K= 4096 N= 8 sp=50     26.62 us (p10    26.43, p90    27.52)    9.05 b/w  eff  713.1 GB/s  dense-eq 1260.3 GB/s  2535 MHz  splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=17;max_nnz_intile=2176
+spinfer                official  M= 4096 K= 4096 N=16 sp=50     26.62 us (p10    26.62, p90    27.65)    9.05 b/w  eff  713.1 GB/s  dense-eq 1260.3 GB/s  2535 MHz  splitk=5;max_rel_err=4.0e-04;mean_rel_err=2.0e-04;replicas=17;max_nnz_intile=2176
+spinfer                official  M= 4096 K= 4096 N=32 sp=50     27.84 us (p10    27.42, p90    28.67)    9.05 b/w  eff  681.9 GB/s  dense-eq 1205.3 GB/s  2535 MHz  splitk=8;max_rel_err=7.9e-04;mean_rel_err=2.9e-04;replicas=17;max_nnz_intile=2176
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N= 8 sp=50     43.26 us (p10    43.01, p90    44.03)   16.01 b/w  eff  776.1 GB/s  dense-eq  775.6 GB/s  2535 MHz  splitk=6;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=10
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=16 sp=50     44.03 us (p10    43.20, p90    44.70)   16.01 b/w  eff  762.5 GB/s  dense-eq  762.0 GB/s  2535 MHz  splitk=6;max_rel_err=7.9e-04;mean_rel_err=2.1e-04;replicas=10
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=32 sp=50     45.06 us (p10    44.70, p90    45.06)   16.01 b/w  eff  745.2 GB/s  dense-eq  744.7 GB/s  2535 MHz  splitk=6;max_rel_err=7.9e-04;mean_rel_err=2.9e-04;replicas=10
+SpInfer official: M=4096 K=4096 sparsity=60%  (replicas >= 300 MB)
+nnz = 6710880
+spinfer: 6725296 values, 4096 global tiles, max_nnz_intile 1792, 15.6 MB = 7.45 bits/weight, 21 replicas
+spinfer                official  M= 4096 K= 4096 N= 8 sp=60     23.55 us (p10    22.53, p90    23.55)    7.45 b/w  eff  663.6 GB/s  dense-eq 1424.7 GB/s  2535 MHz  splitk=8;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=21;max_nnz_intile=1792
+spinfer                official  M= 4096 K= 4096 N=16 sp=60     24.29 us (p10    23.55, p90    24.58)    7.45 b/w  eff  643.5 GB/s  dense-eq 1381.5 GB/s  2535 MHz  splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=21;max_nnz_intile=1792
+spinfer                official  M= 4096 K= 4096 N=32 sp=60     24.58 us (p10    23.55, p90    25.38)    7.45 b/w  eff  636.0 GB/s  dense-eq 1365.3 GB/s  2535 MHz  splitk=8;max_rel_err=4.6e-04;mean_rel_err=2.9e-04;replicas=21;max_nnz_intile=1792
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N= 8 sp=60     36.86 us (p10    35.84, p90    37.66)   12.81 b/w  eff  728.7 GB/s  dense-eq  910.2 GB/s  2535 MHz  splitk=4;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=12
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=16 sp=60     36.86 us (p10    35.84, p90    37.50)   12.81 b/w  eff  728.7 GB/s  dense-eq  910.2 GB/s  2535 MHz  splitk=8;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=12
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=32 sp=60     37.89 us (p10    37.76, p90    38.56)   12.81 b/w  eff  709.0 GB/s  dense-eq  885.6 GB/s  2535 MHz  splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.9e-04;replicas=12
+SpInfer official: M=4096 K=4096 sparsity=70%  (replicas >= 300 MB)
+nnz = 5033160
+spinfer: 5047592 values, 4096 global tiles, max_nnz_intile 1344, 12.3 MB = 5.85 bits/weight, 26 replicas
+spinfer                official  M= 4096 K= 4096 N= 8 sp=70     20.38 us (p10    19.46, p90    20.48)    5.85 b/w  eff  602.2 GB/s  dense-eq 1646.1 GB/s  2535 MHz  splitk=8;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=26;max_nnz_intile=1344
+spinfer                official  M= 4096 K= 4096 N=16 sp=70     20.48 us (p10    19.46, p90    21.15)    5.85 b/w  eff  599.3 GB/s  dense-eq 1638.4 GB/s  2535 MHz  splitk=8;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=26;max_nnz_intile=1344
+spinfer                official  M= 4096 K= 4096 N=32 sp=70     21.50 us (p10    20.48, p90    22.43)    5.85 b/w  eff  570.8 GB/s  dense-eq 1560.4 GB/s  2535 MHz  splitk=8;max_rel_err=5.1e-04;mean_rel_err=2.9e-04;replicas=26;max_nnz_intile=1344
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N= 8 sp=70     27.87 us (p10    27.65, p90    28.67)    9.61 b/w  eff  723.1 GB/s  dense-eq 1203.9 GB/s  2535 MHz  splitk=4;max_rel_err=5.3e-04;mean_rel_err=2.0e-04;replicas=16
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=16 sp=70     28.67 us (p10    27.87, p90    29.47)    9.61 b/w  eff  702.9 GB/s  dense-eq 1170.3 GB/s  2535 MHz  splitk=4;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=16
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=32 sp=70     29.70 us (p10    28.67, p90    29.70)    9.61 b/w  eff  678.6 GB/s  dense-eq 1129.9 GB/s  2535 MHz  splitk=7;max_rel_err=5.1e-04;mean_rel_err=2.9e-04;replicas=16
+SpInfer official: M=4096 K=4096 sparsity=80%  (replicas >= 300 MB)
+nnz = 3355438
+spinfer: 3369576 values, 4096 global tiles, max_nnz_intile 960, 8.9 MB = 4.25 bits/weight, 36 replicas
+spinfer                official  M= 4096 K= 4096 N= 8 sp=80     17.41 us (p10    16.38, p90    17.41)    4.25 b/w  eff  512.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  splitk=8;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=36;max_nnz_intile=960
+spinfer                official  M= 4096 K= 4096 N=16 sp=80     18.05 us (p10    17.18, p90    18.43)    4.25 b/w  eff  494.1 GB/s  dense-eq 1859.2 GB/s  2535 MHz  splitk=8;max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=36;max_nnz_intile=960
+spinfer                official  M= 4096 K= 4096 N=32 sp=80     19.46 us (p10    18.53, p90    20.35)    4.25 b/w  eff  458.4 GB/s  dense-eq 1724.6 GB/s  2535 MHz  splitk=8;max_rel_err=6.5e-04;mean_rel_err=2.9e-04;replicas=36;max_nnz_intile=960
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N= 8 sp=80     21.31 us (p10    20.48, p90    21.50)    6.41 b/w  eff  630.7 GB/s  dense-eq 1574.4 GB/s  2535 MHz  splitk=8;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=24
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=16 sp=80     21.70 us (p10    21.41, p90    22.53)    6.41 b/w  eff  619.6 GB/s  dense-eq 1546.6 GB/s  2535 MHz  splitk=5;max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=24
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=32 sp=80     22.53 us (p10    21.50, p90    22.53)    6.41 b/w  eff  596.7 GB/s  dense-eq 1489.5 GB/s  2535 MHz  splitk=8;max_rel_err=6.5e-04;mean_rel_err=2.9e-04;replicas=24
+SpInfer official: M=4096 K=4096 sparsity=90%  (replicas >= 300 MB)
+nnz = 1677720
+spinfer: 1692120 values, 4096 global tiles, max_nnz_intile 512, 5.6 MB = 2.65 bits/weight, 57 replicas
+spinfer                official  M= 4096 K= 4096 N= 8 sp=90     16.13 us (p10    15.10, p90    16.38)    2.65 b/w  eff  344.9 GB/s  dense-eq 2080.5 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=57;max_nnz_intile=512
+spinfer                official  M= 4096 K= 4096 N=16 sp=90     16.38 us (p10    16.16, p90    17.31)    2.65 b/w  eff  339.6 GB/s  dense-eq 2048.0 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=57;max_nnz_intile=512
+spinfer                official  M= 4096 K= 4096 N=32 sp=90     18.43 us (p10    17.41, p90    19.30)    2.65 b/w  eff  301.8 GB/s  dense-eq 1820.4 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.9e-04;replicas=57;max_nnz_intile=512
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N= 8 sp=90     14.34 us (p10    11.26, p90    15.14)    3.21 b/w  eff  469.5 GB/s  dense-eq 2340.6 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=47
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=16 sp=90     14.34 us (p10    13.31, p90    15.36)    3.21 b/w  eff  469.5 GB/s  dense-eq 2340.6 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=47
+flashllm_noreorder     spinfer-bundled M= 4096 K= 4096 N=32 sp=90     17.41 us (p10    17.28, p90    18.34)    3.21 b/w  eff  386.7 GB/s  dense-eq 1927.5 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.9e-04;replicas=47
+SpInfer official: M=11008 K=4096 sparsity=50%  (replicas >= 300 MB)
+nnz = 22544351
+spinfer: 22583136 values, 11008 global tiles, max_nnz_intile 2176, 51.0 MB = 9.05 bits/weight, 7 replicas
+spinfer                official  M=11008 K= 4096 N= 8 sp=50     61.22 us (p10    60.42, p90    61.44)    9.05 b/w  eff  833.5 GB/s  dense-eq 1473.1 GB/s  2535 MHz  splitk=7;max_rel_err=8.0e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=2176
+spinfer                official  M=11008 K= 4096 N=16 sp=50     61.44 us (p10    60.64, p90    62.18)    9.05 b/w  eff  830.4 GB/s  dense-eq 1467.7 GB/s  2535 MHz  splitk=3;max_rel_err=7.9e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=2176
+spinfer                official  M=11008 K= 4096 N=32 sp=50     62.50 us (p10    62.46, p90    63.39)    9.05 b/w  eff  816.4 GB/s  dense-eq 1442.9 GB/s  2535 MHz  splitk=5;max_rel_err=7.8e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=2176
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N= 8 sp=50    105.47 us (p10   104.45, p90   106.50)   16.01 b/w  eff  855.5 GB/s  dense-eq  855.0 GB/s  2535 MHz  splitk=5;max_rel_err=8.0e-04;mean_rel_err=2.0e-04;replicas=4
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=16 sp=50    107.71 us (p10   107.46, p90   108.54)   16.01 b/w  eff  837.7 GB/s  dense-eq  837.2 GB/s  2535 MHz  splitk=5;max_rel_err=7.9e-04;mean_rel_err=2.0e-04;replicas=4
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=32 sp=50    110.53 us (p10   109.57, p90   110.78)   16.01 b/w  eff  816.4 GB/s  dense-eq  815.9 GB/s  2535 MHz  splitk=2;max_rel_err=7.8e-04;mean_rel_err=2.1e-04;replicas=4
+SpInfer official: M=11008 K=4096 sparsity=60%  (replicas >= 300 MB)
+nnz = 18035481
+spinfer: 18073472 values, 11008 global tiles, max_nnz_intile 1792, 42.0 MB = 7.45 bits/weight, 8 replicas
+spinfer                official  M=11008 K= 4096 N= 8 sp=60     52.03 us (p10    51.20, p90    52.22)    7.45 b/w  eff  807.3 GB/s  dense-eq 1733.1 GB/s  2535 MHz  splitk=3;max_rel_err=4.7e-04;mean_rel_err=2.0e-04;replicas=8;max_nnz_intile=1792
+spinfer                official  M=11008 K= 4096 N=16 sp=60     52.26 us (p10    52.10, p90    53.25)    7.45 b/w  eff  803.8 GB/s  dense-eq 1725.7 GB/s  2535 MHz  splitk=3;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=8;max_nnz_intile=1792
+spinfer                official  M=11008 K= 4096 N=32 sp=60     54.30 us (p10    54.27, p90    55.30)    7.45 b/w  eff  773.5 GB/s  dense-eq 1660.6 GB/s  2535 MHz  splitk=5;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=8;max_nnz_intile=1792
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N= 8 sp=60     83.97 us (p10    83.62, p90    84.99)   12.81 b/w  eff  859.8 GB/s  dense-eq 1074.0 GB/s  2535 MHz  splitk=2;max_rel_err=4.7e-04;mean_rel_err=2.1e-04;replicas=5
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=16 sp=60     84.99 us (p10    84.61, p90    86.02)   12.81 b/w  eff  849.5 GB/s  dense-eq 1061.0 GB/s  2535 MHz  splitk=2;max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=5
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=32 sp=60     87.84 us (p10    87.04, p90    89.06)   12.81 b/w  eff  821.9 GB/s  dense-eq 1026.6 GB/s  2535 MHz  splitk=2;max_rel_err=8.8e-04;mean_rel_err=2.1e-04;replicas=5
+SpInfer official: M=11008 K=4096 sparsity=70%  (replicas >= 300 MB)
+nnz = 13526609
+spinfer: 13565152 values, 11008 global tiles, max_nnz_intile 1344, 33.0 MB = 5.85 bits/weight, 10 replicas
+spinfer                official  M=11008 K= 4096 N= 8 sp=70     43.01 us (p10    42.94, p90    44.03)    5.85 b/w  eff  767.0 GB/s  dense-eq 2096.8 GB/s  2535 MHz  splitk=3;max_rel_err=5.3e-04;mean_rel_err=2.0e-04;replicas=10;max_nnz_intile=1344
+spinfer                official  M=11008 K= 4096 N=16 sp=70     44.03 us (p10    43.78, p90    45.06)    5.85 b/w  eff  749.1 GB/s  dense-eq 2048.0 GB/s  2535 MHz  splitk=3;max_rel_err=5.3e-04;mean_rel_err=2.0e-04;replicas=10;max_nnz_intile=1344
+spinfer                official  M=11008 K= 4096 N=32 sp=70     47.39 us (p10    47.10, p90    48.13)    5.85 b/w  eff  696.0 GB/s  dense-eq 1902.8 GB/s  2535 MHz  splitk=5;max_rel_err=9.3e-04;mean_rel_err=2.0e-04;replicas=10;max_nnz_intile=1344
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N= 8 sp=70     63.36 us (p10    62.46, p90    63.49)    9.61 b/w  eff  854.8 GB/s  dense-eq 1423.3 GB/s  2535 MHz  splitk=2;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=16 sp=70     63.49 us (p10    63.39, p90    64.26)    9.61 b/w  eff  853.1 GB/s  dense-eq 1420.4 GB/s  2535 MHz  splitk=2;max_rel_err=5.3e-04;mean_rel_err=2.1e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=32 sp=70     65.44 us (p10    64.51, p90    65.57)    9.61 b/w  eff  827.7 GB/s  dense-eq 1378.0 GB/s  2535 MHz  splitk=2;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=6
+SpInfer official: M=11008 K=4096 sparsity=80%  (replicas >= 300 MB)
+nnz = 9017737
+spinfer: 9056304 values, 11008 global tiles, max_nnz_intile 960, 24.0 MB = 4.25 bits/weight, 14 replicas
+spinfer                official  M=11008 K= 4096 N= 8 sp=80     36.48 us (p10    35.84, p90    36.86)    4.25 b/w  eff  657.0 GB/s  dense-eq 2472.0 GB/s  2535 MHz  splitk=7;max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=14;max_nnz_intile=960
+spinfer                official  M=11008 K= 4096 N=16 sp=80     37.02 us (p10    36.86, p90    37.89)    4.25 b/w  eff  647.4 GB/s  dense-eq 2435.7 GB/s  2535 MHz  splitk=7;max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=14;max_nnz_intile=960
+spinfer                official  M=11008 K= 4096 N=32 sp=80     41.98 us (p10    40.96, p90    43.01)    4.25 b/w  eff  570.9 GB/s  dense-eq 2147.9 GB/s  2535 MHz  splitk=5;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=14;max_nnz_intile=960
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N= 8 sp=80     44.70 us (p10    44.03, p90    45.06)    6.41 b/w  eff  808.1 GB/s  dense-eq 2017.2 GB/s  2535 MHz  splitk=2;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=9
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=16 sp=80     45.06 us (p10    44.93, p90    46.02)    6.41 b/w  eff  801.8 GB/s  dense-eq 2001.5 GB/s  2535 MHz  splitk=2;max_rel_err=6.6e-04;mean_rel_err=2.1e-04;replicas=9
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=32 sp=80     49.54 us (p10    49.15, p90    50.18)    6.41 b/w  eff  729.3 GB/s  dense-eq 1820.4 GB/s  2535 MHz  splitk=5;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=9
+SpInfer official: M=11008 K=4096 sparsity=90%  (replicas >= 300 MB)
+nnz = 4508868
+spinfer: 4547664 values, 11008 global tiles, max_nnz_intile 512, 15.0 MB = 2.65 bits/weight, 22 replicas
+spinfer                official  M=11008 K= 4096 N= 8 sp=90     32.96 us (p10    32.77, p90    33.79)    2.65 b/w  eff  453.6 GB/s  dense-eq 2736.0 GB/s  2535 MHz  splitk=16;max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=22;max_nnz_intile=512
+spinfer                official  M=11008 K= 4096 N=16 sp=90     34.14 us (p10    33.79, p90    34.82)    2.65 b/w  eff  437.9 GB/s  dense-eq 2641.1 GB/s  2535 MHz  splitk=7;max_rel_err=4.4e-04;mean_rel_err=2.0e-04;replicas=22;max_nnz_intile=512
+spinfer                official  M=11008 K= 4096 N=32 sp=90     39.94 us (p10    39.87, p90    40.93)    2.65 b/w  eff  374.4 GB/s  dense-eq 2258.1 GB/s  2535 MHz  splitk=8;max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=22;max_nnz_intile=512
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N= 8 sp=90     28.67 us (p10    27.65, p90    29.34)    3.21 b/w  eff  631.0 GB/s  dense-eq 3145.1 GB/s  2535 MHz  splitk=5;max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=18
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=16 sp=90     30.46 us (p10    29.82, p90    30.72)    3.21 b/w  eff  593.8 GB/s  dense-eq 2960.1 GB/s  2535 MHz  splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=18
+flashllm_noreorder     spinfer-bundled M=11008 K= 4096 N=32 sp=90     41.25 us (p10    40.96, p90    41.89)    3.21 b/w  eff  438.6 GB/s  dense-eq 2186.2 GB/s  2535 MHz  splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=18
+SpInfer official: M=4096 K=11008 sparsity=50%  (replicas >= 300 MB)
+nnz = 22544351
+spinfer: 22583064 values, 11008 global tiles, max_nnz_intile 2240, 51.0 MB = 9.05 bits/weight, 7 replicas
+spinfer                official  M= 4096 K=11008 N= 8 sp=50     61.44 us (p10    61.38, p90    62.46)    9.05 b/w  eff  830.4 GB/s  dense-eq 1467.7 GB/s  2535 MHz  splitk=4;max_rel_err=5.6e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=2240
+spinfer                official  M= 4096 K=11008 N=16 sp=50     61.44 us (p10    60.42, p90    62.46)    9.05 b/w  eff  830.4 GB/s  dense-eq 1467.7 GB/s  2535 MHz  splitk=6;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=2240
+spinfer                official  M= 4096 K=11008 N=32 sp=50     62.18 us (p10    61.44, p90    62.46)    9.05 b/w  eff  820.6 GB/s  dense-eq 1450.4 GB/s  2535 MHz  splitk=8;max_rel_err=5.1e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=2240
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N= 8 sp=50    106.40 us (p10   105.50, p90   106.62)   16.01 b/w  eff  848.0 GB/s  dense-eq  847.5 GB/s  2535 MHz  splitk=5;max_rel_err=5.6e-04;mean_rel_err=2.0e-04;replicas=4
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=16 sp=50    107.52 us (p10   106.59, p90   107.65)   16.01 b/w  eff  839.2 GB/s  dense-eq  838.7 GB/s  2535 MHz  splitk=4;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=4
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=32 sp=50    109.44 us (p10   108.54, p90   109.73)   16.01 b/w  eff  824.5 GB/s  dense-eq  824.0 GB/s  2535 MHz  splitk=4;max_rel_err=5.1e-04;mean_rel_err=2.0e-04;replicas=4
+SpInfer official: M=4096 K=11008 sparsity=60%  (replicas >= 300 MB)
+nnz = 18035481
+spinfer: 18073928 values, 11008 global tiles, max_nnz_intile 1792, 42.0 MB = 7.45 bits/weight, 8 replicas
+spinfer                official  M= 4096 K=11008 N= 8 sp=60     52.22 us (p10    51.20, p90    53.25)    7.45 b/w  eff  804.3 GB/s  dense-eq 1726.7 GB/s  2535 MHz  splitk=6;max_rel_err=6.5e-04;mean_rel_err=2.0e-04;replicas=8;max_nnz_intile=1792
+spinfer                official  M= 4096 K=11008 N=16 sp=60     52.10 us (p10    51.20, p90    52.22)    7.45 b/w  eff  806.3 GB/s  dense-eq 1731.0 GB/s  2535 MHz  splitk=8;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=8;max_nnz_intile=1792
+spinfer                official  M= 4096 K=11008 N=32 sp=60     53.06 us (p10    52.22, p90    53.25)    7.45 b/w  eff  791.7 GB/s  dense-eq 1699.7 GB/s  2535 MHz  splitk=8;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=8;max_nnz_intile=1792
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N= 8 sp=60     84.96 us (p10    84.16, p90    85.70)   12.81 b/w  eff  849.8 GB/s  dense-eq 1061.4 GB/s  2535 MHz  splitk=5;max_rel_err=6.5e-04;mean_rel_err=2.0e-04;replicas=5
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=16 sp=60     85.89 us (p10    84.99, p90    86.02)   12.81 b/w  eff  840.6 GB/s  dense-eq 1049.9 GB/s  2535 MHz  splitk=6;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=5
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=32 sp=60     88.06 us (p10    87.10, p90    89.09)   12.81 b/w  eff  819.8 GB/s  dense-eq 1024.0 GB/s  2535 MHz  splitk=5;max_rel_err=5.8e-04;mean_rel_err=2.0e-04;replicas=5
+SpInfer official: M=4096 K=11008 sparsity=70%  (replicas >= 300 MB)
+nnz = 13526609
+spinfer: 13564848 values, 11008 global tiles, max_nnz_intile 1408, 33.0 MB = 5.85 bits/weight, 10 replicas
+spinfer                official  M= 4096 K=11008 N= 8 sp=70     43.94 us (p10    43.01, p90    44.03)    5.85 b/w  eff  750.8 GB/s  dense-eq 2052.5 GB/s  2535 MHz  splitk=7;max_rel_err=6.7e-04;mean_rel_err=2.0e-04;replicas=10;max_nnz_intile=1408
+spinfer                official  M= 4096 K=11008 N=16 sp=70     43.01 us (p10    42.94, p90    43.84)    5.85 b/w  eff  767.0 GB/s  dense-eq 2096.8 GB/s  2535 MHz  splitk=8;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=10;max_nnz_intile=1408
+spinfer                official  M= 4096 K=11008 N=32 sp=70     44.38 us (p10    44.03, p90    45.06)    5.85 b/w  eff  743.2 GB/s  dense-eq 2031.8 GB/s  2535 MHz  splitk=8;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=10;max_nnz_intile=1408
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N= 8 sp=70     64.26 us (p10    63.52, p90    64.51)    9.61 b/w  eff  842.9 GB/s  dense-eq 1403.4 GB/s  2535 MHz  splitk=5;max_rel_err=6.7e-04;mean_rel_err=2.0e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=16 sp=70     64.51 us (p10    63.71, p90    64.58)    9.61 b/w  eff  839.6 GB/s  dense-eq 1397.8 GB/s  2535 MHz  splitk=4;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=32 sp=70     65.50 us (p10    64.51, p90    65.54)    9.61 b/w  eff  826.8 GB/s  dense-eq 1376.7 GB/s  2535 MHz  splitk=6;max_rel_err=6.4e-04;mean_rel_err=2.0e-04;replicas=6
+SpInfer official: M=4096 K=11008 sparsity=80%  (replicas >= 300 MB)
+nnz = 9017737
+spinfer: 9056608 values, 11008 global tiles, max_nnz_intile 960, 24.0 MB = 4.25 bits/weight, 14 replicas
+spinfer                official  M= 4096 K=11008 N= 8 sp=80     36.61 us (p10    35.84, p90    36.86)    4.25 b/w  eff  654.8 GB/s  dense-eq 2463.3 GB/s  2535 MHz  splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=14;max_nnz_intile=960
+spinfer                official  M= 4096 K=11008 N=16 sp=80     36.86 us (p10    36.74, p90    37.89)    4.25 b/w  eff  650.2 GB/s  dense-eq 2446.2 GB/s  2535 MHz  splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.1e-04;replicas=14;max_nnz_intile=960
+spinfer                official  M= 4096 K=11008 N=32 sp=80     39.94 us (p10    38.91, p90    39.97)    4.25 b/w  eff  600.2 GB/s  dense-eq 2258.1 GB/s  2535 MHz  splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=14;max_nnz_intile=960
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N= 8 sp=80     45.82 us (p10    45.06, p90    46.08)    6.41 b/w  eff  788.4 GB/s  dense-eq 1967.9 GB/s  2535 MHz  splitk=5;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=16 sp=80     45.70 us (p10    45.06, p90    46.08)    6.41 b/w  eff  790.6 GB/s  dense-eq 1973.4 GB/s  2535 MHz  splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.1e-04;replicas=9
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=32 sp=80     46.78 us (p10    46.08, p90    47.10)    6.41 b/w  eff  772.2 GB/s  dense-eq 1927.5 GB/s  2535 MHz  splitk=8;max_rel_err=8.1e-04;mean_rel_err=2.0e-04;replicas=9
+SpInfer official: M=4096 K=11008 sparsity=90%  (replicas >= 300 MB)
+nnz = 4508868
+spinfer: 4547400 values, 11008 global tiles, max_nnz_intile 512, 15.0 MB = 2.65 bits/weight, 22 replicas
+spinfer                official  M= 4096 K=11008 N= 8 sp=90     33.66 us (p10    32.77, p90    33.82)    2.65 b/w  eff  444.1 GB/s  dense-eq 2678.8 GB/s  2535 MHz  splitk=16;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=22;max_nnz_intile=512
+spinfer                official  M= 4096 K=11008 N=16 sp=90     34.69 us (p10    33.79, p90    34.82)    2.65 b/w  eff  431.0 GB/s  dense-eq 2599.7 GB/s  2535 MHz  splitk=16;max_rel_err=5.9e-04;mean_rel_err=2.1e-04;replicas=22;max_nnz_intile=512
+spinfer                official  M= 4096 K=11008 N=32 sp=90     38.53 us (p10    37.89, p90    38.91)    2.65 b/w  eff  388.1 GB/s  dense-eq 2340.6 GB/s  2535 MHz  splitk=8;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=22;max_nnz_intile=512
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N= 8 sp=90     26.85 us (p10    26.62, p90    27.65)    3.21 b/w  eff  673.8 GB/s  dense-eq 3358.8 GB/s  2535 MHz  splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=18
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=16 sp=90     27.58 us (p10    26.62, p90    27.65)    3.21 b/w  eff  655.8 GB/s  dense-eq 3269.2 GB/s  2535 MHz  splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=18
+flashllm_noreorder     spinfer-bundled M= 4096 K=11008 N=32 sp=90     34.82 us (p10    34.82, p90    35.84)    3.21 b/w  eff  519.6 GB/s  dense-eq 2590.1 GB/s  2535 MHz  splitk=8;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=18
+SpInfer official: M=16384 K=4096 sparsity=50%  (replicas >= 300 MB)
+nnz = 33554399
+spinfer: 33611856 values, 16384 global tiles, max_nnz_intile 2240, 75.9 MB = 9.05 bits/weight, 5 replicas
+spinfer                official  M=16384 K= 4096 N= 8 sp=50     88.35 us (p10    87.81, p90    89.09)    9.05 b/w  eff  859.5 GB/s  dense-eq 1519.1 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=5;max_nnz_intile=2240
+spinfer                official  M=16384 K= 4096 N=16 sp=50     89.09 us (p10    88.90, p90    90.11)    9.05 b/w  eff  852.4 GB/s  dense-eq 1506.6 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=5;max_nnz_intile=2240
+spinfer                official  M=16384 K= 4096 N=32 sp=50     91.07 us (p10    90.11, p90    91.74)    9.05 b/w  eff  833.8 GB/s  dense-eq 1473.8 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=5;max_nnz_intile=2240
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N= 8 sp=50    151.42 us (p10   150.53, p90   152.32)   16.01 b/w  eff  886.9 GB/s  dense-eq  886.4 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=16 sp=50    152.42 us (p10   151.55, p90   153.60)   16.01 b/w  eff  881.1 GB/s  dense-eq  880.6 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=32 sp=50    153.66 us (p10   153.28, p90   154.53)   16.01 b/w  eff  874.0 GB/s  dense-eq  873.4 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3
+SpInfer official: M=16384 K=4096 sparsity=60%  (replicas >= 300 MB)
+nnz = 26843520
+spinfer: 26900928 values, 16384 global tiles, max_nnz_intile 1792, 62.5 MB = 7.45 bits/weight, 6 replicas
+spinfer                official  M=16384 K= 4096 N= 8 sp=60     73.57 us (p10    72.70, p90    73.86)    7.45 b/w  eff  849.8 GB/s  dense-eq 1824.4 GB/s  2535 MHz  splitk=5;max_rel_err=8.2e-04;mean_rel_err=2.0e-04;replicas=6;max_nnz_intile=1792
+spinfer                official  M=16384 K= 4096 N=16 sp=60     73.73 us (p10    73.66, p90    74.75)    7.45 b/w  eff  848.0 GB/s  dense-eq 1820.4 GB/s  2535 MHz  splitk=5;max_rel_err=8.2e-04;mean_rel_err=2.0e-04;replicas=6;max_nnz_intile=1792
+spinfer                official  M=16384 K= 4096 N=32 sp=60     75.78 us (p10    74.75, p90    76.80)    7.45 b/w  eff  825.0 GB/s  dense-eq 1771.2 GB/s  2535 MHz  splitk=2;max_rel_err=8.2e-04;mean_rel_err=2.1e-04;replicas=6;max_nnz_intile=1792
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N= 8 sp=60    121.92 us (p10   121.66, p90   122.88)   12.81 b/w  eff  881.4 GB/s  dense-eq 1100.9 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=16 sp=60    122.91 us (p10   122.18, p90   123.90)   12.81 b/w  eff  874.2 GB/s  dense-eq 1092.0 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=32 sp=60    129.02 us (p10   129.02, p90   130.05)   12.81 b/w  eff  832.8 GB/s  dense-eq 1040.3 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=3
+SpInfer official: M=16384 K=4096 sparsity=70%  (replicas >= 300 MB)
+nnz = 20132641
+spinfer: 20189296 values, 16384 global tiles, max_nnz_intile 1408, 49.1 MB = 5.85 bits/weight, 7 replicas
+spinfer                official  M=16384 K= 4096 N= 8 sp=70     59.39 us (p10    59.33, p90    60.22)    5.85 b/w  eff  826.6 GB/s  dense-eq 2259.9 GB/s  2535 MHz  splitk=5;max_rel_err=5.2e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=1408
+spinfer                official  M=16384 K= 4096 N=16 sp=70     60.26 us (p10    59.39, p90    60.42)    5.85 b/w  eff  814.8 GB/s  dense-eq 2227.5 GB/s  2535 MHz  splitk=5;max_rel_err=5.2e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=1408
+spinfer                official  M=16384 K= 4096 N=32 sp=70     62.46 us (p10    62.24, p90    63.39)    5.85 b/w  eff  786.0 GB/s  dense-eq 2148.7 GB/s  2535 MHz  splitk=4;max_rel_err=5.0e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=1408
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N= 8 sp=70     91.14 us (p10    91.14, p90    92.16)    9.61 b/w  eff  884.5 GB/s  dense-eq 1472.7 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=16 sp=70     92.16 us (p10    91.46, p90    92.90)    9.61 b/w  eff  874.7 GB/s  dense-eq 1456.4 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=32 sp=70     98.30 us (p10    97.54, p90    99.20)    9.61 b/w  eff  820.0 GB/s  dense-eq 1365.3 GB/s  2535 MHz  splitk=1;max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=4
+SpInfer official: M=16384 K=4096 sparsity=80%  (replicas >= 300 MB)
+nnz = 13421763
+spinfer: 13479840 values, 16384 global tiles, max_nnz_intile 960, 35.7 MB = 4.25 bits/weight, 9 replicas
+spinfer                official  M=16384 K= 4096 N= 8 sp=80     48.13 us (p10    47.78, p90    49.06)    4.25 b/w  eff  741.3 GB/s  dense-eq 2788.8 GB/s  2535 MHz  splitk=5;max_rel_err=6.5e-04;mean_rel_err=2.0e-04;replicas=9;max_nnz_intile=960
+spinfer                official  M=16384 K= 4096 N=16 sp=80     49.15 us (p10    49.02, p90    49.92)    4.25 b/w  eff  725.8 GB/s  dense-eq 2730.7 GB/s  2535 MHz  splitk=5;max_rel_err=6.5e-04;mean_rel_err=2.0e-04;replicas=9;max_nnz_intile=960
+spinfer                official  M=16384 K= 4096 N=32 sp=80     55.23 us (p10    54.27, p90    55.30)    4.25 b/w  eff  645.9 GB/s  dense-eq 2430.1 GB/s  2535 MHz  splitk=2;max_rel_err=6.2e-04;mean_rel_err=2.1e-04;replicas=9;max_nnz_intile=960
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N= 8 sp=80     62.72 us (p10    62.46, p90    63.49)    6.41 b/w  eff  857.3 GB/s  dense-eq 2140.0 GB/s  2535 MHz  splitk=2;max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=16 sp=80     63.49 us (p10    62.46, p90    63.49)    6.41 b/w  eff  846.9 GB/s  dense-eq 2114.1 GB/s  2535 MHz  splitk=2;max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=32 sp=80     65.15 us (p10    64.51, p90    65.54)    6.41 b/w  eff  825.3 GB/s  dense-eq 2060.1 GB/s  2535 MHz  splitk=2;max_rel_err=6.2e-04;mean_rel_err=2.1e-04;replicas=6
+SpInfer official: M=16384 K=4096 sparsity=90%  (replicas >= 300 MB)
+nnz = 6710881
+spinfer: 6768192 values, 16384 global tiles, max_nnz_intile 512, 22.3 MB = 2.65 bits/weight, 15 replicas
+spinfer                official  M=16384 K= 4096 N= 8 sp=90     44.03 us (p10    43.65, p90    45.06)    2.65 b/w  eff  505.4 GB/s  dense-eq 3048.2 GB/s  2535 MHz  splitk=7;max_rel_err=4.7e-04;mean_rel_err=2.0e-04;replicas=15;max_nnz_intile=512
+spinfer                official  M=16384 K= 4096 N=16 sp=90     45.92 us (p10    45.06, p90    46.08)    2.65 b/w  eff  484.6 GB/s  dense-eq 2922.9 GB/s  2535 MHz  splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=15;max_nnz_intile=512
+spinfer                official  M=16384 K= 4096 N=32 sp=90     53.25 us (p10    53.18, p90    54.05)    2.65 b/w  eff  417.9 GB/s  dense-eq 2520.6 GB/s  2535 MHz  splitk=7;max_rel_err=8.7e-04;mean_rel_err=2.0e-04;replicas=15;max_nnz_intile=512
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N= 8 sp=90     35.84 us (p10    35.49, p90    36.51)    3.21 b/w  eff  751.3 GB/s  dense-eq 3744.9 GB/s  2535 MHz  splitk=2;max_rel_err=4.7e-04;mean_rel_err=2.1e-04;replicas=12
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=16 sp=90     36.54 us (p10    35.84, p90    36.86)    3.21 b/w  eff  736.8 GB/s  dense-eq 3672.8 GB/s  2535 MHz  splitk=2;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=12
+flashllm_noreorder     spinfer-bundled M=16384 K= 4096 N=32 sp=90     47.17 us (p10    47.10, p90    48.13)    3.21 b/w  eff  570.8 GB/s  dense-eq 2845.5 GB/s  2535 MHz  splitk=2;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=12
+SpInfer official: M=4096 K=16384 sparsity=50%  (replicas >= 300 MB)
+nnz = 33554399
+spinfer: 33612048 values, 16384 global tiles, max_nnz_intile 2240, 75.9 MB = 9.05 bits/weight, 5 replicas
+spinfer                official  M= 4096 K=16384 N= 8 sp=50     89.09 us (p10    88.86, p90    90.11)    9.05 b/w  eff  852.4 GB/s  dense-eq 1506.6 GB/s  2535 MHz  splitk=7;max_rel_err=4.3e-04;mean_rel_err=2.1e-04;replicas=5;max_nnz_intile=2240
+spinfer                official  M= 4096 K=16384 N=16 sp=50     90.11 us (p10    89.09, p90    91.14)    9.05 b/w  eff  842.7 GB/s  dense-eq 1489.5 GB/s  2535 MHz  splitk=6;max_rel_err=8.4e-04;mean_rel_err=2.1e-04;replicas=5;max_nnz_intile=2240
+spinfer                official  M= 4096 K=16384 N=32 sp=50     92.16 us (p10    91.39, p90    93.18)    9.05 b/w  eff  824.0 GB/s  dense-eq 1456.4 GB/s  2535 MHz  splitk=6;max_rel_err=8.3e-04;mean_rel_err=2.1e-04;replicas=5;max_nnz_intile=2240
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N= 8 sp=50    153.22 us (p10   152.58, p90   153.60)   16.01 b/w  eff  876.5 GB/s  dense-eq  876.0 GB/s  2535 MHz  splitk=5;max_rel_err=8.7e-04;mean_rel_err=2.1e-04;replicas=3
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=16 sp=50    154.62 us (p10   154.27, p90   154.66)   16.01 b/w  eff  868.6 GB/s  dense-eq  868.0 GB/s  2535 MHz  splitk=6;max_rel_err=8.4e-04;mean_rel_err=2.1e-04;replicas=3
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=32 sp=50    157.70 us (p10   156.83, p90   158.62)   16.01 b/w  eff  851.6 GB/s  dense-eq  851.1 GB/s  2535 MHz  splitk=6;max_rel_err=8.3e-04;mean_rel_err=2.1e-04;replicas=3
+SpInfer official: M=4096 K=16384 sparsity=60%  (replicas >= 300 MB)
+nnz = 26843520
+spinfer: 26900864 values, 16384 global tiles, max_nnz_intile 1792, 62.5 MB = 7.45 bits/weight, 6 replicas
+spinfer                official  M= 4096 K=16384 N= 8 sp=60     74.43 us (p10    73.73, p90    74.75)    7.45 b/w  eff  839.9 GB/s  dense-eq 1803.2 GB/s  2535 MHz  splitk=6;max_rel_err=9.6e-04;mean_rel_err=2.0e-04;replicas=6;max_nnz_intile=1792
+spinfer                official  M= 4096 K=16384 N=16 sp=60     74.53 us (p10    73.73, p90    74.75)    7.45 b/w  eff  838.9 GB/s  dense-eq 1800.9 GB/s  2535 MHz  splitk=8;max_rel_err=9.6e-04;mean_rel_err=2.0e-04;replicas=6;max_nnz_intile=1792
+spinfer                official  M= 4096 K=16384 N=32 sp=60     76.42 us (p10    75.71, p90    76.80)    7.45 b/w  eff  818.1 GB/s  dense-eq 1756.4 GB/s  2535 MHz  splitk=16;max_rel_err=9.5e-04;mean_rel_err=2.0e-04;replicas=6;max_nnz_intile=1792
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N= 8 sp=60    124.90 us (p10   123.90, p90   125.73)   12.81 b/w  eff  860.4 GB/s  dense-eq 1074.6 GB/s  2535 MHz  splitk=5;max_rel_err=9.6e-04;mean_rel_err=2.0e-04;replicas=3
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=16 sp=60    125.95 us (p10   124.93, p90   126.69)   12.81 b/w  eff  853.1 GB/s  dense-eq 1065.6 GB/s  2535 MHz  splitk=5;max_rel_err=9.6e-04;mean_rel_err=2.0e-04;replicas=3
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=32 sp=60    129.02 us (p10   128.80, p90   130.05)   12.81 b/w  eff  832.8 GB/s  dense-eq 1040.3 GB/s  2535 MHz  splitk=5;max_rel_err=9.5e-04;mean_rel_err=2.0e-04;replicas=3
+SpInfer official: M=4096 K=16384 sparsity=70%  (replicas >= 300 MB)
+nnz = 20132641
+spinfer: 20189512 values, 16384 global tiles, max_nnz_intile 1408, 49.1 MB = 5.85 bits/weight, 7 replicas
+spinfer                official  M= 4096 K=16384 N= 8 sp=70     60.42 us (p10    60.26, p90    61.44)    5.85 b/w  eff  812.6 GB/s  dense-eq 2221.6 GB/s  2535 MHz  splitk=8;max_rel_err=5.5e-04;mean_rel_err=2.1e-04;replicas=7;max_nnz_intile=1408
+spinfer                official  M= 4096 K=16384 N=16 sp=70     61.15 us (p10    60.38, p90    61.44)    5.85 b/w  eff  802.8 GB/s  dense-eq 2194.8 GB/s  2535 MHz  splitk=8;max_rel_err=5.4e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=1408
+spinfer                official  M= 4096 K=16384 N=32 sp=70     62.43 us (p10    61.44, p90    63.20)    5.85 b/w  eff  786.4 GB/s  dense-eq 2149.8 GB/s  2535 MHz  splitk=8;max_rel_err=5.4e-04;mean_rel_err=2.0e-04;replicas=7;max_nnz_intile=1408
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N= 8 sp=70     94.21 us (p10    93.41, p90    94.91)    9.61 b/w  eff  855.7 GB/s  dense-eq 1424.7 GB/s  2535 MHz  splitk=5;max_rel_err=5.5e-04;mean_rel_err=2.0e-04;replicas=4
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=16 sp=70     94.43 us (p10    94.21, p90    95.23)    9.61 b/w  eff  853.7 GB/s  dense-eq 1421.3 GB/s  2535 MHz  splitk=4;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=4
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=32 sp=70     97.47 us (p10    97.28, p90    98.30)    9.61 b/w  eff  827.0 GB/s  dense-eq 1377.0 GB/s  2535 MHz  splitk=5;max_rel_err=5.4e-04;mean_rel_err=2.0e-04;replicas=4
+SpInfer official: M=4096 K=16384 sparsity=80%  (replicas >= 300 MB)
+nnz = 13421763
+spinfer: 13479512 values, 16384 global tiles, max_nnz_intile 960, 35.7 MB = 4.25 bits/weight, 9 replicas
+spinfer                official  M= 4096 K=16384 N= 8 sp=80     50.18 us (p10    49.15, p90    50.94)    4.25 b/w  eff  711.0 GB/s  dense-eq 2674.9 GB/s  2535 MHz  splitk=8;max_rel_err=6.7e-04;mean_rel_err=2.1e-04;replicas=9;max_nnz_intile=960
+spinfer                official  M= 4096 K=16384 N=16 sp=80     51.20 us (p10    50.85, p90    52.00)    4.25 b/w  eff  696.8 GB/s  dense-eq 2621.4 GB/s  2535 MHz  splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=9;max_nnz_intile=960
+spinfer                official  M= 4096 K=16384 N=32 sp=80     55.07 us (p10    54.27, p90    55.30)    4.25 b/w  eff  647.8 GB/s  dense-eq 2437.1 GB/s  2535 MHz  splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=9;max_nnz_intile=960
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N= 8 sp=80     63.49 us (p10    63.07, p90    64.35)    6.41 b/w  eff  846.9 GB/s  dense-eq 2114.1 GB/s  2535 MHz  splitk=7;max_rel_err=6.7e-04;mean_rel_err=2.1e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=16 sp=80     63.49 us (p10    63.42, p90    64.51)    6.41 b/w  eff  846.9 GB/s  dense-eq 2114.1 GB/s  2535 MHz  splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=6
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=32 sp=80     64.51 us (p10    64.51, p90    65.54)    6.41 b/w  eff  833.5 GB/s  dense-eq 2080.5 GB/s  2535 MHz  splitk=8;max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=6
+SpInfer official: M=4096 K=16384 sparsity=90%  (replicas >= 300 MB)
+nnz = 6710881
+spinfer: 6768152 values, 16384 global tiles, max_nnz_intile 512, 22.3 MB = 2.65 bits/weight, 15 replicas
+spinfer                official  M= 4096 K=16384 N= 8 sp=90     46.08 us (p10    45.98, p90    47.10)    2.65 b/w  eff  482.9 GB/s  dense-eq 2912.7 GB/s  2535 MHz  splitk=8;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=15;max_nnz_intile=512
+spinfer                official  M= 4096 K=16384 N=16 sp=90     48.06 us (p10    47.10, p90    48.13)    2.65 b/w  eff  463.0 GB/s  dense-eq 2792.5 GB/s  2535 MHz  splitk=8;max_rel_err=4.8e-04;mean_rel_err=2.1e-04;replicas=15;max_nnz_intile=512
+spinfer                official  M= 4096 K=16384 N=32 sp=90     53.06 us (p10    52.32, p90    53.25)    2.65 b/w  eff  419.4 GB/s  dense-eq 2529.7 GB/s  2535 MHz  splitk=8;max_rel_err=9.1e-04;mean_rel_err=2.1e-04;replicas=15;max_nnz_intile=512
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N= 8 sp=90     36.45 us (p10    35.84, p90    36.80)    3.21 b/w  eff  738.7 GB/s  dense-eq 3682.4 GB/s  2535 MHz  splitk=8;max_rel_err=5.4e-04;mean_rel_err=2.1e-04;replicas=12
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=16 sp=90     36.86 us (p10    35.84, p90    36.86)    3.21 b/w  eff  730.4 GB/s  dense-eq 3640.9 GB/s  2535 MHz  splitk=8;max_rel_err=4.8e-04;mean_rel_err=2.1e-04;replicas=12
+flashllm_noreorder     spinfer-bundled M= 4096 K=16384 N=32 sp=90     47.10 us (p10    47.04, p90    47.97)    3.21 b/w  eff  571.6 GB/s  dense-eq 2849.4 GB/s  2535 MHz  splitk=8;max_rel_err=9.1e-04;mean_rel_err=2.1e-04;replicas=12
+done: ../results/spinfer.csv

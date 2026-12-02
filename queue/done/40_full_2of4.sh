@@ -1,0 +1,1 @@
+cd /home/shehroz/sparse_llm/research/harness && python sweep.py --resume --tag FULL_2of4 --manifest /home/shehroz/sparse_llm/research/weights/manifest_all.json --methods wanda_2of4,magnitude_2of4 --kernels cublas_dense,cusparselt_24,k0_sp24,k2_comp24,k2_comp24_w4 --N 8,16,32

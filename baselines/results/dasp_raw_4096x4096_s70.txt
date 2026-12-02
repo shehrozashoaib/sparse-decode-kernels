@@ -1,0 +1,7 @@
+
+===../mtx/raw.mtx===
+
+cusparse:  0.0205 ms, 492.0481 Gflop/s, 1477.7462 GB/s, 1969.3939 GB/s
+SpMV_X:    0.0159 ms, 632.2271 GFlop/s, 2020.0130 GB/s, 2659.7616 GB/s
+SpMV_X2:   0.0157 ms, 640.2697 GFlop/s, 2020.0130 GB/s, 2659.7616 GB/s
+

@@ -1,0 +1,55 @@
+INFO: activate-binutils_linux-64.sh made the following environmental changes:
++ADDR2LINE=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-addr2line
++AR=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-ar
++AS=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-as
++CXXFILT=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-c++filt
++ELFEDIT=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-elfedit
++GPROF=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-gprof
++HOST=x86_64-conda_cos6-linux-gnu
++LD_GOLD=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-ld.gold
++LD=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-ld
++NM=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-nm
++OBJCOPY=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-objcopy
++OBJDUMP=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-objdump
++RANLIB=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-ranlib
++READELF=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-readelf
++SIZE=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-size
++STRINGS=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-strings
++STRIP=/home/shehroz/anaconda3/envs/py312/bin/x86_64-conda_cos6-linux-gnu-strip
+Wed Nov 25 09:14:34 PM +03 2026 START 10_full_wanda
+Wed Nov 25 10:45:32 PM +03 2026 DONE  10_full_wanda
+Wed Nov 25 10:45:32 PM +03 2026 START 20_full_le2of4
+Thu Nov 26 12:04:07 AM +03 2026 DONE  20_full_le2of4
+Thu Nov 26 12:04:07 AM +03 2026 START 30_full_sparsegpt
+Thu Nov 26 12:12:47 AM +03 2026 DONE  30_full_sparsegpt
+Thu Nov 26 12:12:47 AM +03 2026 START 40_full_2of4
+Thu Nov 26 12:34:22 AM +03 2026 DONE  40_full_2of4
+Thu Nov 26 12:34:22 AM +03 2026 START 50_synthetic
+Thu Nov 26 12:57:20 AM +03 2026 DONE  50_synthetic
+Thu Nov 26 12:57:20 AM +03 2026 START 05_perm_ppl
+Thu Nov 26 01:13:05 AM +03 2026 DONE  05_perm_ppl
+Thu Nov 26 01:13:05 AM +03 2026 START 15_baselines_new
+queue/runner.sh: line 20: 407526 Killed                  bash "$Q/running/$name.sh" > "$Q/logs/$name.log" 2>&1
+Thu Nov 26 12:27:30 PM +03 2026 FAIL  15_baselines_new (see logs/15_baselines_new.log)
+Thu Nov 26 12:27:30 PM +03 2026 START 60_constrained_variants
+Thu Nov 26 01:27:44 PM +03 2026 DONE  60_constrained_variants
+Thu Nov 26 01:27:44 PM +03 2026 START 70_baselines_real_nogs
+Thu Nov 26 01:35:52 PM +03 2026 DONE  70_baselines_real_nogs
+Thu Nov 26 01:35:52 PM +03 2026 START 90_make_results
+Thu Nov 26 01:36:35 PM +03 2026 DONE  90_make_results
+Thu Nov 26 01:36:35 PM +03 2026 START 95_gs_all
+Fri Nov 27 02:56:40 PM +03 2026 DONE  95_gs_all
+Fri Nov 27 05:34:40 PM +03 2026 START 96_gs_rerun
+Sun Nov 29 05:34:38 AM +03 2026 DONE  96_gs_rerun
+Sun Nov 29 10:28:41 PM +03 2026 START 97_iso_ppl
+Sun Nov 29 11:27:12 PM +03 2026 DONE  97_iso_ppl
+Sun Nov 29 11:27:12 PM +03 2026 START 98_iso_masks
+Mon Nov 30 12:32:29 AM +03 2026 DONE  98_iso_masks
+Mon Nov 30 12:32:29 AM +03 2026 START 99a_sgpt_ppl
+Mon Nov 30 04:50:08 AM +03 2026 DONE  99a_sgpt_ppl
+Mon Nov 30 04:50:08 AM +03 2026 START 99c_sgpt_kernels
+Mon Nov 30 07:01:58 AM +03 2026 DONE  99c_sgpt_kernels
+Mon Nov 30 01:37:59 PM +03 2026 START 99d_macko_iso
+Mon Nov 30 01:42:13 PM +03 2026 DONE  99d_macko_iso
+59 PM +03 2026 START 99d_macko_iso
+Mon Nov 30 01:42:13 PM +03 2026 DONE  99d_macko_iso

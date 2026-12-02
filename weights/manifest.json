@@ -1,0 +1,3905 @@
+[
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_q_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_k_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_v_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_o_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_o_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_o_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_o_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_o_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_o_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_o_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_gate_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_gate_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_gate_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_gate_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_gate_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_gate_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_gate_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_up_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_up_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_up_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_up_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_up_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_up_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer00_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_up_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer00_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm50/layer00_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_down_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer00_down_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.60002
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer00_down_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.70004
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer00_down_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.79996
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer00_down_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.89998
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_down_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer00_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm50/layer00_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer00_down_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_q_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_k_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_v_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_o_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_o_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_o_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_o_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_o_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_o_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_o_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_gate_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_gate_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_gate_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_gate_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_gate_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_gate_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_gate_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_up_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_up_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_up_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_up_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_up_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_up_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer16_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_up_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer16_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm50/layer16_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_down_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer16_down_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.60002
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer16_down_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.70004
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer16_down_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.79996
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer16_down_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.89998
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_down_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer16_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm50/layer16_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer16_down_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_q_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_k_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_v_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_o_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_o_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_o_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_o_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_o_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_o_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_o_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_gate_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_gate_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_gate_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_gate_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_gate_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_gate_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_gate_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_up_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_up_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_up_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_up_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_up_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_up_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm50/layer31_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_up_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50",
+  "layer": "layer31_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm50/layer31_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_down_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "llama2-7b-nm50/layer31_down_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.60002
+   },
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm50/layer31_down_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.70004
+   },
+   {
+    "sparsity": 0.8,
+    "path": "llama2-7b-nm50/layer31_down_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.79996
+   },
+   {
+    "sparsity": 0.9,
+    "path": "llama2-7b-nm50/layer31_down_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.89998
+   },
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_down_proj.sparsegpt_retrained.s50.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm50:2of4",
+  "layer": "layer31_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm50/layer31_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "llama2-7b-nm50/layer31_down_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_q_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_k_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_v_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer00_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_o_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer00_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_gate_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer00_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_up_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer00_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm70/layer00_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer00_down_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer16_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_q_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer16_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_k_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer16_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_v_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer16_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_o_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer16_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_gate_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer16_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_up_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer16_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm70/layer16_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer16_down_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer31_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_q_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer31_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_k_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer31_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_v_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_o_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer31_o_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_o_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_gate_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer31_gate_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_gate_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_up_proj",
+  "M": 11008,
+  "K": 4096,
+  "dense": "llama2-7b-nm70/layer31_up_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_up_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "llama2-7b-nm70",
+  "layer": "layer31_down_proj",
+  "M": 4096,
+  "K": 11008,
+  "dense": "llama2-7b-nm70/layer31_down_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.7,
+    "path": "llama2-7b-nm70/layer31_down_proj.sparsegpt_retrained.s70.mask.bin",
+    "method": "sparsegpt_retrained",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer00_k_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer00_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer00_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer00_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer00_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer00_k_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer00_v_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer00_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer00_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer00_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer00_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer00_v_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer00_q_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer00_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer00_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer00_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer00_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer00_q_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer00_out_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_out_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer00_out_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer00_out_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer00_out_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer00_out_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer00_out_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_out_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer00_fc1",
+  "M": 8192,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_fc1.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer00_fc1.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer00_fc1.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer00_fc1.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer00_fc1.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer00_fc1",
+  "M": 8192,
+  "K": 2048,
+  "dense": "opt-1.3b/layer00_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_fc1.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer00_fc2",
+  "M": 2048,
+  "K": 8192,
+  "dense": "opt-1.3b/layer00_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_fc2.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer00_fc2.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.59998
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer00_fc2.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer00_fc2.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer00_fc2.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.90002
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer00_fc2",
+  "M": 2048,
+  "K": 8192,
+  "dense": "opt-1.3b/layer00_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer00_fc2.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer12_k_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer12_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer12_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer12_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer12_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer12_k_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer12_v_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer12_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer12_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer12_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer12_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer12_v_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer12_q_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer12_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer12_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer12_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer12_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer12_q_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer12_out_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_out_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer12_out_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer12_out_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer12_out_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer12_out_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer12_out_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_out_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer12_fc1",
+  "M": 8192,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_fc1.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer12_fc1.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer12_fc1.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer12_fc1.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer12_fc1.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer12_fc1",
+  "M": 8192,
+  "K": 2048,
+  "dense": "opt-1.3b/layer12_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_fc1.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer12_fc2",
+  "M": 2048,
+  "K": 8192,
+  "dense": "opt-1.3b/layer12_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_fc2.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer12_fc2.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.59998
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer12_fc2.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer12_fc2.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer12_fc2.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.90002
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer12_fc2",
+  "M": 2048,
+  "K": 8192,
+  "dense": "opt-1.3b/layer12_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer12_fc2.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer23_k_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer23_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer23_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer23_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer23_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer23_k_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer23_v_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer23_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer23_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer23_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer23_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer23_v_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer23_q_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer23_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer23_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer23_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer23_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer23_q_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer23_out_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_out_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer23_out_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer23_out_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer23_out_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer23_out_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer23_out_proj",
+  "M": 2048,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_out_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer23_fc1",
+  "M": 8192,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_fc1.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer23_fc1.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer23_fc1.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7002
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer23_fc1.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.7998
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer23_fc1.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer23_fc1",
+  "M": 8192,
+  "K": 2048,
+  "dense": "opt-1.3b/layer23_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_fc1.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b",
+  "layer": "layer23_fc2",
+  "M": 2048,
+  "K": 8192,
+  "dense": "opt-1.3b/layer23_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_fc2.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-1.3b/layer23_fc2.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.59998
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-1.3b/layer23_fc2.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-1.3b/layer23_fc2.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-1.3b/layer23_fc2.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.90002
+   }
+  ]
+ },
+ {
+  "model": "opt-1.3b:2of4",
+  "layer": "layer23_fc2",
+  "M": 2048,
+  "K": 8192,
+  "dense": "opt-1.3b/layer23_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-1.3b/layer23_fc2.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer00_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer00_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer00_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer00_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer00_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer00_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer00_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer00_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer00_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer00_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer00_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer00_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer00_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer00_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer00_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer00_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer00_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer00_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer00_out_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_out_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer00_out_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer00_out_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer00_out_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer00_out_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer00_out_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_out_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer00_fc1",
+  "M": 16384,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_fc1.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer00_fc1.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer00_fc1.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer00_fc1.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer00_fc1.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer00_fc1",
+  "M": 16384,
+  "K": 4096,
+  "dense": "opt-6.7b/layer00_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_fc1.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer00_fc2",
+  "M": 4096,
+  "K": 16384,
+  "dense": "opt-6.7b/layer00_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_fc2.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer00_fc2.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.59998
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer00_fc2.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.70001
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer00_fc2.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.79999
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer00_fc2.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.90002
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer00_fc2",
+  "M": 4096,
+  "K": 16384,
+  "dense": "opt-6.7b/layer00_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer00_fc2.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer16_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer16_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer16_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer16_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer16_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer16_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer16_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer16_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer16_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer16_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer16_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer16_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer16_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer16_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer16_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer16_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer16_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer16_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer16_out_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_out_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer16_out_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer16_out_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer16_out_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer16_out_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer16_out_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_out_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer16_fc1",
+  "M": 16384,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_fc1.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer16_fc1.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer16_fc1.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer16_fc1.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer16_fc1.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer16_fc1",
+  "M": 16384,
+  "K": 4096,
+  "dense": "opt-6.7b/layer16_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_fc1.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer16_fc2",
+  "M": 4096,
+  "K": 16384,
+  "dense": "opt-6.7b/layer16_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_fc2.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer16_fc2.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.59998
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer16_fc2.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.70001
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer16_fc2.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.79999
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer16_fc2.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.90002
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer16_fc2",
+  "M": 4096,
+  "K": 16384,
+  "dense": "opt-6.7b/layer16_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer16_fc2.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer31_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_k_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer31_k_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer31_k_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer31_k_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer31_k_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer31_k_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_k_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_k_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer31_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_v_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer31_v_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer31_v_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer31_v_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer31_v_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer31_v_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_v_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_v_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer31_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_q_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer31_q_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer31_q_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer31_q_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer31_q_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer31_q_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_q_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_q_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer31_out_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_out_proj.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer31_out_proj.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer31_out_proj.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer31_out_proj.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer31_out_proj.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer31_out_proj",
+  "M": 4096,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_out_proj.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_out_proj.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer31_fc1",
+  "M": 16384,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_fc1.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer31_fc1.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.6001
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer31_fc1.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.69995
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer31_fc1.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.80005
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer31_fc1.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.8999
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer31_fc1",
+  "M": 16384,
+  "K": 4096,
+  "dense": "opt-6.7b/layer31_fc1.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_fc1.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b",
+  "layer": "layer31_fc2",
+  "M": 4096,
+  "K": 16384,
+  "dense": "opt-6.7b/layer31_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_fc2.wanda.s50.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.5
+   },
+   {
+    "sparsity": 0.6,
+    "path": "opt-6.7b/layer31_fc2.wanda.s60.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.59998
+   },
+   {
+    "sparsity": 0.7,
+    "path": "opt-6.7b/layer31_fc2.wanda.s70.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.70001
+   },
+   {
+    "sparsity": 0.8,
+    "path": "opt-6.7b/layer31_fc2.wanda.s80.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.79999
+   },
+   {
+    "sparsity": 0.9,
+    "path": "opt-6.7b/layer31_fc2.wanda.s90.mask.bin",
+    "method": "wanda",
+    "pattern": "unstructured",
+    "sparsity_actual": 0.90002
+   }
+  ]
+ },
+ {
+  "model": "opt-6.7b:2of4",
+  "layer": "layer31_fc2",
+  "M": 4096,
+  "K": 16384,
+  "dense": "opt-6.7b/layer31_fc2.dense.bin",
+  "masks": [
+   {
+    "sparsity": 0.5,
+    "path": "opt-6.7b/layer31_fc2.magnitude_2of4.s24.mask.bin",
+    "method": "magnitude_2of4",
+    "pattern": "2:4",
+    "sparsity_actual": 0.5
+   }
+  ]
+ }
+]

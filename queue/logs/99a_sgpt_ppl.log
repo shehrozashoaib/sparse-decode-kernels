@@ -1,0 +1,214 @@
+[00:32:30] sgpt llama2-7b-nm50 sgpt 0.5 export=1
+  block 31/32: loss 0.000e+00  (232s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt s=0.5 achieved=0.5000 ppl=5.843 (load 3s prune 239s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.5 ppl=5.962 (eval 38s)
+[00:37:54] sgpt llama2-7b-nm50 sgpt_le2of4 0.5 export=1
+  block 31/32: loss 4.312e+02  (245s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.5 achieved=0.5009 ppl=6.724 (load 3s prune 253s eval 38s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.5 ppl=6.921 (eval 38s)
+[00:43:32] sgpt llama2-7b-nm50 sgpt 0.6 export=1
+  block 31/32: loss 1.326e+02  (232s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt s=0.6 achieved=0.6000 ppl=6.062 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.6 ppl=6.155 (eval 38s)
+[00:48:56] sgpt llama2-7b-nm50 sgpt_le2of4 0.6 export=1
+  block 31/32: loss 4.483e+02  (246s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.6 achieved=0.6000 ppl=6.754 (load 3s prune 254s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.6 ppl=6.926 (eval 38s)
+[00:54:35] sgpt llama2-7b-nm50 sgpt 0.7 export=1
+  block 31/32: loss 5.208e+02  (232s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt s=0.7 achieved=0.7000 ppl=7.606 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.7 ppl=7.796 (eval 38s)
+[00:59:59] sgpt llama2-7b-nm50 sgpt_le2of4 0.7 export=1
+  block 31/32: loss 5.803e+02  (246s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.7 achieved=0.7000 ppl=8.526 (load 3s prune 254s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.7 ppl=8.726 (eval 38s)
+[01:05:38] sgpt llama2-7b-nm50 sgpt_2of4 0.5 export=1
+  block 31/32: loss 4.312e+02  (236s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_2of4 s=0.5 achieved=0.5009 ppl=6.724 (load 3s prune 244s eval 38s)
+RESULT llama2-7b-nm50 sgpt_2of4+w4 s=0.5 ppl=6.921 (eval 38s)
+[01:11:09] sgpt opt-6.7b sgpt 0.5 export=1
+  block 31/32: loss 1.255e+03  (272s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt s=0.5 achieved=0.5000 ppl=11.551 (load 2s prune 277s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.5 ppl=12.094 (eval 26s)
+[01:16:48] sgpt opt-6.7b sgpt_le2of4 0.5 export=1
+  block 31/32: loss 2.099e+03  (285s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_le2of4 s=0.5 achieved=0.5004 ppl=13.120 (load 2s prune 290s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.5 ppl=14.489 (eval 26s)
+[01:22:40] sgpt opt-6.7b sgpt 0.6 export=1
+  block 31/32: loss 2.221e+03  (272s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt s=0.6 achieved=0.6000 ppl=12.576 (load 2s prune 277s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.6 ppl=13.503 (eval 26s)
+[01:28:18] sgpt opt-6.7b sgpt_le2of4 0.6 export=1
+  block 31/32: loss 2.496e+03  (286s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_le2of4 s=0.6 achieved=0.6000 ppl=13.842 (load 2s prune 291s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.6 ppl=15.818 (eval 26s)
+[01:34:10] sgpt opt-6.7b sgpt 0.7 export=1
+  block 31/32: loss 3.283e+03  (270s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt s=0.7 achieved=0.7000 ppl=16.247 (load 2s prune 276s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.7 ppl=20.065 (eval 26s)
+[01:39:46] sgpt opt-6.7b sgpt_le2of4 0.7 export=1
+  block 31/32: loss 3.158e+03  (286s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_le2of4 s=0.7 achieved=0.7000 ppl=18.472 (load 2s prune 291s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.7 ppl=23.416 (eval 26s)
+[01:45:37] sgpt opt-6.7b sgpt_2of4 0.5 export=1
+  block 31/32: loss 2.099e+03  (276s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_2of4 s=0.5 achieved=0.5004 ppl=13.120 (load 2s prune 281s eval 26s)
+RESULT opt-6.7b sgpt_2of4+w4 s=0.5 ppl=14.489 (eval 26s)
+[01:51:19] sgpt llama2-7b-nm50 sgpt 0.55 export=1
+  block 31/32: loss 2.587e+01  (233s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt s=0.55 achieved=0.5500 ppl=5.886 (load 3s prune 240s eval 38s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.55 ppl=5.994 (eval 38s)
+[01:56:45] sgpt llama2-7b-nm50 sgpt_le2of4 0.55 export=1
+  block 31/32: loss 4.363e+02  (246s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.55 achieved=0.5513 ppl=6.728 (load 3s prune 253s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.55 ppl=6.906 (eval 38s)
+[02:02:24] sgpt llama2-7b-nm50 sgpt 0.65 export=1
+  block 31/32: loss 3.130e+02  (232s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt s=0.65 achieved=0.6500 ppl=6.464 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.65 ppl=6.573 (eval 38s)
+[02:07:49] sgpt llama2-7b-nm50 sgpt_le2of4 0.65 export=1
+  block 31/32: loss 4.946e+02  (246s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.65 achieved=0.6500 ppl=7.095 (load 3s prune 254s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.65 ppl=7.260 (eval 38s)
+[02:13:27] sgpt llama2-7b-nm50 sgpt 0.75 export=1
+  block 31/32: loss 6.532e+02  (232s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt s=0.75 achieved=0.7500 ppl=11.535 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.75 ppl=11.705 (eval 38s)
+[02:18:52] sgpt llama2-7b-nm50 sgpt_le2of4 0.75 export=1
+  block 31/32: loss 6.614e+02  (246s, eta 0s)
+exported 21 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.75 achieved=0.7500 ppl=12.411 (load 3s prune 254s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.75 ppl=12.558 (eval 38s)
+[02:24:30] sgpt opt-6.7b sgpt 0.55 export=1
+  block 31/32: loss 1.689e+03  (271s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt s=0.55 achieved=0.5500 ppl=11.957 (load 2s prune 276s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.55 ppl=12.617 (eval 26s)
+[02:30:07] sgpt opt-6.7b sgpt_le2of4 0.55 export=1
+  block 31/32: loss 2.220e+03  (284s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_le2of4 s=0.55 achieved=0.5500 ppl=13.257 (load 2s prune 290s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.55 ppl=14.547 (eval 26s)
+[02:35:57] sgpt opt-6.7b sgpt 0.65 export=1
+  block 31/32: loss 2.796e+03  (271s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt s=0.65 achieved=0.6500 ppl=13.662 (load 2s prune 277s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.65 ppl=15.146 (eval 26s)
+[02:41:34] sgpt opt-6.7b sgpt_le2of4 0.65 export=1
+  block 31/32: loss 2.823e+03  (285s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_le2of4 s=0.65 achieved=0.6500 ppl=15.177 (load 2s prune 291s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.65 ppl=18.068 (eval 26s)
+[02:47:25] sgpt opt-6.7b sgpt 0.75 export=1
+  block 31/32: loss 3.457e+03  (271s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt s=0.75 achieved=0.7500 ppl=25.324 (load 2s prune 276s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.75 ppl=35.786 (eval 26s)
+[02:53:01] sgpt opt-6.7b sgpt_le2of4 0.75 export=1
+  block 31/32: loss 3.201e+03  (285s, eta 0s)
+exported 18 masks -> /home/shehroz/sparse_llm/research/weights/manifest_iso.json
+RESULT opt-6.7b sgpt_le2of4 s=0.75 achieved=0.7500 ppl=30.425 (load 2s prune 291s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.75 ppl=37.732 (eval 26s)
+[02:58:52] sgpt llama2-7b-nm50 sgpt 0.525 export=0
+  block 31/32: loss 4.186e+00  (232s, eta 0s)
+RESULT llama2-7b-nm50 sgpt s=0.525 achieved=0.5250 ppl=5.850 (load 3s prune 240s eval 38s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.525 ppl=5.965 (eval 38s)
+[03:04:12] sgpt llama2-7b-nm50 sgpt_le2of4 0.525 export=0
+  block 31/32: loss 4.336e+02  (246s, eta 0s)
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.525 achieved=0.5270 ppl=6.728 (load 3s prune 254s eval 38s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.525 ppl=6.909 (eval 38s)
+[03:09:47] sgpt llama2-7b-nm50 sgpt 0.575 export=0
+  block 31/32: loss 6.889e+01  (232s, eta 0s)
+RESULT llama2-7b-nm50 sgpt s=0.575 achieved=0.5750 ppl=5.954 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.575 ppl=6.053 (eval 38s)
+[03:15:08] sgpt llama2-7b-nm50 sgpt_le2of4 0.575 export=0
+  block 31/32: loss 4.408e+02  (245s, eta 0s)
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.575 achieved=0.5756 ppl=6.733 (load 3s prune 253s eval 38s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.575 ppl=6.908 (eval 38s)
+[03:20:41] sgpt llama2-7b-nm50 sgpt 0.625 export=0
+  block 31/32: loss 2.149e+02  (232s, eta 0s)
+RESULT llama2-7b-nm50 sgpt s=0.625 achieved=0.6250 ppl=6.220 (load 3s prune 239s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.625 ppl=6.328 (eval 38s)
+[03:26:01] sgpt llama2-7b-nm50 sgpt_le2of4 0.625 export=0
+  block 31/32: loss 4.636e+02  (245s, eta 0s)
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.625 achieved=0.6250 ppl=6.844 (load 3s prune 253s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.625 ppl=7.010 (eval 38s)
+[03:31:35] sgpt llama2-7b-nm50 sgpt 0.675 export=0
+  block 31/32: loss 4.202e+02  (232s, eta 0s)
+RESULT llama2-7b-nm50 sgpt s=0.675 achieved=0.6750 ppl=6.856 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.675 ppl=7.015 (eval 38s)
+[03:36:55] sgpt llama2-7b-nm50 sgpt_le2of4 0.675 export=0
+  block 31/32: loss 5.380e+02  (246s, eta 0s)
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.675 achieved=0.6750 ppl=7.589 (load 3s prune 254s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.675 ppl=7.692 (eval 38s)
+[03:42:30] sgpt llama2-7b-nm50 sgpt 0.725 export=0
+  block 31/32: loss 5.968e+02  (232s, eta 0s)
+RESULT llama2-7b-nm50 sgpt s=0.725 achieved=0.7250 ppl=9.052 (load 3s prune 240s eval 37s)
+RESULT llama2-7b-nm50 sgpt+w4 s=0.725 ppl=9.228 (eval 38s)
+[03:47:50] sgpt llama2-7b-nm50 sgpt_le2of4 0.725 export=0
+  block 31/32: loss 6.259e+02  (248s, eta 0s)
+RESULT llama2-7b-nm50 sgpt_le2of4 s=0.725 achieved=0.7250 ppl=9.999 (load 3s prune 256s eval 37s)
+RESULT llama2-7b-nm50 sgpt_le2of4+w4 s=0.725 ppl=10.273 (eval 38s)
+[03:53:26] sgpt opt-6.7b sgpt 0.525 export=0
+  block 31/32: loss 1.464e+03  (272s, eta 0s)
+RESULT opt-6.7b sgpt s=0.525 achieved=0.5250 ppl=11.723 (load 2s prune 277s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.525 ppl=12.347 (eval 26s)
+[03:59:00] sgpt opt-6.7b sgpt_le2of4 0.525 export=0
+  block 31/32: loss 2.139e+03  (285s, eta 0s)
+RESULT opt-6.7b sgpt_le2of4 s=0.525 achieved=0.5250 ppl=13.134 (load 2s prune 290s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.525 ppl=14.493 (eval 27s)
+[04:04:47] sgpt opt-6.7b sgpt 0.575 export=0
+  block 31/32: loss 1.945e+03  (271s, eta 0s)
+RESULT opt-6.7b sgpt s=0.575 achieved=0.5750 ppl=12.165 (load 2s prune 277s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.575 ppl=12.964 (eval 26s)
+[04:10:20] sgpt opt-6.7b sgpt_le2of4 0.575 export=0
+  block 31/32: loss 2.338e+03  (287s, eta 0s)
+RESULT opt-6.7b sgpt_le2of4 s=0.575 achieved=0.5750 ppl=13.517 (load 2s prune 292s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.575 ppl=14.884 (eval 26s)
+[04:16:08] sgpt opt-6.7b sgpt 0.625 export=0
+  block 31/32: loss 2.504e+03  (271s, eta 0s)
+RESULT opt-6.7b sgpt s=0.625 achieved=0.6250 ppl=13.040 (load 2s prune 276s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.625 ppl=14.325 (eval 26s)
+[04:21:41] sgpt opt-6.7b sgpt_le2of4 0.625 export=0
+  block 31/32: loss 2.659e+03  (286s, eta 0s)
+RESULT opt-6.7b sgpt_le2of4 s=0.625 achieved=0.6250 ppl=14.329 (load 2s prune 292s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.625 ppl=16.332 (eval 26s)
+[04:27:29] sgpt opt-6.7b sgpt 0.675 export=0
+  block 31/32: loss 3.070e+03  (269s, eta 0s)
+RESULT opt-6.7b sgpt s=0.675 achieved=0.6750 ppl=14.629 (load 2s prune 275s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.675 ppl=17.008 (eval 26s)
+[04:33:00] sgpt opt-6.7b sgpt_le2of4 0.675 export=0
+  block 31/32: loss 2.996e+03  (285s, eta 0s)
+RESULT opt-6.7b sgpt_le2of4 s=0.675 achieved=0.6750 ppl=16.289 (load 2s prune 290s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.675 ppl=19.403 (eval 26s)
+[04:38:46] sgpt opt-6.7b sgpt 0.725 export=0
+  block 31/32: loss 3.419e+03  (272s, eta 0s)
+RESULT opt-6.7b sgpt s=0.725 achieved=0.7250 ppl=19.329 (load 2s prune 277s eval 26s)
+RESULT opt-6.7b sgpt+w4 s=0.725 ppl=26.018 (eval 26s)
+[04:44:19] sgpt opt-6.7b sgpt_le2of4 0.725 export=0
+  block 31/32: loss 3.203e+03  (285s, eta 0s)
+RESULT opt-6.7b sgpt_le2of4 s=0.725 achieved=0.7250 ppl=22.181 (load 2s prune 291s eval 26s)
+RESULT opt-6.7b sgpt_le2of4+w4 s=0.725 ppl=28.823 (eval 26s)
+wrote PPL.md with 257 records
+PPL.md rebuilt
+wrote results/ISO_PPL.md; 70 speedup rows, 73 points
+99a_sgpt_ppl done Mon Nov 30 04:50:08 AM +03 2026

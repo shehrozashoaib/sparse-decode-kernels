@@ -1,0 +1,1178 @@
+reset done: results/newbase.csv:0
+results/baselines_real.csv:0 gs rows left, 0 gs keys left
+== 1. GeneralSparse synthetic grid, N=8
+25 invocations, 525 already done
+[1/25] gs|iid|4096x4096|50|N8
+   generation: 844 s, 29 candidate programs, 29 ran; rc=0
+      1592034882: warm   59.97 us  cold   71.07 us  max_rel_err 2.8e-01  WRONG
+      739655201: warm   75.38 us  cold  121.86 us  max_rel_err 9.9e+00  WRONG
+      105343736: warm   81.97 us  cold  115.71 us  max_rel_err 1.2e+01  WRONG
+      1330714571: warm   93.83 us  cold  105.47 us  max_rel_err 2.8e-01  WRONG
+      1042074355: warm   95.75 us  cold  142.34 us  max_rel_err 9.9e+00  WRONG
+      331107896: warm  237.83 us  cold  276.48 us  max_rel_err 2.3e-01  WRONG
+      181036859: warm  424.80 us  cold  493.44 us  max_rel_err 2.3e-01  WRONG
+      819198311: warm  747.62 us  cold  823.30 us  max_rel_err 2.3e-01  WRONG
+      43605402: warm  754.61 us  cold  830.37 us  max_rel_err 2.3e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 75.78 us (its warm self-timed 67.34; warm-best candidate cold 166.27), 16.01 b/w, err 0.0e+00, 19/28 candidates pass
+[2/25] gs|iid|4096x4096|60|N8
+   generation: 692 s, 29 candidate programs, 29 ran; rc=0
+      1197668424: warm   69.94 us  cold  109.57 us  max_rel_err 3.6e+00  WRONG
+      2053954596: warm   74.26 us  cold  102.40 us  max_rel_err 5.5e+00  WRONG
+      472124862: warm   87.94 us  cold  129.02 us  max_rel_err 3.6e+00  WRONG
+      1407876033: warm  192.94 us  cold  218.46 us  max_rel_err 4.3e-02  WRONG
+      117821612: warm  340.42 us  cold  385.25 us  max_rel_err 4.3e-02  WRONG
+      1719760081: warm  601.80 us  cold  658.43 us  max_rel_err 4.3e-02  WRONG
+      1763515965: warm  607.60 us  cold  663.55 us  max_rel_err 4.3e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=60: cold 62.46 us (its warm self-timed 56.16; warm-best candidate cold 130.05), 12.81 b/w, err 0.0e+00, 19/26 candidates pass
+[3/25] gs|iid|4096x4096|70|N8
+   generation: 549 s, 29 candidate programs, 29 ran; rc=0
+      1205131994: warm   61.82 us  cold   93.18 us  max_rel_err 8.3e+00  WRONG
+      945127270: warm   68.87 us  cold   90.11 us  max_rel_err 8.3e+00  WRONG
+      838926333: warm   80.14 us  cold  112.64 us  max_rel_err 8.3e+00  WRONG
+      1088650471: warm  146.66 us  cold  164.86 us  max_rel_err 1.3e-01  WRONG
+      1601546014: warm  258.48 us  cold  289.73 us  max_rel_err 1.3e-01  WRONG
+      1869166878: warm  456.33 us  cold  498.40 us  max_rel_err 1.3e-01  WRONG
+      1499276214: warm  461.01 us  cold  501.76 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 50.46 us (its warm self-timed 44.96; warm-best candidate cold 101.38), 9.61 b/w, err 0.0e+00, 19/26 candidates pass
+[4/25] gs|iid|4096x4096|80|N8
+   generation: 401 s, 29 candidate programs, 29 ran; rc=0
+      931071967: warm   40.15 us  cold   60.42 us  max_rel_err 7.1e+00  WRONG
+      473453383: warm   43.39 us  cold   58.24 us  max_rel_err 7.1e+00  WRONG
+      1396886330: warm   47.24 us  cold   67.58 us  max_rel_err 7.1e+00  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=80: cold 37.22 us (its warm self-timed 32.10; warm-best candidate cold 68.61), 6.41 b/w, err 0.0e+00, 23/26 candidates pass
+[5/25] gs|iid|4096x4096|90|N8
+   generation: 256 s, 29 candidate programs, 29 ran; rc=0
+      2030625243: warm   26.46 us  cold   35.84 us  max_rel_err 2.9e+00  WRONG
+      1607770547: warm   31.21 us  cold   43.01 us  max_rel_err 2.9e+00  WRONG
+      1164658698: warm   31.57 us  cold   36.86 us  max_rel_err 3.5e-01  WRONG
+      1049576668: warm   34.18 us  cold   46.08 us  max_rel_err 2.9e+00  WRONG
+      1724797243: warm   36.70 us  cold   41.76 us  max_rel_err 3.5e-01  WRONG
+      1648891490: warm   54.65 us  cold   62.21 us  max_rel_err 1.9e-01  WRONG
+      1445766254: warm   90.42 us  cold  100.35 us  max_rel_err 1.9e-01  WRONG
+      1010762758: warm  162.52 us  cold  176.13 us  max_rel_err 1.9e-01  WRONG
+      1530809576: warm  162.87 us  cold  177.15 us  max_rel_err 1.9e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 25.60 us (its warm self-timed 20.95; warm-best candidate cold 34.82), 3.21 b/w, err 0.0e+00, 19/28 candidates pass
+[6/25] gs|iid|11008x4096|50|N8
+   generation: 2106 s, 29 candidate programs, 29 ran; rc=0
+      1051789430: warm  166.39 us  cold  172.03 us  max_rel_err 1.6e-01  WRONG
+      1872213509: warm  202.91 us  cold  254.98 us  max_rel_err 9.4e+00  WRONG
+      1199459682: warm  224.90 us  cold  272.38 us  max_rel_err 1.0e+01  WRONG
+      1667923846: warm  265.28 us  cold  322.56 us  max_rel_err 9.4e+00  WRONG
+      2138167103: warm  644.33 us  cold  735.23 us  max_rel_err 1.0e-01  WRONG
+      1682657795: warm 1150.64 us  cold 1314.85 us  max_rel_err 1.0e-01  WRONG
+      204532743: warm 2012.32 us  cold 2206.82 us  max_rel_err 1.0e-01  WRONG
+      780600782: warm 2029.97 us  cold 2240.54 us  max_rel_err 1.0e-01  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=50: cold 186.59 us (its warm self-timed 175.88; warm-best candidate cold 186.59), 16.01 b/w, err 0.0e+00, 19/27 candidates pass
+[7/25] gs|iid|11008x4096|60|N8
+   generation: 1703 s, 29 candidate programs, 29 ran; rc=0
+      812614547: warm  129.44 us  cold  144.38 us  max_rel_err 2.4e-01  WRONG
+      1003178084: warm  163.29 us  cold  212.99 us  max_rel_err 9.0e+00  WRONG
+      333138102: warm  172.93 us  cold  217.06 us  max_rel_err 9.0e+00  WRONG
+      928812333: warm  180.42 us  cold  197.70 us  max_rel_err 2.4e-01  WRONG
+      1738691542: warm  221.63 us  cold  268.96 us  max_rel_err 9.0e+00  WRONG
+      1883954311: warm  225.16 us  cold  245.02 us  max_rel_err 2.4e-01  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=60: cold 153.60 us (its warm self-timed 136.26; warm-best candidate cold 287.74), 12.81 b/w, err 0.0e+00, 23/29 candidates pass
+[8/25] gs|iid|11008x4096|70|N8
+   generation: 1299 s, 29 candidate programs, 29 ran; rc=0
+   cold run: CUDA error
+   cold run: CUDA error 
+      514534362: warm  131.70 us  cold  168.96 us  max_rel_err 6.9e+00  WRONG
+      1563276: warm  137.20 us  cold  176.13 us  max_rel_err 7.8e+00  WRONG
+      782887800: warm  170.29 us  cold  209.92 us  max_rel_err 6.9e+00  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=70: cold 122.88 us (its warm self-timed 106.56; warm-best candidate cold 212.99), 9.61 b/w, err 0.0e+00, 23/26 candidates pass
+[9/25] gs|iid|11008x4096|80|N8
+   generation: 908 s, 29 candidate programs, 29 ran; rc=0
+      27962459: warm   96.37 us  cold  125.95 us  max_rel_err 4.2e+00  WRONG
+      887343868: warm  102.30 us  cold  132.10 us  max_rel_err 4.2e+00  WRONG
+      246447098: warm  115.36 us  cold  128.96 us  max_rel_err 6.5e-02  WRONG
+      912246081: warm  123.60 us  cold  153.60 us  max_rel_err 4.2e+00  WRONG
+      478196702: warm  254.54 us  cold  280.86 us  max_rel_err 6.5e-02  WRONG
+      1123772058: warm  455.28 us  cold  501.60 us  max_rel_err 6.5e-02  WRONG
+      273316770: warm  812.13 us  cold  881.70 us  max_rel_err 6.5e-02  WRONG
+      1457545035: warm  820.86 us  cold  890.21 us  max_rel_err 6.5e-02  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=80: cold 88.06 us (its warm self-timed 75.88; warm-best candidate cold 135.17), 6.41 b/w, err 0.0e+00, 19/27 candidates pass
+[10/25] gs|iid|11008x4096|90|N8
+   generation: 516 s, 29 candidate programs, 29 ran; rc=0
+      149963789: warm   68.13 us  cold   83.97 us  max_rel_err 2.5e+00  WRONG
+      847487131: warm   75.54 us  cold   97.15 us  max_rel_err 2.5e+00  WRONG
+      1105322382: warm   92.39 us  cold  113.76 us  max_rel_err 2.5e+00  WRONG
+      471815869: warm  134.75 us  cold  148.64 us  max_rel_err 7.5e-02  WRONG
+      1424244509: warm  231.71 us  cold  254.94 us  max_rel_err 7.5e-02  WRONG
+      2112722220: warm  413.46 us  cold  447.49 us  max_rel_err 7.5e-02  WRONG
+      2074566431: warm  417.76 us  cold  452.61 us  max_rel_err 7.5e-02  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=90: cold 56.42 us (its warm self-timed 21.83; warm-best candidate cold 57.34), 3.23 b/w, err 0.0e+00, 19/26 candidates pass
+[11/25] gs|iid|4096x11008|50|N8
+   generation: 2135 s, 29 candidate programs, 29 ran; rc=0
+      1943629627: warm  229.84 us  cold  244.74 us  max_rel_err 1.1e-01  WRONG
+      1967171828: warm  278.15 us  cold  299.23 us  max_rel_err 2.9e-01  WRONG
+      1142443948: warm  280.03 us  cold  344.06 us  max_rel_err 7.8e+00  WRONG
+      298447829: warm  293.20 us  cold  357.38 us  max_rel_err 7.9e+00  WRONG
+      884345796: warm  322.16 us  cold  349.18 us  max_rel_err 2.9e-01  WRONG
+      1399287835: warm  327.14 us  cold  398.40 us  max_rel_err 7.8e+00  WRONG
+      308246482: warm  754.03 us  cold 1039.36 us  max_rel_err 7.3e-02  WRONG
+      481091409: warm 1275.35 us  cold 1727.49 us  max_rel_err 7.3e-02  WRONG
+      251796948: warm 2102.76 us  cold 2454.53 us  max_rel_err 7.3e-02  WRONG
+      1580203756: warm 2120.68 us  cold 2470.56 us  max_rel_err 7.3e-02  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=50: cold 187.39 us (its warm self-timed 176.91; warm-best candidate cold 187.39), 16.00 b/w, err 0.0e+00, 19/29 candidates pass
+[12/25] gs|iid|4096x11008|60|N8
+   generation: 1718 s, 29 candidate programs, 29 ran; rc=0
+      2134078675: warm  198.40 us  cold  219.14 us  max_rel_err 1.6e-01  WRONG
+      520400029: warm  234.06 us  cold  301.06 us  max_rel_err 8.4e+00  WRONG
+      1813545858: warm  238.23 us  cold  261.12 us  max_rel_err 1.6e-01  WRONG
+      291587602: warm  242.01 us  cold  304.13 us  max_rel_err 9.9e+00  WRONG
+      448321682: warm  272.69 us  cold  297.98 us  max_rel_err 1.6e-01  WRONG
+      4521330: warm  272.87 us  cold  344.06 us  max_rel_err 8.4e+00  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=60: cold 158.72 us (its warm self-timed 145.01; warm-best candidate cold 158.72), 12.80 b/w, err 0.0e+00, 23/29 candidates pass
+[13/25] gs|iid|4096x11008|70|N8
+   generation: 1310 s, 29 candidate programs, 29 ran; rc=0
+      602751253: warm  165.51 us  cold  182.27 us  max_rel_err 4.3e-02  WRONG
+      822044311: warm  190.13 us  cold  242.46 us  max_rel_err 5.1e+00  WRONG
+      443512108: warm  191.48 us  cold  239.62 us  max_rel_err 5.1e+00  WRONG
+      1393356402: warm  216.03 us  cold  270.46 us  max_rel_err 5.1e+00  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=70: cold 128.67 us (its warm self-timed 117.49; warm-best candidate cold 275.46), 9.60 b/w, err 0.0e+00, 25/29 candidates pass
+[14/25] gs|iid|4096x11008|80|N8
+   generation: 915 s, 29 candidate programs, 29 ran; rc=0
+      755292241: warm  117.77 us  cold  131.07 us  max_rel_err 6.9e-02  WRONG
+      696650238: warm  130.89 us  cold  179.20 us  max_rel_err 1.2e+01  WRONG
+      1054545690: warm  134.58 us  cold  148.26 us  max_rel_err 6.9e-02  WRONG
+      1383167371: warm  138.02 us  cold  179.20 us  max_rel_err 1.2e+01  WRONG
+      1108099343: warm  152.48 us  cold  201.73 us  max_rel_err 1.2e+01  WRONG
+      525275270: warm  311.47 us  cold  364.54 us  max_rel_err 4.9e-02  WRONG
+      1627397859: warm  506.62 us  cold  596.64 us  max_rel_err 4.9e-02  WRONG
+      1239227311: warm  847.23 us  cold  937.98 us  max_rel_err 4.9e-02  WRONG
+      281974401: warm  855.72 us  cold  945.92 us  max_rel_err 4.9e-02  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=80: cold 95.10 us (its warm self-timed 88.45; warm-best candidate cold 178.46), 6.40 b/w, err 0.0e+00, 19/28 candidates pass
+[15/25] gs|iid|4096x11008|90|N8
+   generation: 509 s, 29 candidate programs, 29 ran; rc=0
+      1422935423: warm   77.94 us  cold   98.30 us  max_rel_err 5.4e+00  WRONG
+      1284834548: warm   86.16 us  cold   95.23 us  max_rel_err 1.0e-01  WRONG
+      1358570848: warm   95.31 us  cold  125.22 us  max_rel_err 4.9e+00  WRONG
+      236355600: warm  108.75 us  cold  140.29 us  max_rel_err 4.9e+00  WRONG
+      1441175975: warm  161.02 us  cold  180.22 us  max_rel_err 4.8e-02  WRONG
+      550294715: warm  253.72 us  cold  283.78 us  max_rel_err 4.8e-02  WRONG
+      474039100: warm  429.53 us  cold  467.81 us  max_rel_err 4.8e-02  WRONG
+      129307134: warm  434.38 us  cold  471.17 us  max_rel_err 4.8e-02  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=90: cold 58.37 us (its warm self-timed 53.55; warm-best candidate cold 88.42), 3.20 b/w, err 0.0e+00, 19/27 candidates pass
+[16/25] gs|iid|16384x4096|50|N8
+   generation: 3074 s, 29 candidate programs, 29 ran; rc=0
+      183600964: warm  240.03 us  cold  245.73 us  max_rel_err 3.4e-01  WRONG
+      1661778969: warm  281.87 us  cold  346.27 us  max_rel_err 1.1e+01  WRONG
+      107198519: warm  307.25 us  cold  375.81 us  max_rel_err 1.5e+01  WRONG
+      972255685: warm  348.61 us  cold  374.78 us  max_rel_err 3.4e-01  WRONG
+      335146758: warm  370.96 us  cold  440.32 us  max_rel_err 1.1e+01  WRONG
+      29209668: warm  953.62 us  cold 1090.91 us  max_rel_err 5.7e-02  WRONG
+      535222504: warm 1712.48 us  cold 1953.79 us  max_rel_err 5.7e-02  WRONG
+      1012893288: warm 3003.23 us  cold 3288.99 us  max_rel_err 5.7e-02  WRONG
+      1827452535: warm 3028.98 us  cold 3315.71 us  max_rel_err 5.7e-02  WRONG
+   generalsparse M=16384 K=4096 N=8 sp=50: cold 273.41 us (its warm self-timed 256.33; warm-best candidate cold 273.41), 16.01 b/w, err 0.0e+00, 19/28 candidates pass
+[17/25] gs|iid|16384x4096|60|N8
+   generation: 2478 s, 29 candidate programs, 29 ran; rc=0
+      954342442: warm  237.89 us  cold  284.96 us  max_rel_err 7.0e+00  WRONG
+      612653578: warm  256.73 us  cold  308.22 us  max_rel_err 7.9e+00  WRONG
+      306999968: warm  307.95 us  cold  358.40 us  max_rel_err 7.0e+00  WRONG
+      241048246: warm  769.09 us  cold  857.09 us  max_rel_err 4.9e-02  WRONG
+      1746210944: warm 1367.80 us  cold 1528.83 us  max_rel_err 4.9e-02  WRONG
+      2086705928: warm 2403.10 us  cold 2618.43 us  max_rel_err 4.9e-02  WRONG
+      59855377: warm 2425.75 us  cold 2639.87 us  max_rel_err 4.9e-02  WRONG
+   generalsparse M=16384 K=4096 N=8 sp=60: cold 225.28 us (its warm self-timed 211.09; warm-best candidate cold 225.28), 12.81 b/w, err 0.0e+00, 19/26 candidates pass
+[18/25] gs|iid|16384x4096|70|N8
+   generation: 1902 s, 29 candidate programs, 29 ran; rc=0
+      1216353446: warm  202.28 us  cold  242.69 us  max_rel_err 6.5e+00  WRONG
+      1452017793: warm  220.02 us  cold  256.00 us  max_rel_err 1.1e+01  WRONG
+      916233935: warm  230.92 us  cold  248.93 us  max_rel_err 2.8e-02  WRONG
+      1091208978: warm  261.23 us  cold  306.18 us  max_rel_err 6.5e+00  WRONG
+   generalsparse M=16384 K=4096 N=8 sp=70: cold 178.18 us (its warm self-timed 167.14; warm-best candidate cold 178.18), 9.61 b/w, err 0.0e+00, 23/27 candidates pass
+[19/25] gs|iid|16384x4096|80|N8
+   generation: 1302 s, 29 candidate programs, 29 ran; rc=0
+      1935708365: warm   65.68 us  cold  188.42 us  max_rel_err 3.5e-01  WRONG
+      32173375: warm  144.65 us  cold  179.55 us  max_rel_err 5.1e+00  WRONG
+      422613575: warm  151.43 us  cold  188.42 us  max_rel_err 5.1e+00  WRONG
+      297422502: warm  185.45 us  cold  219.90 us  max_rel_err 5.1e+00  WRONG
+      973976907: warm  384.64 us  cold  422.78 us  max_rel_err 1.3e-01  WRONG
+      694347136: warm  679.04 us  cold  743.71 us  max_rel_err 1.3e-01  WRONG
+      907425570: warm 1205.29 us  cold 1304.58 us  max_rel_err 1.3e-01  WRONG
+      1635747545: warm 1216.81 us  cold 1316.86 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=8 sp=80: cold 128.00 us (its warm self-timed 109.21; warm-best candidate cold 204.80), 6.41 b/w, err 0.0e+00, 19/27 candidates pass
+[20/25] gs|iid|16384x4096|90|N8
+   generation: 720 s, 29 candidate programs, 29 ran; rc=0
+      2119249444: warm   84.69 us  cold   95.23 us  max_rel_err 4.3e-01  WRONG
+      239682234: warm   85.03 us  cold  106.50 us  max_rel_err 3.2e+00  WRONG
+      1847919015: warm  102.52 us  cold  124.93 us  max_rel_err 3.2e+00  WRONG
+      1739628283: warm  121.18 us  cold  144.26 us  max_rel_err 3.2e+00  WRONG
+      1270408337: warm  191.80 us  cold  211.30 us  max_rel_err 1.4e-01  WRONG
+      147998547: warm  339.88 us  cold  371.55 us  max_rel_err 1.4e-01  WRONG
+      1767816354: warm  610.98 us  cold  662.53 us  max_rel_err 1.4e-01  WRONG
+      878916041: warm  617.62 us  cold  668.70 us  max_rel_err 1.4e-01  WRONG
+   generalsparse M=16384 K=4096 N=8 sp=90: cold 82.94 us (its warm self-timed 68.16; warm-best candidate cold 91.33), 3.21 b/w, err 0.0e+00, 19/27 candidates pass
+[21/25] gs|iid|4096x16384|50|N8
+   generation: 3139 s, 29 candidate programs, 29 ran; rc=0
+      1869074263: warm  356.50 us  cold  382.98 us  max_rel_err 6.8e-02  WRONG
+      1803430317: warm  415.22 us  cold  446.46 us  max_rel_err 6.8e-02  WRONG
+      746867477: warm  437.43 us  cold  517.12 us  max_rel_err 4.9e+00  WRONG
+      2045134654: warm  452.57 us  cold  540.67 us  max_rel_err 4.8e+00  WRONG
+      549752525: warm  475.76 us  cold  512.74 us  max_rel_err 6.8e-02  WRONG
+      1374808201: warm  504.07 us  cold  585.73 us  max_rel_err 4.9e+00  WRONG
+      1926938253: warm 1163.08 us  cold 1854.46 us  max_rel_err 2.8e-02  WRONG
+      20046243: warm 1968.42 us  cold 3051.52 us  max_rel_err 2.8e-02  WRONG
+      1154858513: warm 3180.38 us  cold 3893.95 us  max_rel_err 2.8e-02  WRONG
+      1492068877: warm 3206.26 us  cold 3920.03 us  max_rel_err 2.8e-02  WRONG
+   generalsparse M=4096 K=16384 N=8 sp=50: cold 275.46 us (its warm self-timed 261.61; warm-best candidate cold 275.46), 16.00 b/w, err 0.0e+00, 19/29 candidates pass
+[22/25] gs|iid|4096x16384|60|N8
+   generation: 2533 s, 29 candidate programs, 29 ran; rc=0
+      2115326182: warm  308.09 us  cold  331.78 us  max_rel_err 1.7e-01  WRONG
+      1670356503: warm  348.23 us  cold  374.78 us  max_rel_err 1.7e-01  WRONG
+      1590967287: warm  367.02 us  cold  437.25 us  max_rel_err 6.1e+00  WRONG
+      1520735347: warm  371.96 us  cold  442.37 us  max_rel_err 6.6e+00  WRONG
+      266671121: warm  396.39 us  cold  427.01 us  max_rel_err 1.7e-01  WRONG
+      1695428005: warm  418.20 us  cold  494.27 us  max_rel_err 6.1e+00  WRONG
+      1428075354: warm  941.43 us  cold 1361.92 us  max_rel_err 2.4e-02  WRONG
+      1587208106: warm 1563.34 us  cold 2251.78 us  max_rel_err 2.4e-02  WRONG
+      1356476197: warm 2541.10 us  cold 3010.56 us  max_rel_err 2.4e-02  WRONG
+      1767926702: warm 2562.49 us  cold 3028.99 us  max_rel_err 2.4e-02  WRONG
+   generalsparse M=4096 K=16384 N=8 sp=60: cold 231.42 us (its warm self-timed 219.40; warm-best candidate cold 231.42), 12.80 b/w, err 0.0e+00, 19/29 candidates pass
+[23/25] gs|iid|4096x16384|70|N8
+   generation: 1366 s, 29 candidate programs, 29 ran; rc=0
+      2059135242: warm  244.59 us  cold  265.82 us  max_rel_err 8.4e-02  WRONG
+      1919072076: warm  271.17 us  cold  291.84 us  max_rel_err 8.4e-02  WRONG
+      807564568: warm  293.89 us  cold  359.42 us  max_rel_err 6.8e+00  WRONG
+      961426175: warm  301.76 us  cold  363.52 us  max_rel_err 7.6e+00  WRONG
+      1839358856: warm  306.96 us  cold  331.10 us  max_rel_err 8.4e-02  WRONG
+      325267187: warm  329.32 us  cold  399.71 us  max_rel_err 6.8e+00  WRONG
+   generalsparse M=4096 K=16384 N=8 sp=70: cold 184.32 us (its warm self-timed 174.04; warm-best candidate cold 184.32), 9.60 b/w, err 0.0e+00, 23/29 candidates pass
+[24/25] gs|iid|4096x16384|80|N8
+   generation: 810 s, 29 candidate programs, 29 ran; rc=0
+      1080048645: warm  183.37 us  cold  198.37 us  max_rel_err 1.0e-01  WRONG
+      1982586803: warm  208.60 us  cold  260.10 us  max_rel_err 5.5e+00  WRONG
+      911394465: warm  209.63 us  cold  265.38 us  max_rel_err 5.0e+00  WRONG
+      593169187: warm  232.89 us  cold  288.77 us  max_rel_err 5.0e+00  WRONG
+      2054696324: warm  478.38 us  cold  600.06 us  max_rel_err 6.8e-02  WRONG
+      1590652829: warm  775.37 us  cold  969.73 us  max_rel_err 6.8e-02  WRONG
+      524116758: warm 1272.07 us  cold 1435.65 us  max_rel_err 6.8e-02  WRONG
+      2042414650: warm 1283.61 us  cold 1446.91 us  max_rel_err 6.8e-02  WRONG
+   generalsparse M=4096 K=16384 N=8 sp=80: cold 137.22 us (its warm self-timed 133.42; warm-best candidate cold 270.34), 6.40 b/w, err 0.0e+00, 19/27 candidates pass
+[25/25] gs|iid|4096x16384|90|N8
+   generation: 456 s, 29 candidate programs, 29 ran; rc=0
+      1796802196: warm  119.50 us  cold  155.65 us  max_rel_err 6.9e+00  WRONG
+      1381930932: warm  124.30 us  cold  163.84 us  max_rel_err 6.9e+00  WRONG
+      1357362866: warm  136.55 us  cold  178.37 us  max_rel_err 6.9e+00  WRONG
+      1063041002: warm  244.92 us  cold  277.50 us  max_rel_err 8.0e-02  WRONG
+      165623752: warm  384.01 us  cold  438.27 us  max_rel_err 8.0e-02  WRONG
+      1110261117: warm  640.44 us  cold  700.42 us  max_rel_err 8.0e-02  WRONG
+      28216375: warm  645.42 us  cold  705.54 us  max_rel_err 8.0e-02  WRONG
+   generalsparse M=4096 K=16384 N=8 sp=90: cold 84.99 us (its warm self-timed 81.97; warm-best candidate cold 131.07), 3.20 b/w, err 0.0e+00, 19/26 candidates pass
+new-baselines sweep done
+== 2. GeneralSparse on real masks, N=8
+13 invocations, 550 already done
+[1/13] gs|llama2-7b-nm50,layer16_q_proj,wanda|70|N8
+   generation: 359 s, 29 candidate programs, 29 ran; rc=0
+      2112890867: warm   58.70 us  cold   90.11 us  max_rel_err 6.5e+00  WRONG
+      1222916075: warm   63.97 us  cold   84.99 us  max_rel_err 6.5e+00  WRONG
+      1089365510: warm   64.23 us  cold   71.68 us  max_rel_err 3.1e-02  WRONG
+      2121091963: warm   74.16 us  cold  106.46 us  max_rel_err 6.5e+00  WRONG
+      1731093342: warm  145.16 us  cold  163.84 us  max_rel_err 1.0e-02  WRONG
+      796882538: warm  254.75 us  cold  286.72 us  max_rel_err 1.0e-02  WRONG
+      608460517: warm  450.02 us  cold  494.59 us  max_rel_err 1.0e-02  WRONG
+      627312705: warm  454.53 us  cold  498.69 us  max_rel_err 1.0e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 48.29 us (its warm self-timed 42.19; warm-best candidate cold 95.23), 9.49 b/w, err 0.0e+00, 19/27 candidates pass
+[2/13] gs|llama2-7b-nm50,layer16_k_proj,wanda|70|N8
+   generation: 355 s, 29 candidate programs, 29 ran; rc=0
+      1126149059: warm   16.15 us  cold   72.70 us  max_rel_err 3.0e-01  WRONG
+      306578609: warm   58.03 us  cold   88.06 us  max_rel_err 3.5e+00  WRONG
+      496830773: warm   63.05 us  cold   74.75 us  max_rel_err 4.0e+00  WRONG
+      17759773: warm   73.59 us  cold  100.45 us  max_rel_err 3.5e+00  WRONG
+      712782160: warm  144.66 us  cold  162.02 us  max_rel_err 7.3e-02  WRONG
+      1138196662: warm  252.93 us  cold  285.34 us  max_rel_err 7.3e-02  WRONG
+      2034211361: warm  446.49 us  cold  490.50 us  max_rel_err 7.3e-02  WRONG
+      2041328649: warm  451.40 us  cold  494.59 us  max_rel_err 7.3e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 48.13 us (its warm self-timed 42.16; warm-best candidate cold 97.28), 9.42 b/w, err 0.0e+00, 19/27 candidates pass
+[3/13] gs|llama2-7b-nm50,layer16_v_proj,wanda|70|N8
+   generation: 362 s, 29 candidate programs, 29 ran; rc=0
+      510687503: warm   59.32 us  cold   67.62 us  max_rel_err 9.8e-01  WRONG
+      998304731: warm   62.09 us  cold   72.80 us  max_rel_err 8.5e-01  WRONG
+      1302866730: warm   73.57 us  cold   83.97 us  max_rel_err 9.8e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 49.15 us (its warm self-timed 42.45; warm-best candidate cold 85.18), 9.61 b/w, err 0.0e+00, 24/27 candidates pass
+[4/13] gs|llama2-7b-nm50,layer16_o_proj,wanda|70|N8
+   generation: 361 s, 29 candidate programs, 29 ran; rc=0
+      870565187: warm   57.38 us  cold   66.56 us  max_rel_err 1.0e+00  WRONG
+      1352451923: warm   58.36 us  cold   69.63 us  max_rel_err 9.0e-01  WRONG
+      158106707: warm   64.99 us  cold   72.70 us  max_rel_err 8.6e-02  WRONG
+      1969363160: warm   71.96 us  cold   82.02 us  max_rel_err 1.0e+00  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 48.29 us (its warm self-timed 42.75; warm-best candidate cold 82.94), 9.61 b/w, err 0.0e+00, 23/27 candidates pass
+[5/13] gs|llama2-7b-nm50,layer16_gate_proj,wanda|70|N8
+   generation: 798 s, 29 candidate programs, 29 ran; rc=0
+      1574569171: warm  109.00 us  cold  156.67 us  max_rel_err 4.7e-02  WRONG
+      779912226: warm  129.79 us  cold  170.24 us  max_rel_err 7.8e+00  WRONG
+      1703389212: warm  131.64 us  cold  184.67 us  max_rel_err 8.1e+00  WRONG
+      164216318: warm  166.40 us  cold  208.90 us  max_rel_err 7.8e+00  WRONG
+      1184072923: warm  382.75 us  cold  425.15 us  max_rel_err 1.9e-02  WRONG
+      245288093: warm  684.43 us  cold  760.83 us  max_rel_err 1.9e-02  WRONG
+      1470231723: warm 1212.94 us  cold 1319.94 us  max_rel_err 1.9e-02  WRONG
+      534610128: warm 1224.57 us  cold 1332.22 us  max_rel_err 1.9e-02  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=70: cold 118.78 us (its warm self-timed 103.25; warm-best candidate cold 207.87), 9.61 b/w, err 0.0e+00, 19/27 candidates pass
+[6/13] gs|llama2-7b-nm50,layer16_up_proj,wanda|70|N8
+   generation: 800 s, 29 candidate programs, 29 ran; rc=0
+      862220208: warm  126.55 us  cold  142.34 us  max_rel_err 8.8e-01  WRONG
+      2091525772: warm  127.26 us  cold  142.34 us  max_rel_err 8.8e-01  WRONG
+      1319698369: warm  165.02 us  cold  182.05 us  max_rel_err 8.8e-01  WRONG
+      177701933: warm  381.94 us  cold  425.92 us  max_rel_err 8.8e-02  WRONG
+      1688797096: warm  683.47 us  cold  760.48 us  max_rel_err 8.8e-02  WRONG
+      464992435: warm 1212.39 us  cold 1319.94 us  max_rel_err 8.8e-02  WRONG
+      618853974: warm 1224.55 us  cold 1331.20 us  max_rel_err 8.8e-02  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=70: cold 117.76 us (its warm self-timed 103.72; warm-best candidate cold 204.80), 9.61 b/w, err 0.0e+00, 20/27 candidates pass
+[7/13] gs|llama2-7b-nm50,layer16_down_proj,wanda|70|N8
+   generation: 807 s, 29 candidate programs, 29 ran; rc=0
+      655273341: warm  165.51 us  cold  177.15 us  max_rel_err 5.0e-02  WRONG
+      1253627861: warm  180.63 us  cold  198.66 us  max_rel_err 1.2e-01  WRONG
+      15515716: warm  182.42 us  cold  226.30 us  max_rel_err 3.8e+00  WRONG
+      792565543: warm  191.17 us  cold  230.40 us  max_rel_err 3.8e+00  WRONG
+      777540374: warm  211.19 us  cold  259.07 us  max_rel_err 3.8e+00  WRONG
+      1641456826: warm  460.16 us  cold  574.46 us  max_rel_err 2.0e-02  WRONG
+      390207492: warm  762.26 us  cold  946.18 us  max_rel_err 2.0e-02  WRONG
+      708571955: warm 1266.54 us  cold 1427.71 us  max_rel_err 2.0e-02  WRONG
+      86646300: warm 1278.41 us  cold 1437.70 us  max_rel_err 2.0e-02  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=70: cold 142.46 us (its warm self-timed 129.47; warm-best candidate cold 251.90), 9.60 b/w, err 0.0e+00, 19/28 candidates pass
+[8/13] gs|opt-6.7b,layer16_k_proj,wanda|70|N8
+   generation: 361 s, 29 candidate programs, 29 ran; rc=0
+      685430279: warm   44.88 us  cold   53.18 us  max_rel_err 1.9e-01  WRONG
+      418708079: warm   58.22 us  cold   66.56 us  max_rel_err 9.3e-01  WRONG
+      605058302: warm   61.32 us  cold   71.68 us  max_rel_err 8.9e-01  WRONG
+      167677751: warm   65.49 us  cold   72.67 us  max_rel_err 1.9e-01  WRONG
+      126830988: warm   73.71 us  cold   83.97 us  max_rel_err 9.3e-01  WRONG
+      806530718: warm   78.49 us  cold   86.40 us  max_rel_err 1.9e-01  WRONG
+      47475124: warm  146.94 us  cold  164.86 us  max_rel_err 7.3e-02  WRONG
+      176072303: warm  257.67 us  cold  289.06 us  max_rel_err 7.3e-02  WRONG
+      1073433245: warm  457.44 us  cold  497.60 us  max_rel_err 7.3e-02  WRONG
+      1844494608: warm  462.16 us  cold  501.76 us  max_rel_err 7.3e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 49.15 us (its warm self-timed 42.91; warm-best candidate cold 75.94), 9.61 b/w, err 0.0e+00, 19/29 candidates pass
+[9/13] gs|opt-6.7b,layer16_v_proj,wanda|70|N8
+   generation: 361 s, 29 candidate programs, 29 ran; rc=0
+      898905439: warm   43.94 us  cold   53.25 us  max_rel_err 2.8e-01  WRONG
+      937645598: warm   58.70 us  cold   67.58 us  max_rel_err 1.0e+00  WRONG
+      1127137414: warm   61.39 us  cold   72.70 us  max_rel_err 8.7e-01  WRONG
+      2071312721: warm   64.84 us  cold   72.70 us  max_rel_err 2.8e-01  WRONG
+      2030566947: warm   74.62 us  cold   83.97 us  max_rel_err 1.0e+00  WRONG
+      1029004486: warm   79.47 us  cold   87.36 us  max_rel_err 2.8e-01  WRONG
+      571767424: warm  147.47 us  cold  165.89 us  max_rel_err 1.8e-02  WRONG
+      706787318: warm  258.09 us  cold  290.82 us  max_rel_err 1.8e-02  WRONG
+      1590851301: warm  456.91 us  cold  500.74 us  max_rel_err 1.8e-02  WRONG
+      213647103: warm  461.79 us  cold  505.63 us  max_rel_err 1.8e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 49.15 us (its warm self-timed 43.18; warm-best candidate cold 75.78), 9.61 b/w, err 0.0e+00, 19/29 candidates pass
+[10/13] gs|opt-6.7b,layer16_q_proj,wanda|70|N8
+   generation: 366 s, 29 candidate programs, 29 ran; rc=0
+      356630350: warm   44.97 us  cold   53.95 us  max_rel_err 2.6e-01  WRONG
+      714788043: warm   58.83 us  cold   67.58 us  max_rel_err 8.7e-01  WRONG
+      1515548266: warm   62.48 us  cold   73.06 us  max_rel_err 8.7e-01  WRONG
+      607888263: warm   65.37 us  cold   72.70 us  max_rel_err 2.6e-01  WRONG
+      1042382830: warm   74.85 us  cold   84.99 us  max_rel_err 8.7e-01  WRONG
+      1250736137: warm   78.57 us  cold   87.17 us  max_rel_err 2.6e-01  WRONG
+      1259571917: warm  147.06 us  cold  165.89 us  max_rel_err 1.1e-01  WRONG
+      11631185: warm  258.92 us  cold  291.01 us  max_rel_err 1.1e-01  WRONG
+      279119100: warm  457.13 us  cold  501.60 us  max_rel_err 1.1e-01  WRONG
+      610563103: warm  461.77 us  cold  505.22 us  max_rel_err 1.1e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 49.15 us (its warm self-timed 42.54; warm-best candidate cold 75.84), 9.61 b/w, err 0.0e+00, 19/29 candidates pass
+[11/13] gs|opt-6.7b,layer16_out_proj,wanda|70|N8
+   generation: 361 s, 29 candidate programs, 29 ran; rc=0
+      1501260116: warm   42.84 us  cold   51.20 us  max_rel_err 2.5e-01  WRONG
+      169524728: warm   57.30 us  cold   66.56 us  max_rel_err 1.0e+00  WRONG
+      1434743144: warm   58.22 us  cold   69.63 us  max_rel_err 8.9e-01  WRONG
+      1299925172: warm   64.37 us  cold   72.70 us  max_rel_err 2.5e-01  WRONG
+      176681025: warm   72.21 us  cold   82.94 us  max_rel_err 1.0e+00  WRONG
+      1625705817: warm   80.63 us  cold   90.11 us  max_rel_err 2.5e-01  WRONG
+      1951557886: warm  146.32 us  cold  164.22 us  max_rel_err 7.3e-02  WRONG
+      2080080024: warm  255.71 us  cold  288.54 us  max_rel_err 7.3e-02  WRONG
+      818861775: warm  454.35 us  cold  497.66 us  max_rel_err 7.3e-02  WRONG
+      835541605: warm  458.41 us  cold  501.76 us  max_rel_err 7.3e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=70: cold 48.13 us (its warm self-timed 42.47; warm-best candidate cold 75.78), 9.61 b/w, err 0.0e+00, 19/29 candidates pass
+[12/13] gs|opt-6.7b,layer16_fc1,wanda|70|N8
+   generation: 1158 s, 29 candidate programs, 29 ran; rc=0
+      354338605: warm  159.92 us  cold  165.89 us  max_rel_err 1.5e-01  WRONG
+      828049473: warm  197.48 us  cold  211.94 us  max_rel_err 1.0e+00  WRONG
+      248695472: warm  197.85 us  cold  213.76 us  max_rel_err 1.0e+00  WRONG
+      1830915572: warm  227.61 us  cold  245.79 us  max_rel_err 1.5e-01  WRONG
+      1753566994: warm  257.77 us  cold  275.46 us  max_rel_err 1.0e+00  WRONG
+      318401939: warm  283.14 us  cold  306.18 us  max_rel_err 1.5e-01  WRONG
+      1317644636: warm  577.66 us  cold  628.74 us  max_rel_err 1.3e-01  WRONG
+      1884928749: warm 1022.11 us  cold 1125.38 us  max_rel_err 1.3e-01  WRONG
+      308675664: warm 1807.48 us  cold 1958.85 us  max_rel_err 1.3e-01  WRONG
+      166442881: warm 1823.93 us  cold 1975.30 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=8 sp=70: cold 171.01 us (its warm self-timed 160.39; warm-best candidate cold 171.01), 9.61 b/w, err 0.0e+00, 19/29 candidates pass
+[13/13] gs|opt-6.7b,layer16_fc2,wanda|70|N8
+   generation: 1183 s, 29 candidate programs, 29 ran; rc=0
+      1736444283: warm  281.06 us  cold  303.10 us  max_rel_err 3.5e-02  WRONG
+      768091356: warm  286.08 us  cold  351.23 us  max_rel_err 6.2e+00  WRONG
+      1868148374: warm  300.82 us  cold  356.35 us  max_rel_err 6.2e+00  WRONG
+      505228018: warm  317.22 us  cold  343.04 us  max_rel_err 3.5e-02  WRONG
+      1839578155: warm  324.26 us  cold  393.54 us  max_rel_err 6.2e+00  WRONG
+      1220594881: warm  712.19 us  cold  957.44 us  max_rel_err 3.0e-02  WRONG
+      1355089800: warm 1173.70 us  cold 1563.65 us  max_rel_err 3.0e-02  WRONG
+      557497272: warm 1911.58 us  cold 2203.65 us  max_rel_err 3.0e-02  WRONG
+      1318694507: warm 1927.49 us  cold 2220.03 us  max_rel_err 3.0e-02  WRONG
+   generalsparse M=4096 K=16384 N=8 sp=70: cold 179.20 us (its warm self-timed 167.95; warm-best candidate cold 179.20), 9.60 b/w, err 0.0e+00, 20/29 candidates pass
+new-baselines sweep done
+16 invocations, 563 already done
+[1/16] gs|llama2-7b-nm50,layer16_q_proj,wanda|50|N8
+   generation: 480 s, 29 candidate programs, 29 ran; rc=0
+      1973210479: warm   16.29 us  cold   92.16 us  max_rel_err 2.8e-01  WRONG
+      1124349743: warm   69.68 us  cold  115.71 us  max_rel_err 9.3e+00  WRONG
+      460473361: warm   76.81 us  cold  121.95 us  max_rel_err 9.3e+00  WRONG
+      173372425: warm   88.50 us  cold  132.10 us  max_rel_err 9.3e+00  WRONG
+      1705995171: warm  216.46 us  cold  248.83 us  max_rel_err 1.6e-02  WRONG
+      957647174: warm  383.56 us  cold  439.68 us  max_rel_err 1.6e-02  WRONG
+      1635401883: warm  676.26 us  cold  741.38 us  max_rel_err 1.6e-02  WRONG
+      1761477555: warm  683.51 us  cold  747.52 us  max_rel_err 1.6e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 66.56 us (its warm self-timed 59.70; warm-best candidate cold 162.82), 14.42 b/w, err 0.0e+00, 19/27 candidates pass
+[2/16] gs|llama2-7b-nm50,layer16_q_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      877043588: warm   24.94 us  cold   33.70 us  max_rel_err 2.8e+00  WRONG
+      194863281: warm   29.68 us  cold   34.82 us  max_rel_err 1.1e-01  WRONG
+      545615385: warm   30.59 us  cold   43.01 us  max_rel_err 2.3e+00  WRONG
+      1550015014: warm   32.28 us  cold   44.83 us  max_rel_err 2.3e+00  WRONG
+      1413362866: warm   34.20 us  cold   38.91 us  max_rel_err 1.1e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 25.25 us (its warm self-timed 20.34; warm-best candidate cold 36.86), 3.21 b/w, err 0.0e+00, 23/28 candidates pass
+[3/16] gs|llama2-7b-nm50,layer16_k_proj,wanda|50|N8
+   generation: 476 s, 29 candidate programs, 29 ran; rc=0
+      1222057405: warm   68.32 us  cold  113.66 us  max_rel_err 7.1e+00  WRONG
+      1785980341: warm   77.44 us  cold  117.60 us  max_rel_err 1.1e+01  WRONG
+      1466830113: warm   81.56 us  cold   92.16 us  max_rel_err 7.7e-02  WRONG
+      2114694442: warm   87.32 us  cold  132.10 us  max_rel_err 7.1e+00  WRONG
+      886727925: warm  211.48 us  cold  244.74 us  max_rel_err 4.6e-02  WRONG
+      452114160: warm  378.47 us  cold  432.42 us  max_rel_err 4.6e-02  WRONG
+      2032835346: warm  666.70 us  cold  730.34 us  max_rel_err 4.6e-02  WRONG
+      1539421285: warm  672.26 us  cold  736.26 us  max_rel_err 4.6e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 65.54 us (its warm self-timed 58.72; warm-best candidate cold 160.77), 14.21 b/w, err 0.0e+00, 19/27 candidates pass
+[4/16] gs|llama2-7b-nm50,layer16_k_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      503760023: warm   24.47 us  cold   32.77 us  max_rel_err 2.8e+00  WRONG
+      1960405889: warm   29.97 us  cold   34.82 us  max_rel_err 1.1e-01  WRONG
+      185160041: warm   31.08 us  cold   41.98 us  max_rel_err 2.8e+00  WRONG
+      1951965087: warm   31.61 us  cold   43.81 us  max_rel_err 2.8e+00  WRONG
+      2119732823: warm   33.98 us  cold   38.91 us  max_rel_err 1.1e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 24.93 us (its warm self-timed 20.33; warm-best candidate cold 38.91), 3.21 b/w, err 0.0e+00, 23/28 candidates pass
+[5/16] gs|llama2-7b-nm50,layer16_v_proj,wanda|50|N8
+   generation: 511 s, 29 candidate programs, 29 ran; rc=0
+      1286695287: warm   31.56 us  cold  106.50 us  max_rel_err 2.1e-01  WRONG
+      1551097640: warm   75.10 us  cold  117.76 us  max_rel_err 6.3e+00  WRONG
+      99792104: warm   81.55 us  cold  110.59 us  max_rel_err 7.0e+00  WRONG
+      2126134871: warm   94.75 us  cold  137.22 us  max_rel_err 6.3e+00  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 70.66 us (its warm self-timed 63.28; warm-best candidate cold 167.94), 15.52 b/w, err 0.0e+00, 23/27 candidates pass
+[6/16] gs|llama2-7b-nm50,layer16_v_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      1951470262: warm   21.19 us  cold   26.62 us  max_rel_err 1.8e-01  WRONG
+      1010737640: warm   24.71 us  cold   32.77 us  max_rel_err 2.7e+00  WRONG
+      1090160442: warm   30.30 us  cold   34.82 us  max_rel_err 1.8e-01  WRONG
+      397386112: warm   30.41 us  cold   42.37 us  max_rel_err 2.7e+00  WRONG
+      1390198911: warm   31.66 us  cold   44.03 us  max_rel_err 2.7e+00  WRONG
+      188527083: warm   33.97 us  cold   39.81 us  max_rel_err 1.8e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 24.90 us (its warm self-timed 20.25; warm-best candidate cold 31.74), 3.21 b/w, err 0.0e+00, 23/29 candidates pass
+[7/16] gs|llama2-7b-nm50,layer16_o_proj,wanda|50|N8
+   generation: 521 s, 29 candidate programs, 29 ran; rc=0
+      405617044: warm   72.20 us  cold  116.74 us  max_rel_err 8.0e+00  WRONG
+      928486856: warm   81.69 us  cold  120.83 us  max_rel_err 8.0e+00  WRONG
+      979935585: warm   92.27 us  cold  136.19 us  max_rel_err 8.0e+00  WRONG
+      285184715: warm   94.24 us  cold  105.89 us  max_rel_err 1.9e-01  WRONG
+      469516769: warm  237.01 us  cold  274.43 us  max_rel_err 1.2e-01  WRONG
+      832070523: warm  424.21 us  cold  489.47 us  max_rel_err 1.2e-01  WRONG
+      1379677832: warm  744.44 us  cold  818.18 us  max_rel_err 1.2e-01  WRONG
+      1170580713: warm  751.02 us  cold  824.32 us  max_rel_err 1.2e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.02 us (its warm self-timed 66.76; warm-best candidate cold 172.03), 15.89 b/w, err 0.0e+00, 19/27 candidates pass
+[8/16] gs|llama2-7b-nm50,layer16_o_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      2032710833: warm   20.27 us  cold   25.60 us  max_rel_err 8.1e-02  WRONG
+      795278940: warm   24.51 us  cold   32.77 us  max_rel_err 2.2e+00  WRONG
+      1185715451: warm   29.80 us  cold   33.79 us  max_rel_err 8.1e-02  WRONG
+      1544576754: warm   30.97 us  cold   41.98 us  max_rel_err 2.2e+00  WRONG
+      1469696005: warm   31.67 us  cold   43.10 us  max_rel_err 2.2e+00  WRONG
+      1334889418: warm   34.06 us  cold   38.91 us  max_rel_err 8.1e-02  WRONG
+      1503548548: warm   53.94 us  cold   61.22 us  max_rel_err 5.4e-02  WRONG
+      38825219: warm   89.31 us  cold   99.33 us  max_rel_err 5.4e-02  WRONG
+      795527207: warm  159.32 us  cold  174.08 us  max_rel_err 5.4e-02  WRONG
+      1494482689: warm  160.89 us  cold  175.10 us  max_rel_err 5.4e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 24.58 us (its warm self-timed 19.99; warm-best candidate cold 32.77), 3.21 b/w, err 0.0e+00, 19/29 candidates pass
+[9/16] gs|opt-6.7b,layer16_k_proj,wanda|50|N8
+   generation: 520 s, 29 candidate programs, 29 ran; rc=0
+      1304807069: warm   58.14 us  cold   68.96 us  max_rel_err 2.1e-01  WRONG
+      501478824: warm   68.77 us  cold   79.97 us  max_rel_err 9.4e-01  WRONG
+      1783104841: warm   75.53 us  cold   87.04 us  max_rel_err 9.4e-01  WRONG
+      1057767545: warm   87.20 us  cold   99.97 us  max_rel_err 9.4e-01  WRONG
+      825078048: warm   93.35 us  cold  104.45 us  max_rel_err 2.1e-01  WRONG
+      1485188729: warm  116.66 us  cold  128.00 us  max_rel_err 2.1e-01  WRONG
+      2104911061: warm  237.99 us  cold  272.38 us  max_rel_err 1.1e-01  WRONG
+      1983215054: warm  430.30 us  cold  489.44 us  max_rel_err 1.1e-01  WRONG
+      689847810: warm  752.50 us  cold  823.30 us  max_rel_err 1.1e-01  WRONG
+      1257992288: warm  756.50 us  cold  826.37 us  max_rel_err 1.1e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 67.58 us (its warm self-timed 61.40; warm-best candidate cold 153.60), 16.01 b/w, err 0.0e+00, 19/29 candidates pass
+[10/16] gs|opt-6.7b,layer16_k_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      1828170184: warm   21.00 us  cold   26.62 us  max_rel_err 8.1e-02  WRONG
+      1969949852: warm   24.80 us  cold   32.77 us  max_rel_err 2.5e+00  WRONG
+      1280348172: warm   29.75 us  cold   34.82 us  max_rel_err 8.1e-02  WRONG
+      1664585254: warm   31.20 us  cold   42.88 us  max_rel_err 2.5e+00  WRONG
+      505643348: warm   31.61 us  cold   44.03 us  max_rel_err 2.5e+00  WRONG
+      1446458942: warm   33.88 us  cold   38.91 us  max_rel_err 8.1e-02  WRONG
+      1614726822: warm   55.76 us  cold   62.46 us  max_rel_err 8.1e-02  WRONG
+      136883380: warm   90.60 us  cold  101.38 us  max_rel_err 8.1e-02  WRONG
+      588810900: warm  161.61 us  cold  177.15 us  max_rel_err 8.1e-02  WRONG
+      522646638: warm  162.40 us  cold  178.18 us  max_rel_err 8.1e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 24.86 us (its warm self-timed 20.32; warm-best candidate cold 31.74), 3.21 b/w, err 0.0e+00, 19/29 candidates pass
+[11/16] gs|opt-6.7b,layer16_v_proj,wanda|50|N8
+   generation: 518 s, 29 candidate programs, 29 ran; rc=0
+      1416418540: warm   58.13 us  cold   69.63 us  max_rel_err 3.0e-02  WRONG
+      134585920: warm   69.84 us  cold   79.87 us  max_rel_err 9.7e-01  WRONG
+      36714529: warm   75.29 us  cold   87.04 us  max_rel_err 9.7e-01  WRONG
+      399135980: warm   88.09 us  cold  100.19 us  max_rel_err 9.7e-01  WRONG
+      931817804: warm   93.42 us  cold  104.45 us  max_rel_err 3.0e-02  WRONG
+      1293211097: warm  116.62 us  cold  128.00 us  max_rel_err 3.0e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 67.58 us (its warm self-timed 61.22; warm-best candidate cold 153.60), 16.01 b/w, err 0.0e+00, 23/29 candidates pass
+[12/16] gs|opt-6.7b,layer16_v_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      390886896: warm   21.17 us  cold   26.62 us  max_rel_err 3.2e-01  WRONG
+      1605980884: warm   24.61 us  cold   32.77 us  max_rel_err 2.7e+00  WRONG
+      921110581: warm   29.79 us  cold   34.82 us  max_rel_err 3.2e-01  WRONG
+      213597121: warm   30.35 us  cold   42.82 us  max_rel_err 2.7e+00  WRONG
+      1981781589: warm   32.09 us  cold   44.03 us  max_rel_err 2.7e+00  WRONG
+      14680696: warm   33.93 us  cold   39.01 us  max_rel_err 3.2e-01  WRONG
+      169378400: warm   55.66 us  cold   62.46 us  max_rel_err 1.6e-01  WRONG
+      849979666: warm   90.92 us  cold  101.38 us  max_rel_err 1.6e-01  WRONG
+      1302130388: warm  161.95 us  cold  177.15 us  max_rel_err 1.6e-01  WRONG
+      153710053: warm  163.17 us  cold  178.18 us  max_rel_err 1.6e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 25.34 us (its warm self-timed 20.32; warm-best candidate cold 31.74), 3.21 b/w, err 0.0e+00, 19/29 candidates pass
+[13/16] gs|opt-6.7b,layer16_q_proj,wanda|50|N8
+   generation: 518 s, 29 candidate programs, 29 ran; rc=0
+      2122166200: warm   57.85 us  cold   69.63 us  max_rel_err 3.1e-01  WRONG
+      1608413577: warm   68.74 us  cold   79.87 us  max_rel_err 9.8e-01  WRONG
+      446206877: warm   75.55 us  cold   86.82 us  max_rel_err 9.8e-01  WRONG
+      792256034: warm   88.15 us  cold   99.49 us  max_rel_err 9.8e-01  WRONG
+      1637910620: warm   92.59 us  cold  104.45 us  max_rel_err 3.1e-01  WRONG
+      2007775350: warm  116.99 us  cold  128.70 us  max_rel_err 3.1e-01  WRONG
+      775235805: warm  238.42 us  cold  272.38 us  max_rel_err 3.4e-02  WRONG
+      648716684: warm  430.44 us  cold  489.47 us  max_rel_err 3.4e-02  WRONG
+      1813016313: warm  752.19 us  cold  823.30 us  max_rel_err 3.4e-02  WRONG
+      995484224: warm  755.72 us  cold  827.07 us  max_rel_err 3.4e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 67.58 us (its warm self-timed 60.21; warm-best candidate cold 153.60), 16.01 b/w, err 0.0e+00, 19/29 candidates pass
+[14/16] gs|opt-6.7b,layer16_q_proj,wanda|90|N8
+   generation: 192 s, 29 candidate programs, 29 ran; rc=0
+      23316318: warm   20.53 us  cold   26.46 us  max_rel_err 2.3e-01  WRONG
+      2011916954: warm   24.65 us  cold   32.77 us  max_rel_err 2.6e+00  WRONG
+      256893099: warm   29.87 us  cold   34.82 us  max_rel_err 2.3e-01  WRONG
+      611502357: warm   30.99 us  cold   42.69 us  max_rel_err 2.6e+00  WRONG
+      1619951503: warm   32.51 us  cold   44.03 us  max_rel_err 2.6e+00  WRONG
+      411483918: warm   33.84 us  cold   38.91 us  max_rel_err 2.3e-01  WRONG
+      1652725785: warm   55.21 us  cold   62.46 us  max_rel_err 9.7e-02  WRONG
+      1266284915: warm   90.52 us  cold  101.38 us  max_rel_err 9.7e-02  WRONG
+      1715325735: warm  162.19 us  cold  177.15 us  max_rel_err 9.7e-02  WRONG
+      564008328: warm  163.40 us  cold  178.18 us  max_rel_err 9.7e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 24.86 us (its warm self-timed 20.33; warm-best candidate cold 31.74), 3.21 b/w, err 0.0e+00, 19/29 candidates pass
+[15/16] gs|opt-6.7b,layer16_out_proj,wanda|50|N8
+   generation: 520 s, 29 candidate programs, 29 ran; rc=0
+      1449382610: warm   57.23 us  cold   70.40 us  max_rel_err 4.5e-02  WRONG
+      1404145103: warm   67.79 us  cold   78.85 us  max_rel_err 8.3e-01  WRONG
+      854729825: warm   75.33 us  cold   86.85 us  max_rel_err 8.0e-01  WRONG
+      127805633: warm   86.23 us  cold   98.14 us  max_rel_err 8.3e-01  WRONG
+      975187781: warm   92.60 us  cold  104.45 us  max_rel_err 4.5e-02  WRONG
+      559467265: warm  118.06 us  cold  130.05 us  max_rel_err 4.5e-02  WRONG
+      96039528: warm  236.83 us  cold  271.36 us  max_rel_err 4.5e-02  WRONG
+      2122974729: warm  428.96 us  cold  488.45 us  max_rel_err 4.5e-02  WRONG
+      1915474287: warm  750.62 us  cold  821.41 us  max_rel_err 4.5e-02  WRONG
+      330893177: warm  754.04 us  cold  825.34 us  max_rel_err 4.5e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 66.56 us (its warm self-timed 60.58; warm-best candidate cold 152.58), 16.01 b/w, err 0.0e+00, 19/29 candidates pass
+[16/16] gs|opt-6.7b,layer16_out_proj,wanda|90|N8
+   generation: 191 s, 29 candidate programs, 29 ran; rc=0
+      901145629: warm   18.92 us  cold   24.58 us  max_rel_err 3.0e-02  WRONG
+      2108133538: warm   23.48 us  cold   31.94 us  max_rel_err 2.6e+00  WRONG
+      1422242107: warm   28.32 us  cold   32.77 us  max_rel_err 3.0e-02  WRONG
+      724705198: warm   29.52 us  cold   41.98 us  max_rel_err 2.4e+00  WRONG
+      1417998956: warm   30.65 us  cold   43.01 us  max_rel_err 2.4e+00  WRONG
+      1588594502: warm   31.84 us  cold   36.86 us  max_rel_err 3.0e-02  WRONG
+      377398446: warm   53.99 us  cold   61.44 us  max_rel_err 1.2e-01  WRONG
+      2125174422: warm   88.48 us  cold   99.33 us  max_rel_err 1.2e-01  WRONG
+      667905714: warm  159.52 us  cold  174.91 us  max_rel_err 1.2e-01  WRONG
+      1814613391: warm  159.64 us  cold  174.08 us  max_rel_err 1.2e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=90: cold 24.58 us (its warm self-timed 19.73; warm-best candidate cold 32.70), 3.21 b/w, err 0.0e+00, 19/29 candidates pass
+new-baselines sweep done
+7 invocations, 579 already done
+[1/7] gs|llama2-7b-nm50,layer16_q_proj,sparsegpt_retrained|50|N8
+   generation: 532 s, 29 candidate programs, 29 ran; rc=0
+      2019715936: warm   59.96 us  cold   71.68 us  max_rel_err 1.9e-01  WRONG
+      303720616: warm   77.31 us  cold  124.93 us  max_rel_err 7.5e+00  WRONG
+      1743930037: warm   83.77 us  cold  118.78 us  max_rel_err 9.3e+00  WRONG
+      632405405: warm   93.67 us  cold  106.50 us  max_rel_err 2.2e-01  WRONG
+      408268046: warm   98.63 us  cold  145.41 us  max_rel_err 7.5e+00  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.75 us (its warm self-timed 66.34; warm-best candidate cold 74.75), 16.01 b/w, err 0.0e+00, 23/28 candidates pass
+[2/7] gs|llama2-7b-nm50,layer16_k_proj,sparsegpt_retrained|50|N8
+   generation: 531 s, 29 candidate programs, 29 ran; rc=0
+      637186917: warm   59.31 us  cold   71.68 us  max_rel_err 1.2e-01  WRONG
+      1074442620: warm   77.66 us  cold  123.71 us  max_rel_err 5.3e+00  WRONG
+      1435209272: warm   84.35 us  cold  119.81 us  max_rel_err 8.3e+00  WRONG
+      94870180: warm   97.84 us  cold  143.36 us  max_rel_err 5.3e+00  WRONG
+      203643982: warm  237.01 us  cold  278.53 us  max_rel_err 3.3e-02  WRONG
+      1629313377: warm  426.35 us  cold  497.47 us  max_rel_err 3.3e-02  WRONG
+      2036785599: warm  749.06 us  cold  826.37 us  max_rel_err 3.3e-02  WRONG
+      1926119: warm  756.71 us  cold  832.51 us  max_rel_err 3.3e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.98 us (its warm self-timed 66.21; warm-best candidate cold 74.98), 16.01 b/w, err 0.0e+00, 19/27 candidates pass
+[3/7] gs|llama2-7b-nm50,layer16_v_proj,sparsegpt_retrained|50|N8
+   generation: 531 s, 29 candidate programs, 29 ran; rc=0
+      458657430: warm   59.89 us  cold   71.68 us  max_rel_err 2.8e-01  WRONG
+      906424361: warm   76.29 us  cold  122.88 us  max_rel_err 1.1e+01  WRONG
+      1258353073: warm   83.71 us  cold  117.06 us  max_rel_err 1.5e+01  WRONG
+      1990146177: warm   94.68 us  cold  106.11 us  max_rel_err 2.8e-01  WRONG
+      1305444101: warm   95.91 us  cold  142.34 us  max_rel_err 1.1e+01  WRONG
+      31355754: warm  237.49 us  cold  275.68 us  max_rel_err 9.5e-02  WRONG
+      384821405: warm  426.10 us  cold  492.54 us  max_rel_err 9.5e-02  WRONG
+      1102758181: warm  748.60 us  cold  824.03 us  max_rel_err 9.5e-02  WRONG
+      124935538: warm  756.52 us  cold  830.53 us  max_rel_err 9.5e-02  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 73.73 us (its warm self-timed 65.90; warm-best candidate cold 176.96), 16.01 b/w, err 0.0e+00, 19/28 candidates pass
+[4/7] gs|llama2-7b-nm50,layer16_o_proj,sparsegpt_retrained|50|N8
+   generation: 532 s, 29 candidate programs, 29 ran; rc=0
+      920494306: warm   60.07 us  cold   72.74 us  max_rel_err 1.6e-01  WRONG
+      2134814950: warm   75.55 us  cold  121.92 us  max_rel_err 8.5e+00  WRONG
+      640613737: warm   82.19 us  cold  116.74 us  max_rel_err 9.7e+00  WRONG
+      305406166: warm   94.79 us  cold  106.50 us  max_rel_err 1.9e-01  WRONG
+      382243009: warm   95.43 us  cold  143.36 us  max_rel_err 8.5e+00  WRONG
+      496927813: warm  237.49 us  cold  276.48 us  max_rel_err 1.0e-01  WRONG
+      846923423: warm  425.73 us  cold  492.54 us  max_rel_err 1.0e-01  WRONG
+      1249261156: warm  749.71 us  cold  824.32 us  max_rel_err 1.0e-01  WRONG
+      1652977621: warm  756.04 us  cold  831.30 us  max_rel_err 1.0e-01  WRONG
+   generalsparse M=4096 K=4096 N=8 sp=50: cold 74.91 us (its warm self-timed 66.35; warm-best candidate cold 74.91), 16.01 b/w, err 0.0e+00, 19/28 candidates pass
+[5/7] gs|llama2-7b-nm50,layer16_gate_proj,sparsegpt_retrained|50|N8
+   generation: 1279 s, 29 candidate programs, 29 ran; rc=0
+      453166158: warm  166.39 us  cold  173.06 us  max_rel_err 7.5e-02  WRONG
+      593826998: warm  207.13 us  cold  261.12 us  max_rel_err 1.2e+01  WRONG
+      387761715: warm  231.50 us  cold  289.79 us  max_rel_err 1.2e+01  WRONG
+      2056609830: warm  235.56 us  cold  253.95 us  max_rel_err 2.9e-01  WRONG
+      1467479917: warm  271.11 us  cold  329.73 us  max_rel_err 1.2e+01  WRONG
+      1399130319: warm  645.02 us  cold  741.09 us  max_rel_err 4.2e-02  WRONG
+      802933539: warm 1151.23 us  cold 1324.03 us  max_rel_err 4.2e-02  WRONG
+      1321642368: warm 2014.94 us  cold 2223.10 us  max_rel_err 4.2e-02  WRONG
+      1882811912: warm 2029.79 us  cold 2239.49 us  max_rel_err 4.2e-02  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=50: cold 183.30 us (its warm self-timed 172.41; warm-best candidate cold 183.30), 16.01 b/w, err 0.0e+00, 19/28 candidates pass
+[6/7] gs|llama2-7b-nm50,layer16_up_proj,sparsegpt_retrained|50|N8
+   generation: 1269 s, 29 candidate programs, 29 ran; rc=0
+      853486366: warm  167.14 us  cold  173.06 us  max_rel_err 4.4e-02  WRONG
+      817021025: warm  205.36 us  cold  259.36 us  max_rel_err 1.2e+01  WRONG
+      1233952661: warm  228.94 us  cold  285.70 us  max_rel_err 1.2e+01  WRONG
+      1852926685: warm  269.13 us  cold  328.70 us  max_rel_err 1.2e+01  WRONG
+      1182814163: warm  644.14 us  cold  735.23 us  max_rel_err 2.2e-02  WRONG
+      1950877073: warm 1151.33 us  cold 1314.82 us  max_rel_err 2.2e-02  WRONG
+      1537522809: warm 2012.52 us  cold 2207.74 us  max_rel_err 2.2e-02  WRONG
+      117677782: warm 2030.22 us  cold 2225.15 us  max_rel_err 2.2e-02  WRONG
+   generalsparse M=11008 K=4096 N=8 sp=50: cold 183.30 us (its warm self-timed 171.83; warm-best candidate cold 183.30), 16.01 b/w, err 0.0e+00, 19/27 candidates pass
+[7/7] gs|llama2-7b-nm50,layer16_down_proj,sparsegpt_retrained|50|N8
+   generation: 1309 s, 29 candidate programs, 29 ran; rc=0
+      604230147: warm  228.23 us  cold  243.71 us  max_rel_err 2.1e-02  WRONG
+      1170799426: warm  278.42 us  cold  299.01 us  max_rel_err 4.7e-02  WRONG
+      504237391: warm  280.08 us  cold  346.11 us  max_rel_err 4.7e+00  WRONG
+      1967200581: warm  292.67 us  cold  350.62 us  max_rel_err 4.7e+00  WRONG
+      147740902: warm  322.64 us  cold  346.11 us  max_rel_err 4.7e-02  WRONG
+      455457030: warm  328.54 us  cold  399.55 us  max_rel_err 4.7e+00  WRONG
+      1586498194: warm  753.23 us  cold 1032.19 us  max_rel_err 1.3e-02  WRONG
+      1297156700: warm 1275.28 us  cold 1718.02 us  max_rel_err 1.3e-02  WRONG
+      2001280417: warm 2102.86 us  cold 2438.14 us  max_rel_err 1.3e-02  WRONG
+      871853784: warm 2119.80 us  cold 2455.17 us  max_rel_err 1.3e-02  WRONG
+   generalsparse M=4096 K=11008 N=8 sp=50: cold 188.42 us (its warm self-timed 177.95; warm-best candidate cold 188.42), 16.00 b/w, err 0.0e+00, 19/29 candidates pass
+new-baselines sweep done
+== 3. merge after N=8
+1880 rows -> results/baselines.csv; BASELINES.md written
+BASELINES_REAL.md written
+1880 rows -> results/baselines.csv; BASELINES.md written
+wrote /home/shehroz/sparse_llm/research/results/RESULTS.md tables: 12 figures: 14
+== 4. N=32 then N=16 synthetic
+25 invocations, 586 already done
+[1/25] gs|iid|4096x4096|50|N32
+   generation: 628 s, 29 candidate programs, 29 ran; rc=0
+      1882782534: warm  120.66 us  cold  149.22 us  max_rel_err 5.6e-02  WRONG
+      1346446167: warm  128.58 us  cold  144.38 us  max_rel_err 5.6e-02  WRONG
+      316650080: warm  129.64 us  cold  145.38 us  max_rel_err 5.6e-02  WRONG
+      1663924491: warm  619.58 us  cold  670.72 us  max_rel_err 3.4e-01  WRONG
+      2056653383: warm  699.57 us  cold  754.69 us  max_rel_err 3.4e-01  WRONG
+      594137643: warm  819.93 us  cold  883.71 us  max_rel_err 3.4e-01  WRONG
+      507900229: warm  821.64 us  cold  884.74 us  max_rel_err 3.4e-01  WRONG
+   generalsparse M=4096 K=4096 N=32 sp=50: cold 140.29 us (its warm self-timed 95.47; warm-best candidate cold 157.70), 16.03 b/w, err 0.0e+00, 22/29 candidates pass
+[2/25] gs|iid|4096x4096|60|N32
+   generation: 519 s, 29 candidate programs, 29 ran; rc=0
+      1435209118: warm   97.74 us  cold  121.57 us  max_rel_err 1.4e-01  WRONG
+      404745757: warm  101.96 us  cold  114.69 us  max_rel_err 1.4e-01  WRONG
+      1898807702: warm  103.07 us  cold  115.71 us  max_rel_err 1.4e-01  WRONG
+      1196702891: warm  500.86 us  cold  542.72 us  max_rel_err 5.8e-02  WRONG
+      253529271: warm  563.33 us  cold  607.36 us  max_rel_err 5.8e-02  WRONG
+      1430190839: warm  662.40 us  cold  714.72 us  max_rel_err 5.8e-02  WRONG
+      14823080: warm  662.74 us  cold  714.66 us  max_rel_err 5.8e-02  WRONG
+   generalsparse M=4096 K=4096 N=32 sp=60: cold 107.68 us (its warm self-timed 78.23; warm-best candidate cold 124.93), 12.83 b/w, err 0.0e+00, 22/29 candidates pass
+[3/25] gs|iid|4096x4096|70|N32
+   generation: 418 s, 29 candidate programs, 29 ran; rc=0
+      1899882736: warm   79.50 us  cold   90.02 us  max_rel_err 1.9e-01  WRONG
+      194479977: warm   79.64 us  cold   89.12 us  max_rel_err 1.9e-01  WRONG
+      1015046400: warm  378.89 us  cold  409.60 us  max_rel_err 1.3e-01  WRONG
+      1159935959: warm  428.91 us  cold  463.87 us  max_rel_err 1.3e-01  WRONG
+      1166215906: warm  498.32 us  cold  537.54 us  max_rel_err 1.3e-01  WRONG
+      552623779: warm  500.25 us  cold  537.44 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=4096 K=4096 N=32 sp=70: cold 81.92 us (its warm self-timed 60.95; warm-best candidate cold 96.26), 9.63 b/w, err 0.0e+00, 23/29 candidates pass
+[4/25] gs|iid|4096x4096|80|N32
+   generation: 313 s, 29 candidate programs, 29 ran; rc=0
+      1198162948: warm   51.39 us  cold   64.19 us  max_rel_err 1.8e-01  WRONG
+      1095977592: warm  253.54 us  cold  274.43 us  max_rel_err 2.2e-01  WRONG
+      1595275874: warm  291.95 us  cold  317.12 us  max_rel_err 2.2e-01  WRONG
+      887145316: warm  332.21 us  cold  359.04 us  max_rel_err 2.2e-01  WRONG
+      407132910: warm  332.23 us  cold  359.42 us  max_rel_err 2.2e-01  WRONG
+   generalsparse M=4096 K=4096 N=32 sp=80: cold 54.27 us (its warm self-timed 42.44; warm-best candidate cold 66.56), 6.43 b/w, err 0.0e+00, 22/27 candidates pass
+[5/25] gs|iid|4096x4096|90|N32
+   generation: 209 s, 29 candidate programs, 29 ran; rc=0
+      1117909987: warm  130.87 us  cold  143.36 us  max_rel_err 4.2e-01  WRONG
+      281541604: warm  153.38 us  cold  166.91 us  max_rel_err 4.2e-01  WRONG
+      1729321143: warm  168.87 us  cold  184.32 us  max_rel_err 4.2e-01  WRONG
+      121737235: warm  170.72 us  cold  185.34 us  max_rel_err 4.2e-01  WRONG
+   generalsparse M=4096 K=4096 N=32 sp=90: cold 27.65 us (its warm self-timed 22.51; warm-best candidate cold 33.79), 3.23 b/w, err 0.0e+00, 22/26 candidates pass
+[6/25] gs|iid|11008x4096|50|N32
+   generation: 1536 s, 29 candidate programs, 29 ran; rc=0
+      773440620: warm  342.59 us  cold  357.38 us  max_rel_err 1.6e-01  WRONG
+      1829092576: warm  346.37 us  cold  363.52 us  max_rel_err 1.6e-01  WRONG
+      343910321: warm  359.56 us  cold  374.78 us  max_rel_err 1.1e-01  WRONG
+      1601171484: warm 1670.78 us  cold 1814.53 us  max_rel_err 2.6e-01  WRONG
+      2105936425: warm 1847.12 us  cold 1993.95 us  max_rel_err 2.6e-01  WRONG
+      261256238: warm 2223.41 us  cold 2408.45 us  max_rel_err 2.6e-01  WRONG
+      915510583: warm 2225.21 us  cold 2407.78 us  max_rel_err 2.6e-01  WRONG
+   generalsparse M=11008 K=4096 N=32 sp=50: cold 351.23 us (its warm self-timed 343.09; warm-best candidate cold 351.23), 16.03 b/w, err 0.0e+00, 22/29 candidates pass
+[7/25] gs|iid|11008x4096|60|N32
+   generation: 1247 s, 29 candidate programs, 29 ran; rc=0
+      1163963872: warm  270.89 us  cold  290.82 us  max_rel_err 1.7e-01  WRONG
+      314854546: warm  271.52 us  cold  293.22 us  max_rel_err 1.7e-01  WRONG
+      394508752: warm 1335.75 us  cold 1447.94 us  max_rel_err 1.9e-01  WRONG
+      1927750903: warm 1484.27 us  cold 1602.88 us  max_rel_err 1.9e-01  WRONG
+      1621291140: warm 1771.72 us  cold 1917.95 us  max_rel_err 1.9e-01  WRONG
+      545788247: warm 1776.14 us  cold 1920.26 us  max_rel_err 1.9e-01  WRONG
+   generalsparse M=11008 K=4096 N=32 sp=60: cold 266.24 us (its warm self-timed 225.17; warm-best candidate cold 303.10), 12.83 b/w, err 0.0e+00, 22/28 candidates pass
+[8/25] gs|iid|11008x4096|70|N32
+   generation: 953 s, 29 candidate programs, 29 ran; rc=0
+      58180357: warm  192.23 us  cold  225.54 us  max_rel_err 1.8e-02  WRONG
+      1040337444: warm  206.33 us  cold  226.30 us  max_rel_err 1.8e-02  WRONG
+      1944057958: warm  208.35 us  cold  230.27 us  max_rel_err 1.8e-02  WRONG
+      1909359565: warm 1003.77 us  cold 1081.34 us  max_rel_err 1.7e-01  WRONG
+      943864591: warm 1117.60 us  cold 1203.20 us  max_rel_err 1.7e-01  WRONG
+      911275913: warm 1336.99 us  cold 1438.72 us  max_rel_err 1.7e-01  WRONG
+      1641125609: warm 1348.74 us  cold 1446.91 us  max_rel_err 1.7e-01  WRONG
+   generalsparse M=11008 K=4096 N=32 sp=70: cold 196.54 us (its warm self-timed 163.28; warm-best candidate cold 214.02), 9.63 b/w, err 0.0e+00, 19/26 candidates pass
+[9/25] gs|iid|11008x4096|80|N32
+   generation: 673 s, 29 candidate programs, 29 ran; rc=0
+      440044634: warm  128.79 us  cold  154.98 us  max_rel_err 2.8e-02  WRONG
+      1987716732: warm  671.28 us  cold  724.99 us  max_rel_err 8.3e-02  WRONG
+      200129505: warm  754.64 us  cold  813.98 us  max_rel_err 8.3e-02  WRONG
+      181506393: warm  888.25 us  cold  956.42 us  max_rel_err 8.3e-02  WRONG
+      852165149: warm  893.75 us  cold  961.54 us  max_rel_err 8.3e-02  WRONG
+   generalsparse M=11008 K=4096 N=32 sp=80: cold 118.56 us (its warm self-timed 114.60; warm-best candidate cold 134.14), 6.43 b/w, err 0.0e+00, 19/24 candidates pass
+[10/25] gs|iid|11008x4096|90|N32
+   generation: 395 s, 29 candidate programs, 29 ran; rc=0
+      996262921: warm  339.46 us  cold  367.62 us  max_rel_err 7.5e-02  WRONG
+      533557060: warm  387.71 us  cold  419.58 us  max_rel_err 7.5e-02  WRONG
+      55982593: warm  449.23 us  cold  484.54 us  max_rel_err 7.5e-02  WRONG
+      680022702: warm  450.11 us  cold  484.35 us  max_rel_err 7.5e-02  WRONG
+   generalsparse M=11008 K=4096 N=32 sp=90: cold 56.32 us (its warm self-timed 30.67; warm-best candidate cold 68.35), 3.24 b/w, err 0.0e+00, 20/24 candidates pass
+[11/25] gs|iid|4096x11008|50|N32
+   generation: 1557 s, 29 candidate programs, 29 ran; rc=0
+      1642130508: warm  356.32 us  cold  376.83 us  max_rel_err 1.1e-01  WRONG
+      727792661: warm  360.23 us  cold  385.02 us  max_rel_err 1.1e-01  WRONG
+      1059841457: warm  386.37 us  cold  420.77 us  max_rel_err 1.1e-01  WRONG
+      1111825283: warm 1714.19 us  cold 1899.52 us  max_rel_err 1.9e-01  WRONG
+      1307237184: warm 1880.39 us  cold 2055.39 us  max_rel_err 1.9e-01  WRONG
+      763388995: warm 2254.84 us  cold 2449.41 us  max_rel_err 1.9e-01  WRONG
+      1797712949: warm 2255.03 us  cold 2453.50 us  max_rel_err 1.9e-01  WRONG
+   generalsparse M=4096 K=11008 N=32 sp=50: cold 428.35 us (its warm self-timed 423.20; warm-best candidate cold 428.35), 16.01 b/w, err 0.0e+00, 22/29 candidates pass
+[12/25] gs|iid|4096x11008|60|N32
+   generation: 1253 s, 29 candidate programs, 29 ran; rc=0
+      1038386953: warm  281.05 us  cold  303.10 us  max_rel_err 6.7e-02  WRONG
+      167212166: warm  284.01 us  cold  308.22 us  max_rel_err 6.7e-02  WRONG
+      1309274752: warm  293.89 us  cold  340.67 us  max_rel_err 6.7e-02  WRONG
+      1494352791: warm 1370.16 us  cold 1504.26 us  max_rel_err 1.3e-01  WRONG
+      431555063: warm 1508.00 us  cold 1635.33 us  max_rel_err 1.3e-01  WRONG
+      2109541440: warm 1808.56 us  cold 1959.94 us  max_rel_err 1.3e-01  WRONG
+      1190406345: warm 1808.79 us  cold 1964.03 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=4096 K=11008 N=32 sp=60: cold 328.77 us (its warm self-timed 227.76; warm-best candidate cold 359.62), 12.81 b/w, err 0.0e+00, 22/29 candidates pass
+[13/25] gs|iid|4096x11008|70|N32
+   generation: 957 s, 29 candidate programs, 29 ran; rc=0
+      1967454048: warm  207.56 us  cold  252.93 us  max_rel_err 1.4e-02  WRONG
+      1874448739: warm  209.26 us  cold  231.42 us  max_rel_err 9.1e-02  WRONG
+      1704069191: warm  211.36 us  cold  235.49 us  max_rel_err 9.1e-02  WRONG
+      1355150564: warm 1023.84 us  cold 1114.11 us  max_rel_err 9.1e-02  WRONG
+      1473147202: warm 1135.13 us  cold 1224.70 us  max_rel_err 9.1e-02  WRONG
+      988633773: warm 1358.09 us  cold 1464.32 us  max_rel_err 9.1e-02  WRONG
+      170846681: warm 1372.32 us  cold 1472.51 us  max_rel_err 9.1e-02  WRONG
+   generalsparse M=4096 K=11008 N=32 sp=70: cold 236.54 us (its warm self-timed 159.04; warm-best candidate cold 260.10), 9.61 b/w, err 0.0e+00, 22/29 candidates pass
+[14/25] gs|iid|4096x11008|80|N32
+   generation: 673 s, 29 candidate programs, 29 ran; rc=0
+      1046577978: warm  139.91 us  cold  170.05 us  max_rel_err 2.8e-02  WRONG
+      1609188878: warm  143.18 us  cold  158.72 us  max_rel_err 2.8e-02  WRONG
+      146852287: warm  143.20 us  cold  159.74 us  max_rel_err 2.8e-02  WRONG
+      1209424542: warm  685.15 us  cold  742.40 us  max_rel_err 6.2e-02  WRONG
+      506925747: warm  765.47 us  cold  826.21 us  max_rel_err 6.2e-02  WRONG
+      173377385: warm  907.43 us  cold  977.92 us  max_rel_err 6.2e-02  WRONG
+      84315979: warm  911.70 us  cold  978.94 us  max_rel_err 6.2e-02  WRONG
+   generalsparse M=4096 K=11008 N=32 sp=80: cold 158.72 us (its warm self-timed 105.54; warm-best candidate cold 184.32), 6.41 b/w, err 0.0e+00, 22/29 candidates pass
+[15/25] gs|iid|4096x11008|90|N32
+   generation: 389 s, 29 candidate programs, 29 ran; rc=0
+      1487284516: warm   71.83 us  cold   88.90 us  max_rel_err 1.5e-01  WRONG
+      559939178: warm   74.54 us  cold   83.97 us  max_rel_err 1.5e-01  WRONG
+      1024205346: warm   75.00 us  cold   84.99 us  max_rel_err 1.5e-01  WRONG
+      1349839046: warm  347.85 us  cold  376.77 us  max_rel_err 4.8e-02  WRONG
+      1657430856: warm  392.52 us  cold  424.96 us  max_rel_err 4.8e-02  WRONG
+      2095285182: warm  455.96 us  cold  491.52 us  max_rel_err 4.8e-02  WRONG
+      265348139: warm  457.10 us  cold  492.54 us  max_rel_err 4.8e-02  WRONG
+   generalsparse M=4096 K=11008 N=32 sp=90: cold 74.75 us (its warm self-timed 55.01; warm-best candidate cold 87.04), 3.21 b/w, err 0.0e+00, 22/29 candidates pass
+[16/25] gs|iid|16384x4096|50|N32
+   generation: 2490 s, 29 candidate programs, 29 ran; rc=0
+      2239934: warm  507.17 us  cold  525.31 us  max_rel_err 1.3e-01  WRONG
+      2074906336: warm  510.68 us  cold  534.53 us  max_rel_err 1.3e-01  WRONG
+      1289525392: warm  535.75 us  cold  559.10 us  max_rel_err 1.3e-01  WRONG
+      140315759: warm 2480.64 us  cold 2695.17 us  max_rel_err 2.4e-01  WRONG
+      554914646: warm 2738.82 us  cold 2957.31 us  max_rel_err 2.4e-01  WRONG
+      1907097746: warm 3301.98 us  cold 3578.88 us  max_rel_err 2.4e-01  WRONG
+      1505405113: warm 3305.52 us  cold 3577.54 us  max_rel_err 2.4e-01  WRONG
+   generalsparse M=16384 K=4096 N=32 sp=50: cold 519.04 us (its warm self-timed 520.53; warm-best candidate cold 519.04), 16.03 b/w, err 0.0e+00, 22/29 candidates pass
+[17/25] gs|iid|16384x4096|60|N32
+   generation: 2550 s, 29 candidate programs, 29 ran; rc=0
+      2008581084: warm  409.79 us  cold  425.63 us  max_rel_err 1.6e-02  WRONG
+      1282529663: warm  412.11 us  cold  432.35 us  max_rel_err 1.6e-02  WRONG
+      736495058: warm  433.86 us  cold  451.58 us  max_rel_err 1.6e-02  WRONG
+      730825065: warm 1985.68 us  cold 2154.14 us  max_rel_err 1.3e-01  WRONG
+      1186851316: warm 2202.39 us  cold 2377.47 us  max_rel_err 1.3e-01  WRONG
+      1672658389: warm 2633.96 us  cold 2852.86 us  max_rel_err 1.3e-01  WRONG
+      1501872291: warm 2645.66 us  cold 2862.08 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=32 sp=60: cold 397.31 us (its warm self-timed 392.53; warm-best candidate cold 397.31), 12.83 b/w, err 0.0e+00, 22/29 candidates pass
+[18/25] gs|iid|16384x4096|70|N32
+   generation: 1940 s, 29 candidate programs, 29 ran; rc=0
+      485979158: warm  312.96 us  cold  327.68 us  max_rel_err 6.4e-02  WRONG
+      649358668: warm  315.03 us  cold  332.80 us  max_rel_err 6.4e-02  WRONG
+      368332493: warm  330.90 us  cold  336.90 us  max_rel_err 6.4e-02  WRONG
+      1516563261: warm 1497.08 us  cold 1619.97 us  max_rel_err 2.5e-01  WRONG
+      1736361316: warm 1660.29 us  cold 1793.02 us  max_rel_err 2.5e-01  WRONG
+      477150075: warm 1989.32 us  cold 2153.09 us  max_rel_err 2.5e-01  WRONG
+      1459672852: warm 1993.63 us  cold 2155.52 us  max_rel_err 2.5e-01  WRONG
+   generalsparse M=16384 K=4096 N=32 sp=70: cold 291.81 us (its warm self-timed 261.69; warm-best candidate cold 334.11), 9.63 b/w, err 0.0e+00, 22/29 candidates pass
+[19/25] gs|iid|16384x4096|80|N32
+   generation: 1321 s, 29 candidate programs, 29 ran; rc=0
+      90131296: warm  997.05 us  cold 1073.54 us  max_rel_err 1.3e-01  WRONG
+      1759016979: warm 1109.07 us  cold 1197.06 us  max_rel_err 1.3e-01  WRONG
+      1062771992: warm 1329.10 us  cold 1431.55 us  max_rel_err 1.3e-01  WRONG
+      1191497762: warm 1333.45 us  cold 1441.79 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=32 sp=80: cold 174.08 us (its warm self-timed 169.29; warm-best candidate cold 199.68), 6.43 b/w, err 0.0e+00, 20/24 candidates pass
+[20/25] gs|iid|16384x4096|90|N32
+   generation: 724 s, 29 candidate programs, 29 ran; rc=0
+      1157658600: warm  502.45 us  cold  543.36 us  max_rel_err 4.3e-01  WRONG
+      1492468305: warm  571.11 us  cold  616.45 us  max_rel_err 4.3e-01  WRONG
+      761208951: warm  667.88 us  cold  719.87 us  max_rel_err 4.3e-01  WRONG
+      1106675645: warm  669.34 us  cold  720.90 us  max_rel_err 4.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=32 sp=90: cold 79.87 us (its warm self-timed 85.82; warm-best candidate cold 87.04), 3.23 b/w, err 0.0e+00, 19/23 candidates pass
+[21/25] gs|iid|4096x16384|50|N32
+   generation: 3183 s, 29 candidate programs, 29 ran; rc=0
+      2373555: warm  532.64 us  cold  564.22 us  max_rel_err 6.8e-02  WRONG
+      997529976: warm  537.89 us  cold  574.46 us  max_rel_err 6.8e-02  WRONG
+      29644993: warm  577.39 us  cold  649.22 us  max_rel_err 8.4e-02  WRONG
+      1180862799: warm 2572.28 us  cold 2911.30 us  max_rel_err 1.2e-01  WRONG
+      1854851525: warm 2790.53 us  cold 3151.87 us  max_rel_err 1.2e-01  WRONG
+      1579425005: warm 3373.96 us  cold 3678.21 us  max_rel_err 1.2e-01  WRONG
+      787320246: warm 3375.56 us  cold 3696.42 us  max_rel_err 1.2e-01  WRONG
+   generalsparse M=4096 K=16384 N=32 sp=50: cold 616.64 us (its warm self-timed 611.43; warm-best candidate cold 616.64), 16.01 b/w, err 0.0e+00, 22/29 candidates pass
+[22/25] gs|iid|4096x16384|60|N32
+   generation: 2562 s, 29 candidate programs, 29 ran; rc=0
+      1207466572: warm  425.75 us  cold  447.49 us  max_rel_err 1.7e-01  WRONG
+      345585667: warm  431.14 us  cold  456.70 us  max_rel_err 1.7e-01  WRONG
+      1016610964: warm  464.79 us  cold  517.12 us  max_rel_err 1.0e-01  WRONG
+      564410835: warm 2055.02 us  cold 2296.83 us  max_rel_err 6.5e-02  WRONG
+      551361811: warm 2242.42 us  cold 2505.73 us  max_rel_err 6.5e-02  WRONG
+      617402101: warm 2700.12 us  cold 2946.98 us  max_rel_err 6.5e-02  WRONG
+      1944264270: warm 2702.89 us  cold 2935.81 us  max_rel_err 6.5e-02  WRONG
+   generalsparse M=4096 K=16384 N=32 sp=60: cold 495.65 us (its warm self-timed 490.85; warm-best candidate cold 495.65), 12.81 b/w, err 0.0e+00, 22/29 candidates pass
+[23/25] gs|iid|4096x16384|70|N32
+   generation: 1948 s, 29 candidate programs, 29 ran; rc=0
+      1574827864: warm  323.06 us  cold  343.04 us  max_rel_err 8.4e-02  WRONG
+      63041307: warm  325.99 us  cold  347.30 us  max_rel_err 8.4e-02  WRONG
+      2073022756: warm  351.67 us  cold  383.74 us  max_rel_err 3.1e-02  WRONG
+      1552476014: warm 1540.84 us  cold 1699.84 us  max_rel_err 1.2e-01  WRONG
+      1755452287: warm 1688.08 us  cold 1845.25 us  max_rel_err 1.2e-01  WRONG
+      1001279312: warm 2026.10 us  cold 2202.46 us  max_rel_err 1.2e-01  WRONG
+      273606406: warm 2031.50 us  cold 2199.90 us  max_rel_err 1.2e-01  WRONG
+   generalsparse M=4096 K=16384 N=32 sp=70: cold 372.74 us (its warm self-timed 296.74; warm-best candidate cold 372.74), 9.61 b/w, err 0.0e+00, 22/29 candidates pass
+[24/25] gs|iid|4096x16384|80|N32
+   generation: 1314 s, 29 candidate programs, 29 ran; rc=0
+      1416692963: warm  209.45 us  cold  232.19 us  max_rel_err 1.0e-01  WRONG
+      1687818055: warm  210.02 us  cold  259.07 us  max_rel_err 1.0e-01  WRONG
+      17991871: warm  212.29 us  cold  233.47 us  max_rel_err 1.0e-01  WRONG
+      1514220518: warm 1022.79 us  cold 1112.06 us  max_rel_err 6.8e-02  WRONG
+      1792713100: warm 1130.34 us  cold 1222.66 us  max_rel_err 6.8e-02  WRONG
+      35916451: warm 1351.20 us  cold 1459.20 us  max_rel_err 6.8e-02  WRONG
+      163655687: warm 1359.23 us  cold 1470.46 us  max_rel_err 6.8e-02  WRONG
+   generalsparse M=4096 K=16384 N=32 sp=80: cold 243.71 us (its warm self-timed 159.68; warm-best candidate cold 261.12), 6.41 b/w, err 0.0e+00, 22/29 candidates pass
+[25/25] gs|iid|4096x16384|90|N32
+   generation: 741 s, 29 candidate programs, 29 ran; rc=0
+      735315010: warm  106.03 us  cold  129.02 us  max_rel_err 1.7e-01  WRONG
+      1460469322: warm  107.86 us  cold  120.54 us  max_rel_err 1.4e-01  WRONG
+      1121724970: warm  108.73 us  cold  121.63 us  max_rel_err 1.4e-01  WRONG
+      1471205495: warm  514.23 us  cold  558.08 us  max_rel_err 1.8e-01  WRONG
+      260101202: warm  578.39 us  cold  624.00 us  max_rel_err 1.8e-01  WRONG
+      498335876: warm  677.11 us  cold  730.11 us  max_rel_err 1.8e-01  WRONG
+      844814624: warm  683.76 us  cold  735.01 us  max_rel_err 1.8e-01  WRONG
+   generalsparse M=4096 K=16384 N=32 sp=90: cold 111.62 us (its warm self-timed 80.95; warm-best candidate cold 126.98), 3.21 b/w, err 0.0e+00, 22/29 candidates pass
+new-baselines sweep done
+25 invocations, 611 already done
+[1/25] gs|iid|4096x4096|50|N16
+   generation: 791 s, 29 candidate programs, 29 ran; rc=0
+      716815146: warm   98.22 us  cold  111.62 us  max_rel_err 5.6e-02  WRONG
+      697038423: warm  116.83 us  cold  130.08 us  max_rel_err 2.8e-01  WRONG
+      540794299: warm  127.07 us  cold  140.67 us  max_rel_err 2.8e-01  WRONG
+      662821564: warm  154.75 us  cold  205.82 us  max_rel_err 1.2e+01  WRONG
+      1753605943: warm  199.33 us  cold  248.83 us  max_rel_err 1.2e+01  WRONG
+      309317767: warm  309.30 us  cold  351.23 us  max_rel_err 2.3e-01  WRONG
+      1531305569: warm  438.94 us  cold  485.38 us  max_rel_err 2.3e-01  WRONG
+      1346628434: warm  702.37 us  cold  762.88 us  max_rel_err 2.3e-01  WRONG
+      1051837731: warm  706.61 us  cold  766.98 us  max_rel_err 2.3e-01  WRONG
+   generalsparse M=4096 K=4096 N=16 sp=50: cold 155.65 us (its warm self-timed 141.91; warm-best candidate cold 164.86), 16.53 b/w, err 0.0e+00, 20/29 candidates pass
+[2/25] gs|iid|4096x4096|60|N16
+   generation: 648 s, 29 candidate programs, 29 ran; rc=0
+      334817051: warm   81.77 us  cold   93.18 us  max_rel_err 1.4e-01  WRONG
+      934725271: warm  102.58 us  cold  114.43 us  max_rel_err 2.4e-01  WRONG
+      1197970656: warm  127.44 us  cold  174.08 us  max_rel_err 5.5e+00  WRONG
+      1262978857: warm  154.58 us  cold  196.61 us  max_rel_err 5.5e+00  WRONG
+      684464842: warm  248.93 us  cold  279.55 us  max_rel_err 4.3e-02  WRONG
+      461076838: warm  351.16 us  cold  386.08 us  max_rel_err 4.3e-02  WRONG
+      2023131463: warm  566.56 us  cold  614.40 us  max_rel_err 4.3e-02  WRONG
+      1006223691: warm  567.37 us  cold  615.20 us  max_rel_err 4.3e-02  WRONG
+   generalsparse M=4096 K=4096 N=16 sp=60: cold 126.78 us (its warm self-timed 47.18; warm-best candidate cold 126.78), 12.83 b/w, err 0.0e+00, 20/28 candidates pass
+[3/25] gs|iid|4096x4096|70|N16
+   generation: 518 s, 29 candidate programs, 29 ran; rc=0
+      1824671672: warm   69.88 us  cold   78.85 us  max_rel_err 1.9e-01  WRONG
+      227491976: warm  115.86 us  cold  146.24 us  max_rel_err 8.3e+00  WRONG
+      2036324146: warm  128.86 us  cold  159.74 us  max_rel_err 8.3e+00  WRONG
+      1696798128: warm  190.31 us  cold  211.97 us  max_rel_err 1.3e-01  WRONG
+      513263052: warm  268.29 us  cold  292.99 us  max_rel_err 1.3e-01  WRONG
+      1206547211: warm  427.82 us  cold  462.85 us  max_rel_err 1.3e-01  WRONG
+      83637324: warm  428.79 us  cold  464.58 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=4096 K=4096 N=16 sp=70: cold 97.28 us (its warm self-timed 38.28; warm-best candidate cold 97.28), 9.63 b/w, err 0.0e+00, 20/27 candidates pass
+[4/25] gs|iid|4096x4096|80|N16
+   generation: 378 s, 29 candidate programs, 29 ran; rc=0
+      228698538: warm   79.52 us  cold  108.86 us  max_rel_err 7.1e+00  WRONG
+      1622984143: warm   93.45 us  cold  121.86 us  max_rel_err 7.1e+00  WRONG
+      604240829: warm  130.02 us  cold  143.36 us  max_rel_err 2.4e-01  WRONG
+      1672645452: warm  181.91 us  cold  198.62 us  max_rel_err 2.4e-01  WRONG
+      1644251077: warm  288.93 us  cold  312.51 us  max_rel_err 2.4e-01  WRONG
+      889408743: warm  289.47 us  cold  313.38 us  max_rel_err 2.4e-01  WRONG
+   generalsparse M=4096 K=4096 N=16 sp=80: cold 66.82 us (its warm self-timed 28.27; warm-best candidate cold 66.82), 6.43 b/w, err 0.0e+00, 20/26 candidates pass
+[5/25] gs|iid|4096x4096|90|N16
+   generation: 245 s, 29 candidate programs, 29 ran; rc=0
+      112213694: warm   45.56 us  cold   63.49 us  max_rel_err 2.9e+00  WRONG
+      1087807127: warm   46.88 us  cold   64.51 us  max_rel_err 2.9e+00  WRONG
+      785688627: warm   68.20 us  cold   75.78 us  max_rel_err 4.2e-01  WRONG
+      1184287584: warm   93.97 us  cold  103.42 us  max_rel_err 4.2e-01  WRONG
+      1573968117: warm  147.13 us  cold  160.77 us  max_rel_err 4.2e-01  WRONG
+      1669267719: warm  147.95 us  cold  160.77 us  max_rel_err 4.2e-01  WRONG
+   generalsparse M=4096 K=4096 N=16 sp=90: cold 33.79 us (its warm self-timed 19.30; warm-best candidate cold 33.79), 3.23 b/w, err 0.0e+00, 20/26 candidates pass
+[6/25] gs|iid|11008x4096|50|N16
+   generation: 1977 s, 29 candidate programs, 29 ran; rc=0
+      1710831366: warm  279.08 us  cold  295.94 us  max_rel_err 1.6e-01  WRONG
+      1865896258: warm  312.96 us  cold  336.22 us  max_rel_err 1.6e-01  WRONG
+      756332420: warm  337.48 us  cold  362.50 us  max_rel_err 1.6e-01  WRONG
+      835896579: warm  464.04 us  cold  563.20 us  max_rel_err 1.0e+01  WRONG
+      2080059697: warm  629.25 us  cold  736.26 us  max_rel_err 1.0e+01  WRONG
+      353725987: warm  834.12 us  cold  930.82 us  max_rel_err 8.7e-02  WRONG
+      1987298634: warm 1174.86 us  cold 1289.22 us  max_rel_err 8.7e-02  WRONG
+      1468908321: warm 1888.90 us  cold 2042.69 us  max_rel_err 8.7e-02  WRONG
+      1024821984: warm 1895.21 us  cold 2049.02 us  max_rel_err 8.7e-02  WRONG
+   generalsparse M=11008 K=4096 N=16 sp=50: cold 361.47 us (its warm self-timed 354.28; warm-best candidate cold 361.47), 16.04 b/w, err 0.0e+00, 20/29 candidates pass
+[7/25] gs|iid|11008x4096|60|N16
+   generation: 1600 s, 29 candidate programs, 29 ran; rc=0
+      621809345: warm  226.02 us  cold  244.74 us  max_rel_err 1.7e-01  WRONG
+      643264477: warm  260.68 us  cold  281.60 us  max_rel_err 2.4e-01  WRONG
+      758801304: warm  275.20 us  cold  296.96 us  max_rel_err 2.4e-01  WRONG
+      578948907: warm  354.14 us  cold  441.18 us  max_rel_err 9.0e+00  WRONG
+      440886797: warm  494.17 us  cold  579.58 us  max_rel_err 9.0e+00  WRONG
+      628848556: warm  670.84 us  cold  740.35 us  max_rel_err 7.4e-02  WRONG
+      1672115364: warm  946.31 us  cold 1036.61 us  max_rel_err 7.4e-02  WRONG
+      579023579: warm 1518.59 us  cold 1650.78 us  max_rel_err 7.4e-02  WRONG
+      1190864228: warm 1525.52 us  cold 1658.88 us  max_rel_err 7.4e-02  WRONG
+   generalsparse M=11008 K=4096 N=16 sp=60: cold 291.84 us (its warm self-timed 82.04; warm-best candidate cold 291.84), 12.84 b/w, err 0.0e+00, 20/29 candidates pass
+[8/25] gs|iid|11008x4096|70|N16
+   generation: 1218 s, 29 candidate programs, 29 ran; rc=0
+      1910557298: warm  167.23 us  cold  184.32 us  max_rel_err 1.8e-02  WRONG
+      874856923: warm  197.45 us  cold  216.06 us  max_rel_err 1.8e-02  WRONG
+      1465109967: warm  264.00 us  cold  335.87 us  max_rel_err 7.8e+00  WRONG
+      698562373: warm  358.86 us  cold  417.79 us  max_rel_err 7.8e+00  WRONG
+   generalsparse M=11008 K=4096 N=16 sp=70: cold 214.02 us (its warm self-timed 47.48; warm-best candidate cold 214.02), 9.64 b/w, err 0.0e+00, 24/28 candidates pass
+[9/25] gs|iid|11008x4096|80|N16
+   generation: 853 s, 29 candidate programs, 29 ran; rc=0
+      2121515674: warm  188.30 us  cold  232.45 us  max_rel_err 4.2e+00  WRONG
+      1644378351: warm  238.74 us  cold  278.53 us  max_rel_err 4.2e+00  WRONG
+      477682322: warm  337.34 us  cold  370.69 us  max_rel_err 8.3e-02  WRONG
+      1106072320: warm  475.83 us  cold  517.12 us  max_rel_err 8.3e-02  WRONG
+      1903796992: warm  763.84 us  cold  825.70 us  max_rel_err 8.3e-02  WRONG
+      344003101: warm  766.81 us  cold  829.44 us  max_rel_err 8.3e-02  WRONG
+   generalsparse M=11008 K=4096 N=16 sp=80: cold 135.17 us (its warm self-timed 39.02; warm-best candidate cold 135.46), 6.43 b/w, err 0.0e+00, 20/26 candidates pass
+[10/25] gs|iid|11008x4096|90|N16
+   generation: 488 s, 29 candidate programs, 29 ran; rc=0
+      1414633870: warm   77.56 us  cold   86.05 us  max_rel_err 1.2e-01  WRONG
+      879975443: warm  115.88 us  cold  145.41 us  max_rel_err 2.5e+00  WRONG
+      403798421: warm  136.72 us  cold  163.52 us  max_rel_err 2.5e+00  WRONG
+      844377052: warm  174.33 us  cold  191.49 us  max_rel_err 7.5e-02  WRONG
+      1944022359: warm  243.21 us  cold  264.19 us  max_rel_err 7.5e-02  WRONG
+      592852526: warm  388.19 us  cold  419.84 us  max_rel_err 7.5e-02  WRONG
+      1086926600: warm  388.31 us  cold  419.84 us  max_rel_err 7.5e-02  WRONG
+   generalsparse M=11008 K=4096 N=16 sp=90: cold 55.39 us (its warm self-timed 25.02; warm-best candidate cold 56.32), 3.23 b/w, err 0.0e+00, 20/27 candidates pass
+[11/25] gs|iid|4096x11008|50|N16
+   generation: 2001 s, 29 candidate programs, 29 ran; rc=0
+      1998224578: warm  302.59 us  cold  327.42 us  max_rel_err 1.1e-01  WRONG
+      1562161902: warm  316.44 us  cold  344.06 us  max_rel_err 1.1e-01  WRONG
+      736781795: warm  342.95 us  cold  371.94 us  max_rel_err 1.1e-01  WRONG
+      1946735508: warm  566.76 us  cold  685.73 us  max_rel_err 7.9e+00  WRONG
+      727346615: warm  644.83 us  cold  770.18 us  max_rel_err 7.9e+00  WRONG
+      1736437214: warm  917.24 us  cold 1188.86 us  max_rel_err 6.2e-02  WRONG
+      306174542: warm 1249.40 us  cold 1489.60 us  max_rel_err 6.2e-02  WRONG
+      438051721: warm 1945.24 us  cold 2170.88 us  max_rel_err 6.2e-02  WRONG
+      1825099127: warm 1948.17 us  cold 2169.86 us  max_rel_err 6.2e-02  WRONG
+   generalsparse M=4096 K=11008 N=16 sp=50: cold 436.22 us (its warm self-timed 400.85; warm-best candidate cold 436.22), 16.37 b/w, err 0.0e+00, 20/29 candidates pass
+[12/25] gs|iid|4096x11008|60|N16
+   generation: 1600 s, 29 candidate programs, 29 ran; rc=0
+      820789254: warm  244.58 us  cold  268.61 us  max_rel_err 6.7e-02  WRONG
+      382786624: warm  266.01 us  cold  290.82 us  max_rel_err 1.6e-01  WRONG
+      1262580229: warm  285.25 us  cold  311.30 us  max_rel_err 1.6e-01  WRONG
+      775761937: warm  453.28 us  cold  557.06 us  max_rel_err 9.9e+00  WRONG
+      1245356352: warm  518.31 us  cold  625.66 us  max_rel_err 9.9e+00  WRONG
+      1738366700: warm  732.73 us  cold  917.50 us  max_rel_err 5.0e-02  WRONG
+      633112984: warm 1000.46 us  cold 1171.14 us  max_rel_err 5.0e-02  WRONG
+      469033546: warm 1561.52 us  cold 1733.63 us  max_rel_err 5.0e-02  WRONG
+      926291395: warm 1563.18 us  cold 1730.56 us  max_rel_err 5.0e-02  WRONG
+   generalsparse M=4096 K=11008 N=16 sp=60: cold 358.05 us (its warm self-timed 329.72; warm-best candidate cold 367.81), 13.11 b/w, err 0.0e+00, 20/29 candidates pass
+[13/25] gs|iid|4096x11008|70|N16
+   generation: 1220 s, 29 candidate programs, 29 ran; rc=0
+      1507656360: warm  188.31 us  cold  207.87 us  max_rel_err 9.1e-02  WRONG
+      472936003: warm  204.97 us  cold  225.18 us  max_rel_err 4.3e-02  WRONG
+      590455293: warm  220.43 us  cold  241.79 us  max_rel_err 4.3e-02  WRONG
+      446556749: warm  343.61 us  cold  408.64 us  max_rel_err 5.1e+00  WRONG
+      1065112324: warm  397.89 us  cold  472.06 us  max_rel_err 5.1e+00  WRONG
+   generalsparse M=4096 K=11008 N=16 sp=70: cold 270.62 us (its warm self-timed 246.41; warm-best candidate cold 271.36), 9.86 b/w, err 0.0e+00, 24/29 candidates pass
+[14/25] gs|iid|4096x11008|80|N16
+   generation: 852 s, 29 candidate programs, 29 ran; rc=0
+      878888744: warm  128.66 us  cold  143.36 us  max_rel_err 2.8e-02  WRONG
+      1552267907: warm  146.24 us  cold  159.74 us  max_rel_err 6.9e-02  WRONG
+      128366374: warm  157.48 us  cold  171.01 us  max_rel_err 6.9e-02  WRONG
+      1738807631: warm  229.19 us  cold  280.58 us  max_rel_err 1.2e+01  WRONG
+      189051701: warm  259.81 us  cold  315.39 us  max_rel_err 1.2e+01  WRONG
+      552914083: warm  359.18 us  cold  414.05 us  max_rel_err 6.2e-02  WRONG
+      1485963159: warm  494.28 us  cold  549.66 us  max_rel_err 6.2e-02  WRONG
+      1502390857: warm  778.05 us  cold  846.85 us  max_rel_err 6.2e-02  WRONG
+      2103955531: warm  780.57 us  cold  848.90 us  max_rel_err 6.2e-02  WRONG
+   generalsparse M=4096 K=11008 N=16 sp=80: cold 176.13 us (its warm self-timed 63.49; warm-best candidate cold 176.13), 6.41 b/w, err 0.0e+00, 20/29 candidates pass
+[15/25] gs|iid|4096x11008|90|N16
+   generation: 480 s, 29 candidate programs, 29 ran; rc=0
+      176668980: warm   71.80 us  cold   78.85 us  max_rel_err 1.5e-01  WRONG
+      46735756: warm  114.86 us  cold  148.48 us  max_rel_err 5.4e+00  WRONG
+      19771262: warm  124.76 us  cold  157.70 us  max_rel_err 5.4e+00  WRONG
+      1539900498: warm  181.09 us  cold  199.68 us  max_rel_err 4.8e-02  WRONG
+      1584340577: warm  248.62 us  cold  272.19 us  max_rel_err 4.8e-02  WRONG
+      1323941791: warm  392.36 us  cold  425.02 us  max_rel_err 4.8e-02  WRONG
+      515245167: warm  392.87 us  cold  425.98 us  max_rel_err 4.8e-02  WRONG
+   generalsparse M=4096 K=11008 N=16 sp=90: cold 87.04 us (its warm self-timed 40.14; warm-best candidate cold 87.04), 3.21 b/w, err 0.0e+00, 20/27 candidates pass
+[16/25] gs|iid|16384x4096|50|N16
+   generation: 2400 s, 29 candidate programs, 29 ran; rc=0
+      1508132217: warm  392.68 us  cold  412.99 us  max_rel_err 1.3e-01  WRONG
+      1369820229: warm  489.08 us  cold  524.48 us  max_rel_err 3.4e-01  WRONG
+      585850895: warm  524.07 us  cold  562.46 us  max_rel_err 3.4e-01  WRONG
+      657964012: warm  691.61 us  cold  849.92 us  max_rel_err 1.5e+01  WRONG
+      676999751: warm  904.80 us  cold 1073.15 us  max_rel_err 1.5e+01  WRONG
+      780875174: warm 1239.58 us  cold 1391.62 us  max_rel_err 1.2e-01  WRONG
+      103520704: warm 1745.90 us  cold 1927.17 us  max_rel_err 1.2e-01  WRONG
+      828323642: warm 2801.86 us  cold 3050.59 us  max_rel_err 1.2e-01  WRONG
+      2070859705: warm 2814.31 us  cold 3064.83 us  max_rel_err 1.2e-01  WRONG
+   generalsparse M=16384 K=4096 N=16 sp=50: cold 528.77 us (its warm self-timed 525.46; warm-best candidate cold 528.77), 16.03 b/w, err 0.0e+00, 20/29 candidates pass
+[17/25] gs|iid|16384x4096|60|N16
+   generation: 1600 s, 29 candidate programs, 29 ran; rc=0
+      1741583099: warm  340.83 us  cold  364.93 us  max_rel_err 1.6e-02  WRONG
+      2071554235: warm  378.62 us  cold  409.60 us  max_rel_err 1.6e-02  WRONG
+      1072731962: warm  553.61 us  cold  679.94 us  max_rel_err 7.9e+00  WRONG
+      1243008409: warm  734.60 us  cold  850.94 us  max_rel_err 7.9e+00  WRONG
+      1895526092: warm  999.02 us  cold 1110.37 us  max_rel_err 1.3e-01  WRONG
+      1392806449: warm 1407.68 us  cold 1543.17 us  max_rel_err 1.3e-01  WRONG
+      294025661: warm 2244.83 us  cold 2440.54 us  max_rel_err 1.3e-01  WRONG
+      1223742811: warm 2256.10 us  cold 2453.50 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=16 sp=60: cold 427.01 us (its warm self-timed 425.41; warm-best candidate cold 429.06), 12.84 b/w, err 0.0e+00, 20/28 candidates pass
+[18/25] gs|iid|16384x4096|70|N16
+   generation: 1233 s, 29 candidate programs, 29 ran; rc=0
+      1773681250: warm  269.28 us  cold  286.72 us  max_rel_err 6.4e-02  WRONG
+      1966489448: warm  304.62 us  cold  326.66 us  max_rel_err 6.4e-02  WRONG
+      2125526504: warm  428.50 us  cold  519.17 us  max_rel_err 1.1e+01  WRONG
+      716327603: warm  559.63 us  cold  639.36 us  max_rel_err 1.1e+01  WRONG
+   generalsparse M=16384 K=4096 N=16 sp=70: cold 316.42 us (its warm self-timed 232.00; warm-best candidate cold 323.58), 9.63 b/w, err 0.0e+00, 24/28 candidates pass
+[19/25] gs|iid|16384x4096|80|N16
+   generation: 848 s, 29 candidate programs, 29 ran; rc=0
+      2069481011: warm  296.59 us  cold  368.64 us  max_rel_err 5.1e+00  WRONG
+      1899540598: warm  380.63 us  cold  441.50 us  max_rel_err 5.1e+00  WRONG
+      1958976893: warm  501.27 us  cold  552.96 us  max_rel_err 1.3e-01  WRONG
+      1042151148: warm  713.64 us  cold  778.24 us  max_rel_err 1.3e-01  WRONG
+      1067539350: warm 1139.93 us  cold 1239.04 us  max_rel_err 1.3e-01  WRONG
+      592094594: warm 1149.89 us  cold 1248.26 us  max_rel_err 1.3e-01  WRONG
+   generalsparse M=16384 K=4096 N=16 sp=80: cold 200.86 us (its warm self-timed 103.77; warm-best candidate cold 206.85), 6.43 b/w, err 0.0e+00, 21/27 candidates pass
+[20/25] gs|iid|16384x4096|90|N16
+   generation: 486 s, 29 candidate programs, 29 ran; rc=0
+      429667979: warm  107.03 us  cold  117.76 us  max_rel_err 4.3e-01  WRONG
+      203185075: warm  159.92 us  cold  202.75 us  max_rel_err 3.2e+00  WRONG
+      10536851: warm  193.97 us  cold  232.86 us  max_rel_err 3.2e+00  WRONG
+      1243166158: warm  255.93 us  cold  279.55 us  max_rel_err 1.4e-01  WRONG
+      1569845116: warm  358.45 us  cold  389.12 us  max_rel_err 1.4e-01  WRONG
+      393295261: warm  573.27 us  cold  620.26 us  max_rel_err 1.4e-01  WRONG
+      213764921: warm  576.58 us  cold  622.59 us  max_rel_err 1.4e-01  WRONG
+   generalsparse M=16384 K=4096 N=16 sp=90: cold 87.04 us (its warm self-timed 48.18; warm-best candidate cold 92.16), 3.23 b/w, err 0.0e+00, 20/27 candidates pass
+[21/25] gs|iid|4096x16384|50|N16
+   generation: 2019 s, 29 candidate programs, 29 ran; rc=0
+      2013383232: warm  461.42 us  cold  498.69 us  max_rel_err 6.8e-02  WRONG
+      817688569: warm  474.41 us  cold  509.95 us  max_rel_err 6.8e-02  WRONG
+      305603146: warm  511.02 us  cold  543.74 us  max_rel_err 6.8e-02  WRONG
+      1548452035: warm  889.55 us  cold 1029.12 us  max_rel_err 4.8e+00  WRONG
+      835993: warm 1000.38 us  cold 1147.10 us  max_rel_err 4.8e+00  WRONG
+      1285732618: warm 1399.26 us  cold 2016.00 us  max_rel_err 6.0e-02  WRONG
+      339985017: warm 1895.32 us  cold 2404.35 us  max_rel_err 6.0e-02  WRONG
+      41526587: warm 2929.11 us  cold 3341.31 us  max_rel_err 6.0e-02  WRONG
+      1095689575: warm 2945.60 us  cold 3323.90 us  max_rel_err 6.0e-02  WRONG
+   generalsparse M=4096 K=16384 N=16 sp=50: cold 657.41 us (its warm self-timed 650.83; warm-best candidate cold 666.62), 16.01 b/w, err 0.0e+00, 20/29 candidates pass
+[22/25] gs|iid|4096x16384|60|N16
+   generation: 1623 s, 29 candidate programs, 29 ran; rc=0
+      1744755270: warm  378.69 us  cold  411.65 us  max_rel_err 1.7e-01  WRONG
+      700443456: warm  395.37 us  cold  429.82 us  max_rel_err 1.7e-01  WRONG
+      963320761: warm  423.85 us  cold  460.06 us  max_rel_err 1.7e-01  WRONG
+      1905441766: warm  714.35 us  cold  839.68 us  max_rel_err 6.6e+00  WRONG
+      956577622: warm  803.53 us  cold  936.22 us  max_rel_err 6.6e+00  WRONG
+      1900669649: warm 1117.01 us  cold 1532.93 us  max_rel_err 6.5e-02  WRONG
+      1570625660: warm 1514.53 us  cold 1875.97 us  max_rel_err 6.5e-02  WRONG
+      811159359: warm 2340.24 us  cold 2654.21 us  max_rel_err 6.5e-02  WRONG
+      959974308: warm 2354.11 us  cold 2648.06 us  max_rel_err 6.5e-02  WRONG
+   generalsparse M=4096 K=16384 N=16 sp=60: cold 542.72 us (its warm self-timed 493.48; warm-best candidate cold 542.72), 13.08 b/w, err 0.0e+00, 20/29 candidates pass
+[23/25] gs|iid|4096x16384|70|N16
+   generation: 1250 s, 29 candidate programs, 29 ran; rc=0
+      180334331: warm  289.72 us  cold  316.13 us  max_rel_err 8.4e-02  WRONG
+      397825718: warm  308.22 us  cold  335.10 us  max_rel_err 8.4e-02  WRONG
+      177968429: warm  330.22 us  cold  358.40 us  max_rel_err 8.4e-02  WRONG
+      1494207312: warm  530.43 us  cold  647.17 us  max_rel_err 7.6e+00  WRONG
+      1002821209: warm  596.00 us  cold  718.85 us  max_rel_err 7.6e+00  WRONG
+   generalsparse M=4096 K=16384 N=16 sp=70: cold 404.48 us (its warm self-timed 369.72; warm-best candidate cold 409.50), 9.83 b/w, err 0.0e+00, 24/29 candidates pass
+[24/25] gs|iid|4096x16384|80|N16
+   generation: 848 s, 29 candidate programs, 29 ran; rc=0
+      1085178674: warm  197.00 us  cold  222.02 us  max_rel_err 1.0e-01  WRONG
+      1909752959: warm  208.56 us  cold  227.58 us  max_rel_err 1.0e-01  WRONG
+      935690276: warm  225.50 us  cold  244.74 us  max_rel_err 1.0e-01  WRONG
+      241175182: warm  360.44 us  cold  428.96 us  max_rel_err 5.5e+00  WRONG
+      69496430: warm  402.77 us  cold  475.14 us  max_rel_err 5.5e+00  WRONG
+      443478918: warm  540.86 us  cold  650.24 us  max_rel_err 6.8e-02  WRONG
+      589484293: warm  743.76 us  cold  843.78 us  max_rel_err 6.8e-02  WRONG
+      320958516: warm 1162.76 us  cold 1272.83 us  max_rel_err 6.8e-02  WRONG
+      1987776184: warm 1167.82 us  cold 1274.88 us  max_rel_err 6.8e-02  WRONG
+   generalsparse M=4096 K=16384 N=16 sp=80: cold 268.29 us (its warm self-timed 92.69; warm-best candidate cold 270.34), 6.41 b/w, err 0.0e+00, 20/29 candidates pass
+[25/25] gs|iid|4096x16384|90|N16
+   generation: 474 s, 29 candidate programs, 29 ran; rc=0
+      375253679: warm  100.94 us  cold  112.58 us  max_rel_err 1.4e-01  WRONG
+      992279995: warm  174.41 us  cold  218.43 us  max_rel_err 6.9e+00  WRONG
+      1569626441: warm  190.99 us  cold  235.52 us  max_rel_err 6.9e+00  WRONG
+      813724688: warm  269.96 us  cold  303.30 us  max_rel_err 8.0e-02  WRONG
+      1751101042: warm  371.12 us  cold  407.55 us  max_rel_err 8.0e-02  WRONG
+      427134493: warm  583.17 us  cold  632.83 us  max_rel_err 8.0e-02  WRONG
+      1002327540: warm  583.78 us  cold  633.86 us  max_rel_err 8.0e-02  WRONG
+   generalsparse M=4096 K=16384 N=16 sp=90: cold 129.02 us (its warm self-timed 53.20; warm-best candidate cold 129.02), 3.21 b/w, err 0.0e+00, 20/27 candidates pass
+new-baselines sweep done
+== 5. final merge + results regeneration
+1930 rows -> results/baselines.csv; BASELINES.md written
+BASELINES_REAL.md written
+1930 rows -> results/baselines.csv; BASELINES.md written
+wrote /home/shehroz/sparse_llm/research/results/RESULTS.md tables: 12 figures: 14
+96_gs_rerun done Sun Nov 29 05:34:38 AM +03 2026

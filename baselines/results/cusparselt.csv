@@ -1,0 +1,76 @@
+kernel,source,M,K,N,sparsity,us_median,us_p10,us_p90,format_bits_per_weight,effective_GBps,dense_equiv_GBps,sm_clock_MHz,notes
+cublas_dense_fp16,torch,4096,4096,1,0,40.96,40.83,41.98,16.000,819.2,819.2,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,4096,2,0,41.89,40.96,41.98,16.000,801.1,801.1,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,4096,4,0,42.11,41.98,43.01,16.000,796.8,796.8,2610,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,4096,8,0,41.98,40.96,41.98,16.000,799.2,799.2,2610,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,4096,8,50,46.08,45.06,47.01,9.000,409.6,728.2,2670,torch default alg;max_rel_err=9.7e-04
+cusparselt_24_best,official,4096,4096,8,50,31.74,31.71,33.47,9.000,594.6,1057.0,2535,alg search -> 2;max_rel_err=9.7e-04
+cutlass_24,official,4096,4096,8,50,58.08,57.34,58.59,9.000,325.0,577.7,2535,torch CUTLASS backend;max_rel_err=9.7e-04
+cublas_dense_fp16,torch,4096,4096,16,0,41.79,40.96,41.98,16.000,802.9,802.9,2535,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,4096,16,50,46.14,45.86,47.10,9.000,409.0,727.2,2535,torch default alg;max_rel_err=4.7e-04
+cusparselt_24_best,official,4096,4096,16,50,31.74,31.01,33.06,9.000,594.6,1057.0,2565,alg search -> 2;max_rel_err=4.7e-04
+cutlass_24,official,4096,4096,16,50,57.34,57.34,58.37,9.000,329.1,585.1,2595,torch CUTLASS backend;max_rel_err=4.7e-04
+cublas_dense_fp16,torch,4096,4096,32,0,42.14,41.98,43.01,16.000,796.2,796.2,2595,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,4096,32,50,50.18,48.93,50.24,9.000,376.2,668.7,2670,torch default alg;max_rel_err=9.7e-04
+cusparselt_24_best,official,4096,4096,32,50,31.74,30.72,32.77,9.000,594.6,1057.0,2670,alg search -> 2;max_rel_err=9.7e-04
+cutlass_24,official,4096,4096,32,50,57.34,56.58,58.37,9.000,329.1,585.1,2670,torch CUTLASS backend;max_rel_err=9.7e-04
+cublas_dense_fp16,torch,11008,4096,1,0,98.30,98.30,99.20,16.000,917.3,917.3,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,11008,4096,2,0,110.59,110.53,111.62,16.000,815.4,815.4,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,11008,4096,4,0,110.59,109.57,111.62,16.000,815.4,815.4,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,11008,4096,8,0,111.62,110.59,112.90,16.000,807.9,807.9,2610,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,11008,4096,8,50,66.56,66.56,67.58,9.000,762.1,1354.8,2610,torch default alg;max_rel_err=4.6e-04
+cusparselt_24_best,official,11008,4096,8,50,62.11,61.44,62.46,9.000,816.7,1451.9,2550,alg search -> 2;max_rel_err=4.6e-04
+cutlass_24,official,11008,4096,8,50,65.73,65.54,66.56,9.000,771.7,1372.0,2550,torch CUTLASS backend;max_rel_err=4.6e-04
+cublas_dense_fp16,torch,11008,4096,16,0,99.42,99.33,100.35,16.000,907.0,907.0,2640,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,11008,4096,16,50,67.58,66.56,68.48,9.000,750.5,1334.3,2535,torch default alg;max_rel_err=4.6e-04
+cusparselt_24_best,official,11008,4096,16,50,62.05,61.44,62.46,9.000,817.5,1453.4,2535,alg search -> 2;max_rel_err=4.6e-04
+cutlass_24,official,11008,4096,16,50,65.54,64.51,66.21,9.000,774.0,1376.0,2700,torch CUTLASS backend;max_rel_err=4.6e-04
+cublas_dense_fp16,torch,11008,4096,32,0,100.35,100.35,101.38,16.000,898.6,898.6,2565,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,11008,4096,32,50,67.58,66.56,68.61,9.000,750.5,1334.3,2565,torch default alg;max_rel_err=4.5e-04
+cusparselt_24_best,official,11008,4096,32,50,62.46,61.44,62.50,9.000,812.1,1443.7,2535,alg search -> 2;max_rel_err=4.5e-04
+cutlass_24,official,11008,4096,32,50,65.54,64.51,66.56,9.000,774.0,1376.0,2535,torch CUTLASS backend;max_rel_err=4.5e-04
+cublas_dense_fp16,torch,4096,11008,1,0,99.58,99.33,100.35,16.000,905.5,905.5,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,11008,2,0,101.38,101.25,102.40,16.000,889.5,889.5,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,11008,4,0,101.38,100.77,101.70,16.000,889.5,889.5,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,11008,8,0,108.54,107.62,108.93,16.000,830.8,830.8,2670,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,11008,8,50,118.78,117.76,119.81,9.000,427.0,759.2,2535,torch default alg;max_rel_err=6.2e-04
+cusparselt_24_best,official,4096,11008,8,50,77.98,77.82,78.85,9.000,650.5,1156.4,2535,alg search -> 2;max_rel_err=6.2e-04
+cutlass_24,official,4096,11008,8,50,143.36,142.53,148.80,9.000,353.8,629.0,2535,torch CUTLASS backend;max_rel_err=6.2e-04
+cublas_dense_fp16,torch,4096,11008,16,0,108.54,108.29,109.57,16.000,830.8,830.8,2535,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,11008,16,50,119.81,118.78,121.86,9.000,423.4,752.7,2535,torch default alg;max_rel_err=5.5e-04
+cusparselt_24_best,official,4096,11008,16,50,76.80,74.75,77.82,9.000,660.5,1174.2,2565,alg search -> 2;max_rel_err=5.5e-04
+cutlass_24,official,4096,11008,16,50,143.36,142.40,145.41,9.000,353.8,629.0,2565,torch CUTLASS backend;max_rel_err=5.5e-04
+cublas_dense_fp16,torch,4096,11008,32,0,106.50,106.34,107.52,16.000,846.8,846.8,2640,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,11008,32,50,124.93,123.14,127.17,9.000,406.0,721.8,2625,torch default alg;max_rel_err=5.4e-04
+cusparselt_24_best,official,4096,11008,32,50,74.75,73.73,77.92,9.000,678.6,1206.4,2625,alg search -> 2;max_rel_err=5.4e-04
+cutlass_24,official,4096,11008,32,50,145.02,144.38,148.29,9.000,349.8,621.8,2685,torch CUTLASS backend;max_rel_err=5.4e-04
+cublas_dense_fp16,torch,16384,4096,1,0,144.38,143.49,144.45,16.000,929.6,929.6,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,16384,4096,2,0,146.46,145.41,149.50,16.000,916.4,916.4,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,16384,4096,4,0,147.52,146.43,149.50,16.000,909.8,909.8,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,16384,4096,8,0,152.16,151.55,152.58,16.000,882.1,882.1,2535,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,16384,4096,8,50,94.21,93.18,95.23,9.000,801.4,1424.7,2595,torch default alg;max_rel_err=9.8e-04
+cusparselt_24_best,official,16384,4096,8,50,89.09,88.06,90.02,9.000,847.4,1506.6,2535,alg search -> 2;max_rel_err=9.8e-04
+cutlass_24,official,16384,4096,8,50,93.18,92.16,94.21,9.000,810.2,1440.4,2535,torch CUTLASS backend;max_rel_err=9.8e-04
+cublas_dense_fp16,torch,16384,4096,16,0,149.50,148.48,151.20,16.000,897.8,897.8,2535,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,16384,4096,16,50,92.16,91.14,93.18,9.000,819.2,1456.4,2580,torch default alg;max_rel_err=4.3e-04
+cusparselt_24_best,official,16384,4096,16,50,88.06,87.94,89.09,9.000,857.3,1524.1,2580,alg search -> 2;max_rel_err=4.3e-04
+cutlass_24,official,16384,4096,16,50,92.38,91.94,93.18,9.000,817.2,1452.8,2640,torch CUTLASS backend;max_rel_err=4.3e-04
+cublas_dense_fp16,torch,16384,4096,32,0,148.48,147.46,149.50,16.000,903.9,903.9,2640,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,16384,4096,32,50,93.15,92.16,94.21,9.000,810.5,1440.8,2640,torch default alg;max_rel_err=4.4e-04
+cusparselt_24_best,official,16384,4096,32,50,88.80,88.06,89.09,9.000,850.2,1511.5,2700,alg search -> 2;max_rel_err=4.4e-04
+cutlass_24,official,16384,4096,32,50,92.16,91.97,93.18,9.000,819.2,1456.4,2700,torch CUTLASS backend;max_rel_err=4.4e-04
+cublas_dense_fp16,torch,4096,16384,1,0,145.79,145.41,146.43,16.000,920.6,920.6,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,16384,2,0,150.30,149.50,150.56,16.000,893.0,893.0,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,16384,4,0,150.53,149.50,150.56,16.000,891.6,891.6,2535,torch W@X fp16 (fp32 acc)
+cublas_dense_fp16,torch,4096,16384,8,0,159.74,158.72,160.51,16.000,840.2,840.2,2535,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,16384,8,50,171.01,169.89,174.08,9.000,441.5,784.9,2535,torch default alg;max_rel_err=5.1e-04
+cusparselt_24_best,official,4096,16384,8,50,113.66,112.64,114.69,9.000,664.2,1180.8,2535,alg search -> 2;max_rel_err=5.1e-04
+cutlass_24,official,4096,16384,8,50,214.24,214.02,218.46,9.000,352.4,626.5,2535,torch CUTLASS backend;max_rel_err=5.1e-04
+cublas_dense_fp16,torch,4096,16384,16,0,159.74,158.72,160.77,16.000,840.2,840.2,2535,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,16384,16,50,171.90,168.96,173.06,9.000,439.2,780.8,2535,torch default alg;max_rel_err=4.8e-04
+cusparselt_24_best,official,4096,16384,16,50,109.57,108.54,113.66,9.000,689.0,1225.0,2595,alg search -> 2;max_rel_err=4.8e-04
+cutlass_24,official,4096,16384,16,50,214.72,214.02,219.36,9.000,351.6,625.1,2595,torch CUTLASS backend;max_rel_err=4.8e-04
+cublas_dense_fp16,torch,4096,16384,32,0,156.80,156.67,157.70,16.000,856.0,856.0,2595,torch W@X fp16 (fp32 acc)
+cusparselt_24,official,4096,16384,32,50,177.12,174.08,180.22,9.000,426.3,757.8,2670,torch default alg;max_rel_err=4.8e-04
+cusparselt_24_best,official,4096,16384,32,50,110.59,109.70,112.64,9.000,682.7,1213.6,2640,alg search -> 2;max_rel_err=4.8e-04
+cutlass_24,official,4096,16384,32,50,204.99,204.80,216.06,9.000,368.3,654.7,2640,torch CUTLASS backend;max_rel_err=4.8e-04

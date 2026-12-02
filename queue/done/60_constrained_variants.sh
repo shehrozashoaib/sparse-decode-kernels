@@ -1,0 +1,1 @@
+cd /home/shehroz/sparse_llm/research/harness && python sweep.py --resume --tag FULL_tilebal --manifest /home/shehroz/sparse_llm/research/weights/manifest_all.json --methods wanda_tilebal,wanda_le2of4_tilebal --kernels cublas_dense,flashllm_tiledcsl,flashllm_bitmap,k1_rowgather,k2_comp24 --N 1,8,32

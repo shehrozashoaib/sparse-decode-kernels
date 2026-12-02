@@ -1,0 +1,19 @@
+smem.cu: SM cycles per warp-level shared access (and bytes/cycle/SM); 1 block/SM, 128 SMs, 16 independent accesses per thread per iteration
+LDS.32 conflict-free   |  4w:  2.10 cyc   61.0 B/cyc |  8w:  2.00 cyc   63.8 B/cyc | 16w:  2.00 cyc   63.9 B/cyc | 32w:  2.00 cyc   63.9 B/cyc
+LDS.32 2-way           |  4w:  2.04 cyc   62.7 B/cyc |  8w:  2.00 cyc   63.9 B/cyc | 16w:  2.00 cyc   63.9 B/cyc | 32w:  2.00 cyc   63.9 B/cyc
+LDS.32 random          |  4w:  3.52 cyc   36.3 B/cyc |  8w:  3.47 cyc   36.8 B/cyc | 16w:  3.47 cyc   36.9 B/cyc | 32w:  3.46 cyc   37.0 B/cyc
+LDS.64 conflict-free   |  4w:  2.03 cyc  126.0 B/cyc |  8w:  2.01 cyc  127.6 B/cyc | 16w:  2.00 cyc  127.8 B/cyc | 32w:  2.00 cyc  127.8 B/cyc
+LDS.64 2-way           |  4w:  4.05 cyc   63.1 B/cyc |  8w:  4.00 cyc   64.0 B/cyc | 16w:  4.00 cyc   64.0 B/cyc | 32w:  4.00 cyc   64.0 B/cyc
+LDS.64 random          |  4w:  5.98 cyc   42.8 B/cyc |  8w:  5.97 cyc   42.9 B/cyc | 16w:  6.02 cyc   42.5 B/cyc | 32w:  6.05 cyc   42.3 B/cyc
+LDS.128 conflict-free  |  4w:  4.24 cyc  120.8 B/cyc |  8w:  4.00 cyc  127.9 B/cyc | 16w:  4.00 cyc  127.9 B/cyc | 32w:  4.00 cyc  127.9 B/cyc
+LDS.128 2-way          |  4w:  8.01 cyc   63.9 B/cyc |  8w:  7.99 cyc   64.1 B/cyc | 16w:  8.00 cyc   64.0 B/cyc | 32w:  8.00 cyc   64.0 B/cyc
+LDS.128 random         |  4w: 10.24 cyc   50.0 B/cyc |  8w: 10.13 cyc   50.5 B/cyc | 16w: 10.24 cyc   50.0 B/cyc | 32w: 10.27 cyc   49.8 B/cyc
+STS.32 conflict-free   |  4w:  2.01 cyc   63.7 B/cyc |  8w:  2.01 cyc   63.8 B/cyc | 16w:  2.00 cyc   63.9 B/cyc | 32w:  2.00 cyc   63.9 B/cyc
+STS.32 2-way           |  4w:  2.01 cyc   63.6 B/cyc |  8w:  2.01 cyc   63.8 B/cyc | 16w:  2.00 cyc   63.9 B/cyc | 32w:  2.00 cyc   63.9 B/cyc
+STS.32 random          |  4w:  3.53 cyc   36.3 B/cyc |  8w:  3.47 cyc   36.8 B/cyc | 16w:  3.47 cyc   36.9 B/cyc | 32w:  3.46 cyc   37.0 B/cyc
+STS.64 conflict-free   |  4w:  2.03 cyc  125.8 B/cyc |  8w:  2.01 cyc  127.6 B/cyc | 16w:  2.00 cyc  127.8 B/cyc | 32w:  2.00 cyc  127.9 B/cyc
+STS.64 2-way           |  4w:  4.01 cyc   63.9 B/cyc |  8w:  4.00 cyc   63.9 B/cyc | 16w:  4.00 cyc   64.0 B/cyc | 32w:  4.00 cyc   64.0 B/cyc
+STS.64 random          |  4w:  5.98 cyc   42.8 B/cyc |  8w:  5.97 cyc   42.9 B/cyc | 16w:  6.02 cyc   42.5 B/cyc | 32w:  6.05 cyc   42.3 B/cyc
+STS.128 conflict-free  |  4w:  4.72 cyc  108.4 B/cyc |  8w:  4.58 cyc  111.7 B/cyc | 16w:  4.59 cyc  111.7 B/cyc | 32w:  4.58 cyc  111.7 B/cyc
+STS.128 2-way          |  4w:  8.01 cyc   63.9 B/cyc |  8w:  8.01 cyc   64.0 B/cyc | 16w:  8.00 cyc   64.0 B/cyc | 32w:  8.00 cyc   64.0 B/cyc
+STS.128 random         |  4w: 10.23 cyc   50.1 B/cyc |  8w: 10.14 cyc   50.5 B/cyc | 16w: 10.24 cyc   50.0 B/cyc | 32w: 10.27 cyc   49.8 B/cyc

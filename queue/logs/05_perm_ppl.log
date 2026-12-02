@@ -1,0 +1,61 @@
+skip perm_all opt-6.7b 60
+skip perm_all opt-6.7b 70
+skip perm_all opt-6.7b 80
+DONE opt-6.7b
+[00:57:25] ppl opt-6.7b wanda_le2of4_perm 0.60
+RESULT opt-6.7b wanda_le2of4_perm s=0.6 achieved=0.6001 ppl=17.828 (load 2s prune 2s eval 26s)
+[00:57:58] ppl opt-6.7b wanda_le2of4_perm 0.70
+RESULT opt-6.7b wanda_le2of4_perm s=0.7 achieved=0.7000 ppl=362.697 (load 2s prune 2s eval 26s)
+[00:58:30] ppl opt-6.7b wanda_le2of4_perm 0.80
+RESULT opt-6.7b wanda_le2of4_perm s=0.8 achieved=0.8000 ppl=5731.165 (load 2s prune 2s eval 26s)
+[00:59:02] ppl opt-6.7b dense+w4 0.0
+RESULT opt-6.7b dense+w4 s=0.0 achieved=0.0000 ppl=11.273 (load 2s prune 1s eval 27s)
+[00:59:34] ppl opt-6.7b wanda+w4 0.5
+RESULT opt-6.7b wanda+w4 s=0.5 achieved=0.5000 ppl=13.626 (load 2s prune 2s eval 26s)
+[01:00:06] ppl opt-6.7b wanda_le2of4+w4 0.5
+RESULT opt-6.7b wanda_le2of4+w4 s=0.5 achieved=0.5000 ppl=61.406 (load 2s prune 3s eval 26s)
+[01:00:40] ppl opt-6.7b wanda+w4 0.6
+RESULT opt-6.7b wanda+w4 s=0.6 achieved=0.6001 ppl=41.189 (load 2s prune 2s eval 26s)
+[01:01:12] ppl opt-6.7b wanda_le2of4+w4 0.6
+RESULT opt-6.7b wanda_le2of4+w4 s=0.6 achieved=0.6001 ppl=149.203 (load 2s prune 3s eval 26s)
+[01:01:45] ppl opt-6.7b wanda+w4 0.7
+RESULT opt-6.7b wanda+w4 s=0.7 achieved=0.7000 ppl=1171.017 (load 2s prune 2s eval 26s)
+[01:02:17] ppl opt-6.7b wanda_le2of4+w4 0.7
+RESULT opt-6.7b wanda_le2of4+w4 s=0.7 achieved=0.7000 ppl=920.497 (load 2s prune 3s eval 26s)
+[01:02:50] ppl opt-6.7b wanda_le2of4_perm+w4 0.60
+RESULT opt-6.7b wanda_le2of4_perm+w4 s=0.6 achieved=0.6001 ppl=142.686 (load 2s prune 3s eval 26s)
+[01:03:23] ppl opt-6.7b wanda_le2of4_perm+w4 0.70
+RESULT opt-6.7b wanda_le2of4_perm+w4 s=0.7 achieved=0.7000 ppl=1434.667 (load 2s prune 3s eval 26s)
+skip perm_all llama2-7b-nm50 60
+skip perm_all llama2-7b-nm50 70
+skip perm_all llama2-7b-nm50 80
+DONE llama2-7b-nm50
+[01:04:00] ppl llama2-7b-nm50 wanda_le2of4_perm 0.60
+RESULT llama2-7b-nm50 wanda_le2of4_perm s=0.6 achieved=0.6001 ppl=7.202 (load 4s prune 2s eval 38s)
+[01:04:47] ppl llama2-7b-nm50 wanda_le2of4_perm 0.70
+RESULT llama2-7b-nm50 wanda_le2of4_perm s=0.7 achieved=0.7000 ppl=11.313 (load 3s prune 2s eval 37s)
+[01:05:32] ppl llama2-7b-nm50 wanda_le2of4_perm 0.80
+RESULT llama2-7b-nm50 wanda_le2of4_perm s=0.8 achieved=0.8000 ppl=147.484 (load 3s prune 2s eval 37s)
+[01:06:17] ppl llama2-7b-nm50 dense+w4 0.0
+RESULT llama2-7b-nm50 dense+w4 s=0.0 achieved=0.0000 ppl=5.962 (load 3s prune 1s eval 38s)
+[01:07:01] ppl llama2-7b-nm50 wanda+w4 0.5
+RESULT llama2-7b-nm50 wanda+w4 s=0.5 achieved=0.5000 ppl=6.033 (load 3s prune 2s eval 38s)
+[01:07:46] ppl llama2-7b-nm50 wanda_le2of4+w4 0.5
+RESULT llama2-7b-nm50 wanda_le2of4+w4 s=0.5 achieved=0.5000 ppl=7.507 (load 3s prune 3s eval 38s)
+[01:08:32] ppl llama2-7b-nm50 wanda+w4 0.6
+RESULT llama2-7b-nm50 wanda+w4 s=0.6 achieved=0.6001 ppl=6.522 (load 3s prune 2s eval 38s)
+[01:09:17] ppl llama2-7b-nm50 wanda_le2of4+w4 0.6
+RESULT llama2-7b-nm50 wanda_le2of4+w4 s=0.6 achieved=0.6001 ppl=7.645 (load 3s prune 3s eval 38s)
+[01:10:03] ppl llama2-7b-nm50 wanda+w4 0.7
+RESULT llama2-7b-nm50 wanda+w4 s=0.7 achieved=0.7000 ppl=10.483 (load 3s prune 2s eval 38s)
+[01:10:47] ppl llama2-7b-nm50 wanda_le2of4+w4 0.7
+RESULT llama2-7b-nm50 wanda_le2of4+w4 s=0.7 achieved=0.7000 ppl=12.797 (load 3s prune 3s eval 38s)
+[01:11:33] ppl llama2-7b-nm50 wanda_le2of4_perm+w4 0.60
+RESULT llama2-7b-nm50 wanda_le2of4_perm+w4 s=0.6 achieved=0.6001 ppl=7.374 (load 3s prune 3s eval 38s)
+[01:12:19] ppl llama2-7b-nm50 wanda_le2of4_perm+w4 0.70
+RESULT llama2-7b-nm50 wanda_le2of4_perm+w4 s=0.7 achieved=0.7000 ppl=11.723 (load 3s prune 3s eval 38s)
+wrote PPL.md with 94 records
+wrote PPL.md with 94 records
+wrote /home/shehroz/sparse_llm/research/weights/STATS.md from 4 manifests
+manifest.json: 135 entries, 384 masks; manifest_all.json: 435 entries, 1512 masks
+05_perm_ppl DONE Thu Nov 26 01:13:05 AM +03 2026

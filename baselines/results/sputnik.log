@@ -1,0 +1,351 @@
+Sputnik: M=4096 K=4096 sparsity=50%
+nnz = 8388602 (+2028 padding entries in 2028 odd rows), fp16 CSR 33.6 MB = 16.02 bits/weight (10 replicas), fp32 CSR 32.02 bits/weight (5 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K= 4096 N= 1 sp=50    111.46 us (p10   109.54, p90   113.66)   32.02 b/w  eff  602.5 GB/s  dense-eq  301.1 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K= 4096 N= 2 sp=50     53.22 us (p10    52.22, p90    54.27)   16.02 b/w  eff  631.3 GB/s  dense-eq  630.5 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=7.4e-06;replicas=10;padded_rows=2028
+sputnik_fp32           official  M= 4096 K= 4096 N= 2 sp=50     97.09 us (p10    94.21, p90    98.34)   32.02 b/w  eff  691.7 GB/s  dense-eq  345.6 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K= 4096 N= 4 sp=50     53.25 us (p10    52.22, p90    54.27)   16.02 b/w  eff  630.9 GB/s  dense-eq  630.2 GB/s  2535 MHz  max_rel_err=4.8e-04;mean_rel_err=6.6e-06;replicas=10;padded_rows=2028
+sputnik_fp32           official  M= 4096 K= 4096 N= 4 sp=50     98.30 us (p10    96.26, p90   101.34)   32.02 b/w  eff  683.2 GB/s  dense-eq  341.3 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K= 4096 N= 8 sp=50     53.41 us (p10    53.22, p90    54.43)   16.02 b/w  eff  629.0 GB/s  dense-eq  628.3 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=6.0e-06;replicas=10;padded_rows=2028
+sputnik_fp32           official  M= 4096 K= 4096 N= 8 sp=50     97.95 us (p10    96.26, p90   102.08)   32.02 b/w  eff  685.6 GB/s  dense-eq  342.6 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K= 4096 N=16 sp=50     52.29 us (p10    51.20, p90    53.25)   16.02 b/w  eff  642.5 GB/s  dense-eq  641.7 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=6.1e-06;replicas=10;padded_rows=2028
+sputnik_fp32           official  M= 4096 K= 4096 N=16 sp=50    100.35 us (p10    99.07, p90   103.42)   32.02 b/w  eff  669.2 GB/s  dense-eq  334.4 GB/s  2535 MHz  max_rel_err=3.6e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K= 4096 N=32 sp=50     56.32 us (p10    55.30, p90    57.34)   16.02 b/w  eff  596.5 GB/s  dense-eq  595.8 GB/s  2535 MHz  max_rel_err=7.9e-04;mean_rel_err=2.1e-04;replicas=10;padded_rows=2028
+sputnik_fp32           official  M= 4096 K= 4096 N=32 sp=50    105.50 us (p10   104.45, p90   107.74)   32.02 b/w  eff  636.5 GB/s  dense-eq  318.0 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=2.7e-04;replicas=5
+Sputnik: M=4096 K=4096 sparsity=60%
+nnz = 6710880 (+2098 padding entries in 2098 odd rows), fp16 CSR 26.9 MB = 12.82 bits/weight (12 replicas), fp32 CSR 25.62 bits/weight (6 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K= 4096 N= 1 sp=60     91.14 us (p10    90.11, p90    93.98)   25.62 b/w  eff  589.6 GB/s  dense-eq  368.2 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K= 4096 N= 2 sp=60     42.78 us (p10    41.98, p90    43.01)   12.82 b/w  eff  628.4 GB/s  dense-eq  784.3 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=8.1e-06;replicas=12;padded_rows=2098
+sputnik_fp32           official  M= 4096 K= 4096 N= 2 sp=60     77.79 us (p10    76.80, p90    78.85)   25.62 b/w  eff  690.8 GB/s  dense-eq  431.3 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K= 4096 N= 4 sp=60     42.98 us (p10    41.98, p90    43.01)   12.82 b/w  eff  625.6 GB/s  dense-eq  780.8 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=7.0e-06;replicas=12;padded_rows=2098
+sputnik_fp32           official  M= 4096 K= 4096 N= 4 sp=60     79.87 us (p10    78.85, p90    80.90)   25.62 b/w  eff  672.8 GB/s  dense-eq  420.1 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K= 4096 N= 8 sp=60     43.68 us (p10    43.01, p90    44.03)   12.82 b/w  eff  615.5 GB/s  dense-eq  768.2 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=7.1e-06;replicas=12;padded_rows=2098
+sputnik_fp32           official  M= 4096 K= 4096 N= 8 sp=60     79.87 us (p10    78.85, p90    80.90)   25.62 b/w  eff  672.8 GB/s  dense-eq  420.1 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K= 4096 N=16 sp=60     42.21 us (p10    41.92, p90    43.10)   12.82 b/w  eff  637.0 GB/s  dense-eq  795.0 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=6.9e-06;replicas=12;padded_rows=2098
+sputnik_fp32           official  M= 4096 K= 4096 N=16 sp=60     81.28 us (p10    80.67, p90    82.82)   25.62 b/w  eff  661.1 GB/s  dense-eq  412.8 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K= 4096 N=32 sp=60     45.92 us (p10    45.06, p90    47.01)   12.82 b/w  eff  585.5 GB/s  dense-eq  730.7 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=12;padded_rows=2098
+sputnik_fp32           official  M= 4096 K= 4096 N=32 sp=60     84.99 us (p10    83.97, p90    86.88)   25.62 b/w  eff  632.3 GB/s  dense-eq  394.8 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=2.7e-04;replicas=6
+Sputnik: M=4096 K=4096 sparsity=70%
+nnz = 5033160 (+2092 padding entries in 2092 odd rows), fp16 CSR 20.2 MB = 9.62 bits/weight (16 replicas), fp32 CSR 19.22 bits/weight (8 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K= 4096 N= 1 sp=70     68.61 us (p10    67.58, p90    70.40)   19.22 b/w  eff  587.6 GB/s  dense-eq  489.1 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=8
+sputnik_fp16           official  M= 4096 K= 4096 N= 2 sp=70     33.44 us (p10    32.77, p90    33.79)    9.62 b/w  eff  603.3 GB/s  dense-eq 1003.4 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=5.7e-06;replicas=16;padded_rows=2092
+sputnik_fp32           official  M= 4096 K= 4096 N= 2 sp=70     58.50 us (p10    58.02, p90    59.39)   19.22 b/w  eff  689.2 GB/s  dense-eq  573.6 GB/s  2535 MHz  max_rel_err=3.1e-04;mean_rel_err=1.8e-04;replicas=8
+sputnik_fp16           official  M= 4096 K= 4096 N= 4 sp=70     33.73 us (p10    32.86, p90    33.82)    9.62 b/w  eff  598.1 GB/s  dense-eq  994.9 GB/s  2535 MHz  max_rel_err=6.3e-04;mean_rel_err=5.9e-06;replicas=16;padded_rows=2092
+sputnik_fp32           official  M= 4096 K= 4096 N= 4 sp=70     60.42 us (p10    59.20, p90    61.44)   19.22 b/w  eff  667.3 GB/s  dense-eq  555.4 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=8
+sputnik_fp16           official  M= 4096 K= 4096 N= 8 sp=70     34.82 us (p10    34.40, p90    35.58)    9.62 b/w  eff  579.4 GB/s  dense-eq  963.8 GB/s  2535 MHz  max_rel_err=5.3e-04;mean_rel_err=6.1e-06;replicas=16;padded_rows=2092
+sputnik_fp32           official  M= 4096 K= 4096 N= 8 sp=70     60.42 us (p10    59.39, p90    61.44)   19.22 b/w  eff  667.3 GB/s  dense-eq  555.4 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=8
+sputnik_fp16           official  M= 4096 K= 4096 N=16 sp=70     33.79 us (p10    33.50, p90    34.59)    9.62 b/w  eff  597.0 GB/s  dense-eq  993.0 GB/s  2535 MHz  max_rel_err=5.3e-04;mean_rel_err=6.2e-06;replicas=16;padded_rows=2092
+sputnik_fp32           official  M= 4096 K= 4096 N=16 sp=70     61.44 us (p10    60.42, p90    63.49)   19.22 b/w  eff  656.2 GB/s  dense-eq  546.1 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=8
+sputnik_fp16           official  M= 4096 K= 4096 N=32 sp=70     35.84 us (p10    35.84, p90    37.89)    9.62 b/w  eff  562.9 GB/s  dense-eq  936.2 GB/s  2535 MHz  max_rel_err=5.1e-04;mean_rel_err=2.1e-04;replicas=16;padded_rows=2092
+sputnik_fp32           official  M= 4096 K= 4096 N=32 sp=70     65.44 us (p10    64.32, p90    66.56)   19.22 b/w  eff  616.1 GB/s  dense-eq  512.8 GB/s  2535 MHz  max_rel_err=6.2e-04;mean_rel_err=2.7e-04;replicas=8
+Sputnik: M=4096 K=4096 sparsity=80%
+nnz = 3355438 (+2012 padding entries in 2012 odd rows), fp16 CSR 13.5 MB = 6.42 bits/weight (24 replicas), fp32 CSR 12.82 bits/weight (12 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K= 4096 N= 1 sp=80     46.08 us (p10    45.06, p90    47.10)   12.82 b/w  eff  583.6 GB/s  dense-eq  728.2 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=12
+sputnik_fp16           official  M= 4096 K= 4096 N= 2 sp=80     23.55 us (p10    22.53, p90    24.58)    6.42 b/w  eff  571.6 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=4.6e-06;replicas=24;padded_rows=2012
+sputnik_fp32           official  M= 4096 K= 4096 N= 2 sp=80     37.15 us (p10    36.77, p90    37.89)   12.82 b/w  eff  723.8 GB/s  dense-eq  903.2 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.7e-04;replicas=12
+sputnik_fp16           official  M= 4096 K= 4096 N= 4 sp=80     24.16 us (p10    23.55, p90    24.58)    6.42 b/w  eff  557.2 GB/s  dense-eq 1388.8 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=4.7e-06;replicas=24;padded_rows=2012
+sputnik_fp32           official  M= 4096 K= 4096 N= 4 sp=80     38.62 us (p10    37.79, p90    39.23)   12.82 b/w  eff  696.3 GB/s  dense-eq  868.7 GB/s  2535 MHz  max_rel_err=3.6e-04;mean_rel_err=1.8e-04;replicas=12
+sputnik_fp16           official  M= 4096 K= 4096 N= 8 sp=80     25.60 us (p10    24.58, p90    25.73)    6.42 b/w  eff  525.9 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=4.8e-06;replicas=24;padded_rows=2012
+sputnik_fp32           official  M= 4096 K= 4096 N= 8 sp=80     38.66 us (p10    37.89, p90    39.10)   12.82 b/w  eff  695.7 GB/s  dense-eq  868.0 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=12
+sputnik_fp16           official  M= 4096 K= 4096 N=16 sp=80     25.50 us (p10    24.42, p90    25.66)    6.42 b/w  eff  527.9 GB/s  dense-eq 1315.7 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=4.1e-06;replicas=24;padded_rows=2012
+sputnik_fp32           official  M= 4096 K= 4096 N=16 sp=80     39.94 us (p10    38.91, p90    40.96)   12.82 b/w  eff  673.4 GB/s  dense-eq  840.2 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=12
+sputnik_fp16           official  M= 4096 K= 4096 N=32 sp=80     27.36 us (p10    26.62, p90    27.65)    6.42 b/w  eff  492.1 GB/s  dense-eq 1226.4 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=2.1e-04;replicas=24;padded_rows=2012
+sputnik_fp32           official  M= 4096 K= 4096 N=32 sp=80     44.03 us (p10    43.68, p90    45.06)   12.82 b/w  eff  610.7 GB/s  dense-eq  762.0 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=2.7e-04;replicas=12
+Sputnik: M=4096 K=4096 sparsity=90%
+nnz = 1677720 (+2102 padding entries in 2102 odd rows), fp16 CSR 6.8 MB = 3.22 bits/weight (47 replicas), fp32 CSR 6.42 bits/weight (24 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K= 4096 N= 1 sp=90     25.22 us (p10    24.29, p90    25.60)    6.42 b/w  eff  534.2 GB/s  dense-eq 1330.7 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=24
+sputnik_fp16           official  M= 4096 K= 4096 N= 2 sp=90     14.50 us (p10    14.30, p90    15.36)    3.22 b/w  eff  465.8 GB/s  dense-eq 2314.7 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=3.5e-06;replicas=47;padded_rows=2102
+sputnik_fp32           official  M= 4096 K= 4096 N= 2 sp=90     19.46 us (p10    18.43, p90    20.42)    6.42 b/w  eff  692.4 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=24
+sputnik_fp16           official  M= 4096 K= 4096 N= 4 sp=90     15.36 us (p10    14.34, p90    16.19)    3.22 b/w  eff  439.6 GB/s  dense-eq 2184.5 GB/s  2535 MHz  max_rel_err=5.4e-04;mean_rel_err=3.3e-06;replicas=47;padded_rows=2102
+sputnik_fp32           official  M= 4096 K= 4096 N= 4 sp=90     21.22 us (p10    20.42, p90    21.50)    6.42 b/w  eff  635.0 GB/s  dense-eq 1581.6 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=24
+sputnik_fp16           official  M= 4096 K= 4096 N= 8 sp=90     17.15 us (p10    16.32, p90    17.41)    3.22 b/w  eff  393.7 GB/s  dense-eq 1956.3 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=2.9e-06;replicas=47;padded_rows=2102
+sputnik_fp32           official  M= 4096 K= 4096 N= 8 sp=90     22.53 us (p10    21.50, p90    23.49)    6.42 b/w  eff  598.0 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=2.2e-04;mean_rel_err=1.8e-04;replicas=24
+sputnik_fp16           official  M= 4096 K= 4096 N=16 sp=90     19.46 us (p10    19.26, p90    20.45)    3.22 b/w  eff  347.0 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=2.9e-06;replicas=47;padded_rows=2102
+sputnik_fp32           official  M= 4096 K= 4096 N=16 sp=90     23.55 us (p10    22.53, p90    23.94)    6.42 b/w  eff  572.0 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-04;replicas=24
+sputnik_fp16           official  M= 4096 K= 4096 N=32 sp=90     19.46 us (p10    18.43, p90    20.13)    3.22 b/w  eff  347.0 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=2.1e-04;replicas=47;padded_rows=2102
+sputnik_fp32           official  M= 4096 K= 4096 N=32 sp=90     31.94 us (p10    31.74, p90    32.77)    6.42 b/w  eff  421.8 GB/s  dense-eq 1050.7 GB/s  2535 MHz  max_rel_err=4.8e-04;mean_rel_err=2.7e-04;replicas=24
+Sputnik: M=11008 K=4096 sparsity=50%
+nnz = 22544351 (+5499 padding entries in 5499 odd rows), fp16 CSR 90.3 MB = 16.02 bits/weight (4 replicas), fp32 CSR 32.02 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=11008 K= 4096 N= 1 sp=50    271.36 us (p10   270.34, p90   273.63)   32.02 b/w  eff  665.1 GB/s  dense-eq  332.3 GB/s  2535 MHz  max_rel_err=4.2e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=11008 K= 4096 N= 2 sp=50    171.94 us (p10   162.82, p90   173.95)   16.02 b/w  eff  525.1 GB/s  dense-eq  524.5 GB/s  2535 MHz  max_rel_err=9.4e-04;mean_rel_err=2.0e-04;replicas=4;padded_rows=5499
+sputnik_fp32           official  M=11008 K= 4096 N= 2 sp=50    280.70 us (p10   278.66, p90   285.70)   32.02 b/w  eff  643.0 GB/s  dense-eq  321.3 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=2.8e-04;replicas=2
+sputnik_fp16           official  M=11008 K= 4096 N= 4 sp=50    171.01 us (p10   162.56, p90   175.36)   16.02 b/w  eff  528.0 GB/s  dense-eq  527.3 GB/s  2535 MHz  max_rel_err=9.4e-04;mean_rel_err=2.1e-04;replicas=4;padded_rows=5499
+sputnik_fp32           official  M=11008 K= 4096 N= 4 sp=50    267.97 us (p10   266.14, p90   269.31)   32.02 b/w  eff  673.5 GB/s  dense-eq  336.5 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=2.8e-04;replicas=2
+sputnik_fp16           official  M=11008 K= 4096 N= 8 sp=50    167.94 us (p10   161.79, p90   175.04)   16.02 b/w  eff  537.6 GB/s  dense-eq  537.0 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=6.3e-06;replicas=4;padded_rows=5499
+sputnik_fp32           official  M=11008 K= 4096 N= 8 sp=50    268.19 us (p10   265.22, p90   269.47)   32.02 b/w  eff  673.0 GB/s  dense-eq  336.2 GB/s  2535 MHz  max_rel_err=3.6e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=11008 K= 4096 N=16 sp=50    139.26 us (p10   137.22, p90   143.36)   16.02 b/w  eff  648.3 GB/s  dense-eq  647.5 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=6.4e-06;replicas=4;padded_rows=5499
+sputnik_fp32           official  M=11008 K= 4096 N=16 sp=50    305.06 us (p10   299.01, p90   312.06)   32.02 b/w  eff  591.7 GB/s  dense-eq  295.6 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=11008 K= 4096 N=32 sp=50    145.41 us (p10   143.17, p90   148.48)   16.02 b/w  eff  620.9 GB/s  dense-eq  620.2 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=6.4e-06;replicas=4;padded_rows=5499
+sputnik_fp32           official  M=11008 K= 4096 N=32 sp=50    283.65 us (p10   278.53, p90   288.93)   32.02 b/w  eff  636.3 GB/s  dense-eq  317.9 GB/s  2535 MHz  max_rel_err=3.8e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=11008 K=4096 sparsity=60%
+nnz = 18035481 (+5605 padding entries in 5605 odd rows), fp16 CSR 72.3 MB = 12.82 bits/weight (5 replicas), fp32 CSR 25.62 bits/weight (3 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=11008 K= 4096 N= 1 sp=60    220.16 us (p10   219.14, p90   222.21)   25.62 b/w  eff  656.0 GB/s  dense-eq  409.6 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N= 2 sp=60    129.02 us (p10   126.98, p90   135.26)   12.82 b/w  eff  560.0 GB/s  dense-eq  698.9 GB/s  2535 MHz  max_rel_err=4.8e-04;mean_rel_err=2.0e-04;replicas=5;padded_rows=5605
+sputnik_fp32           official  M=11008 K= 4096 N= 2 sp=60    227.33 us (p10   225.28, p90   229.38)   25.62 b/w  eff  635.3 GB/s  dense-eq  396.7 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=2.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N= 4 sp=60    127.97 us (p10   122.82, p90   134.14)   12.82 b/w  eff  564.6 GB/s  dense-eq  704.7 GB/s  2535 MHz  max_rel_err=4.8e-04;mean_rel_err=2.1e-04;replicas=5;padded_rows=5605
+sputnik_fp32           official  M=11008 K= 4096 N= 4 sp=60    214.75 us (p10   212.99, p90   216.26)   25.62 b/w  eff  672.5 GB/s  dense-eq  419.9 GB/s  2535 MHz  max_rel_err=4.2e-04;mean_rel_err=2.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N= 8 sp=60    129.02 us (p10   123.90, p90   136.06)   12.82 b/w  eff  560.0 GB/s  dense-eq  698.9 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=5.8e-06;replicas=5;padded_rows=5605
+sputnik_fp32           official  M=11008 K= 4096 N= 8 sp=60    216.03 us (p10   214.43, p90   218.11)   25.62 b/w  eff  668.5 GB/s  dense-eq  417.4 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N=16 sp=60    110.43 us (p10   108.32, p90   113.66)   12.82 b/w  eff  654.3 GB/s  dense-eq  816.6 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=6.0e-06;replicas=5;padded_rows=5605
+sputnik_fp32           official  M=11008 K= 4096 N=16 sp=60    248.61 us (p10   241.31, p90   256.70)   25.62 b/w  eff  580.9 GB/s  dense-eq  362.7 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N=32 sp=60    115.62 us (p10   111.81, p90   118.78)   12.82 b/w  eff  624.9 GB/s  dense-eq  780.0 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=6.0e-06;replicas=5;padded_rows=5605
+sputnik_fp32           official  M=11008 K= 4096 N=32 sp=60    228.10 us (p10   224.90, p90   232.45)   25.62 b/w  eff  633.1 GB/s  dense-eq  395.3 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=3
+Sputnik: M=11008 K=4096 sparsity=70%
+nnz = 13526609 (+5555 padding entries in 5555 odd rows), fp16 CSR 54.2 MB = 9.62 bits/weight (6 replicas), fp32 CSR 19.22 bits/weight (3 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=11008 K= 4096 N= 1 sp=70    163.84 us (p10   162.82, p90   164.86)   19.22 b/w  eff  661.3 GB/s  dense-eq  550.4 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N= 2 sp=70     96.26 us (p10    92.19, p90   102.46)    9.62 b/w  eff  563.3 GB/s  dense-eq  936.9 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=2.1e-04;replicas=6;padded_rows=5555
+sputnik_fp32           official  M=11008 K= 4096 N= 2 sp=70    168.86 us (p10   167.68, p90   170.85)   19.22 b/w  eff  641.6 GB/s  dense-eq  534.0 GB/s  2535 MHz  max_rel_err=4.2e-04;mean_rel_err=2.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N= 4 sp=70     97.28 us (p10    93.28, p90   103.42)    9.62 b/w  eff  557.3 GB/s  dense-eq  927.0 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=2.0e-04;replicas=6;padded_rows=5555
+sputnik_fp32           official  M=11008 K= 4096 N= 4 sp=70    160.61 us (p10   159.39, p90   161.86)   19.22 b/w  eff  674.6 GB/s  dense-eq  561.5 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=2.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N= 8 sp=70     97.28 us (p10    94.21, p90   102.40)    9.62 b/w  eff  557.3 GB/s  dense-eq  927.0 GB/s  2535 MHz  max_rel_err=5.3e-04;mean_rel_err=5.8e-06;replicas=6;padded_rows=5555
+sputnik_fp32           official  M=11008 K= 4096 N= 8 sp=70    161.79 us (p10   159.74, p90   163.81)   19.22 b/w  eff  669.7 GB/s  dense-eq  557.4 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N=16 sp=70     82.94 us (p10    80.90, p90    84.99)    9.62 b/w  eff  653.7 GB/s  dense-eq 1087.2 GB/s  2535 MHz  max_rel_err=5.3e-04;mean_rel_err=5.8e-06;replicas=6;padded_rows=5555
+sputnik_fp32           official  M=11008 K= 4096 N=16 sp=70    184.32 us (p10   180.19, p90   190.46)   19.22 b/w  eff  587.8 GB/s  dense-eq  489.2 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=11008 K= 4096 N=32 sp=70     85.98 us (p10    83.97, p90    89.09)    9.62 b/w  eff  630.5 GB/s  dense-eq 1048.8 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=5.9e-06;replicas=6;padded_rows=5555
+sputnik_fp32           official  M=11008 K= 4096 N=32 sp=70    173.06 us (p10   168.96, p90   178.30)   19.22 b/w  eff  626.1 GB/s  dense-eq  521.1 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+Sputnik: M=11008 K=4096 sparsity=80%
+nnz = 9017737 (+5581 padding entries in 5581 odd rows), fp16 CSR 36.2 MB = 6.42 bits/weight (9 replicas), fp32 CSR 12.82 bits/weight (5 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=11008 K= 4096 N= 1 sp=80    108.54 us (p10   107.52, p90   109.57)   12.82 b/w  eff  665.9 GB/s  dense-eq  830.8 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M=11008 K= 4096 N= 2 sp=80     62.34 us (p10    61.25, p90    64.51)    6.42 b/w  eff  580.4 GB/s  dense-eq 1446.6 GB/s  2535 MHz  max_rel_err=6.7e-04;mean_rel_err=2.0e-04;replicas=9;padded_rows=5581
+sputnik_fp32           official  M=11008 K= 4096 N= 2 sp=80    109.47 us (p10   108.32, p90   110.59)   12.82 b/w  eff  660.2 GB/s  dense-eq  823.7 GB/s  2535 MHz  max_rel_err=5.0e-04;mean_rel_err=2.8e-04;replicas=5
+sputnik_fp16           official  M=11008 K= 4096 N= 4 sp=80     62.46 us (p10    61.44, p90    64.42)    6.42 b/w  eff  579.2 GB/s  dense-eq 1443.7 GB/s  2535 MHz  max_rel_err=6.6e-04;mean_rel_err=2.0e-04;replicas=9;padded_rows=5581
+sputnik_fp32           official  M=11008 K= 4096 N= 4 sp=80    105.38 us (p10   104.45, p90   106.50)   12.82 b/w  eff  685.9 GB/s  dense-eq  855.8 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=2.8e-04;replicas=5
+sputnik_fp16           official  M=11008 K= 4096 N= 8 sp=80     63.36 us (p10    62.18, p90    65.34)    6.42 b/w  eff  571.0 GB/s  dense-eq 1423.3 GB/s  2535 MHz  max_rel_err=6.6e-04;mean_rel_err=5.0e-06;replicas=9;padded_rows=5581
+sputnik_fp32           official  M=11008 K= 4096 N= 8 sp=80    106.34 us (p10   105.18, p90   107.52)   12.82 b/w  eff  679.7 GB/s  dense-eq  848.0 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M=11008 K= 4096 N=16 sp=80     54.27 us (p10    52.90, p90    55.97)    6.42 b/w  eff  666.7 GB/s  dense-eq 1661.6 GB/s  2535 MHz  max_rel_err=6.6e-04;mean_rel_err=5.0e-06;replicas=9;padded_rows=5581
+sputnik_fp32           official  M=11008 K= 4096 N=16 sp=80    120.83 us (p10   118.75, p90   123.58)   12.82 b/w  eff  598.1 GB/s  dense-eq  746.3 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M=11008 K= 4096 N=32 sp=80     55.30 us (p10    54.27, p90    57.57)    6.42 b/w  eff  654.3 GB/s  dense-eq 1630.8 GB/s  2535 MHz  max_rel_err=6.4e-04;mean_rel_err=5.0e-06;replicas=9;padded_rows=5581
+sputnik_fp32           official  M=11008 K= 4096 N=32 sp=80    109.57 us (p10   107.52, p90   112.64)   12.82 b/w  eff  659.6 GB/s  dense-eq  823.0 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=5
+Sputnik: M=11008 K=4096 sparsity=90%
+nnz = 4508868 (+5538 padding entries in 5538 odd rows), fp16 CSR 18.1 MB = 3.22 bits/weight (18 replicas), fp32 CSR 6.42 bits/weight (9 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=11008 K= 4096 N= 1 sp=90     55.30 us (p10    54.98, p90    55.94)    6.42 b/w  eff  654.7 GB/s  dense-eq 1630.8 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M=11008 K= 4096 N= 2 sp=90     31.97 us (p10    31.42, p90    32.77)    3.22 b/w  eff  567.6 GB/s  dense-eq 2820.9 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=2.0e-04;replicas=18;padded_rows=5538
+sputnik_fp32           official  M=11008 K= 4096 N= 2 sp=90     55.30 us (p10    54.27, p90    56.32)    6.42 b/w  eff  654.7 GB/s  dense-eq 1630.8 GB/s  2535 MHz  max_rel_err=3.5e-04;mean_rel_err=2.8e-04;replicas=9
+sputnik_fp16           official  M=11008 K= 4096 N= 4 sp=90     32.54 us (p10    31.74, p90    32.77)    3.22 b/w  eff  557.6 GB/s  dense-eq 2770.9 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=2.1e-04;replicas=18;padded_rows=5538
+sputnik_fp32           official  M=11008 K= 4096 N= 4 sp=90     51.20 us (p10    50.98, p90    52.19)    6.42 b/w  eff  707.1 GB/s  dense-eq 1761.3 GB/s  2535 MHz  max_rel_err=3.5e-04;mean_rel_err=2.8e-04;replicas=9
+sputnik_fp16           official  M=11008 K= 4096 N= 8 sp=90     33.57 us (p10    32.77, p90    33.79)    3.22 b/w  eff  540.6 GB/s  dense-eq 2686.4 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=3.2e-06;replicas=18;padded_rows=5538
+sputnik_fp32           official  M=11008 K= 4096 N= 8 sp=90     52.06 us (p10    51.17, p90    53.12)    6.42 b/w  eff  695.4 GB/s  dense-eq 1732.1 GB/s  2535 MHz  max_rel_err=3.5e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M=11008 K= 4096 N=16 sp=90     28.67 us (p10    27.65, p90    29.63)    3.22 b/w  eff  632.9 GB/s  dense-eq 3145.1 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=3.1e-06;replicas=18;padded_rows=5538
+sputnik_fp32           official  M=11008 K= 4096 N=16 sp=90     60.19 us (p10    59.17, p90    61.44)    6.42 b/w  eff  601.5 GB/s  dense-eq 1498.2 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M=11008 K= 4096 N=32 sp=90     32.38 us (p10    31.74, p90    32.83)    3.22 b/w  eff  560.3 GB/s  dense-eq 2784.6 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=3.1e-06;replicas=18;padded_rows=5538
+sputnik_fp32           official  M=11008 K= 4096 N=32 sp=90     55.30 us (p10    55.30, p90    56.32)    6.42 b/w  eff  654.7 GB/s  dense-eq 1630.8 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.8e-04;replicas=9
+Sputnik: M=4096 K=11008 sparsity=50%
+nnz = 22544351 (+2043 padding entries in 2043 odd rows), fp16 CSR 90.2 MB = 16.01 bits/weight (4 replicas), fp32 CSR 32.01 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=11008 N= 1 sp=50    307.46 us (p10   304.83, p90   313.44)   32.01 b/w  eff  586.8 GB/s  dense-eq  293.3 GB/s  2535 MHz  max_rel_err=3.1e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=11008 N= 2 sp=50    146.59 us (p10   145.41, p90   148.74)   16.01 b/w  eff  615.4 GB/s  dense-eq  615.2 GB/s  2535 MHz  max_rel_err=6.2e-04;mean_rel_err=1.7e-05;replicas=4;padded_rows=2043
+sputnik_fp32           official  M= 4096 K=11008 N= 2 sp=50    269.28 us (p10   267.17, p90   270.56)   32.01 b/w  eff  669.9 GB/s  dense-eq  334.9 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=11008 N= 4 sp=50    148.32 us (p10   146.21, p90   152.58)   16.01 b/w  eff  608.3 GB/s  dense-eq  608.0 GB/s  2535 MHz  max_rel_err=5.6e-04;mean_rel_err=1.6e-05;replicas=4;padded_rows=2043
+sputnik_fp32           official  M= 4096 K=11008 N= 4 sp=50    275.46 us (p10   274.43, p90   277.50)   32.01 b/w  eff  654.9 GB/s  dense-eq  327.4 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=11008 N= 8 sp=50    150.53 us (p10   149.22, p90   152.54)   16.01 b/w  eff  599.3 GB/s  dense-eq  599.1 GB/s  2535 MHz  max_rel_err=5.6e-04;mean_rel_err=1.7e-05;replicas=4;padded_rows=2043
+sputnik_fp32           official  M= 4096 K=11008 N= 8 sp=50    276.48 us (p10   275.26, p90   278.21)   32.01 b/w  eff  652.5 GB/s  dense-eq  326.2 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=11008 N=16 sp=50    148.48 us (p10   147.23, p90   150.53)   16.01 b/w  eff  607.6 GB/s  dense-eq  607.3 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=1.7e-05;replicas=4;padded_rows=2043
+sputnik_fp32           official  M= 4096 K=11008 N=16 sp=50    285.70 us (p10   284.67, p90   287.74)   32.01 b/w  eff  631.5 GB/s  dense-eq  315.6 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=11008 N=32 sp=50    157.70 us (p10   155.81, p90   160.77)   16.01 b/w  eff  572.1 GB/s  dense-eq  571.8 GB/s  2535 MHz  max_rel_err=5.1e-04;mean_rel_err=5.8e-06;replicas=4;padded_rows=2043
+sputnik_fp32           official  M= 4096 K=11008 N=32 sp=50    303.07 us (p10   300.03, p90   306.18)   32.01 b/w  eff  595.3 GB/s  dense-eq  297.5 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=4096 K=11008 sparsity=60%
+nnz = 18035481 (+2087 padding entries in 2087 odd rows), fp16 CSR 72.2 MB = 12.81 bits/weight (5 replicas), fp32 CSR 25.61 bits/weight (3 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=11008 N= 1 sp=60    247.58 us (p10   243.71, p90   250.88)   25.61 b/w  eff  583.0 GB/s  dense-eq  364.2 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N= 2 sp=60    119.81 us (p10   117.76, p90   121.86)   12.81 b/w  eff  602.5 GB/s  dense-eq  752.7 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=1.6e-05;replicas=5;padded_rows=2087
+sputnik_fp32           official  M= 4096 K=11008 N= 2 sp=60    223.23 us (p10   221.18, p90   225.22)   25.61 b/w  eff  646.6 GB/s  dense-eq  404.0 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N= 4 sp=60    120.83 us (p10   118.78, p90   123.90)   12.81 b/w  eff  597.4 GB/s  dense-eq  746.3 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=1.6e-05;replicas=5;padded_rows=2087
+sputnik_fp32           official  M= 4096 K=11008 N= 4 sp=60    228.06 us (p10   226.30, p90   229.41)   25.61 b/w  eff  632.9 GB/s  dense-eq  395.4 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N= 8 sp=60    123.62 us (p10   120.64, p90   124.93)   12.81 b/w  eff  583.9 GB/s  dense-eq  729.5 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=1.6e-05;replicas=5;padded_rows=2087
+sputnik_fp32           official  M= 4096 K=11008 N= 8 sp=60    228.42 us (p10   227.26, p90   230.30)   25.61 b/w  eff  631.9 GB/s  dense-eq  394.8 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N=16 sp=60    118.78 us (p10   116.74, p90   120.83)   12.81 b/w  eff  607.7 GB/s  dense-eq  759.2 GB/s  2535 MHz  max_rel_err=5.8e-04;mean_rel_err=1.7e-05;replicas=5;padded_rows=2087
+sputnik_fp32           official  M= 4096 K=11008 N=16 sp=60    235.68 us (p10   234.50, p90   237.57)   25.61 b/w  eff  612.4 GB/s  dense-eq  382.6 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N=32 sp=60    126.66 us (p10   123.90, p90   128.00)   12.81 b/w  eff  569.9 GB/s  dense-eq  712.0 GB/s  2535 MHz  max_rel_err=5.8e-04;mean_rel_err=5.5e-06;replicas=5;padded_rows=2087
+sputnik_fp32           official  M= 4096 K=11008 N=32 sp=60    253.95 us (p10   246.72, p90   257.02)   25.61 b/w  eff  568.3 GB/s  dense-eq  355.1 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=3
+Sputnik: M=4096 K=11008 sparsity=70%
+nnz = 13526609 (+2005 padding entries in 2005 odd rows), fp16 CSR 54.1 MB = 9.61 bits/weight (6 replicas), fp32 CSR 19.21 bits/weight (3 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=11008 N= 1 sp=70    185.34 us (p10   181.25, p90   188.42)   19.21 b/w  eff  584.1 GB/s  dense-eq  486.5 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N= 2 sp=70     87.04 us (p10    84.77, p90    90.08)    9.61 b/w  eff  622.1 GB/s  dense-eq 1036.0 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.5e-05;replicas=6;padded_rows=2005
+sputnik_fp32           official  M= 4096 K=11008 N= 2 sp=70    163.81 us (p10   162.50, p90   165.76)   19.21 b/w  eff  660.9 GB/s  dense-eq  550.5 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N= 4 sp=70     89.02 us (p10    86.02, p90    92.06)    9.61 b/w  eff  608.2 GB/s  dense-eq 1013.0 GB/s  2535 MHz  max_rel_err=6.7e-04;mean_rel_err=1.5e-05;replicas=6;padded_rows=2005
+sputnik_fp32           official  M= 4096 K=11008 N= 4 sp=70    166.56 us (p10   165.89, p90   167.94)   19.21 b/w  eff  650.0 GB/s  dense-eq  541.4 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N= 8 sp=70     91.14 us (p10    87.14, p90    93.54)    9.61 b/w  eff  594.1 GB/s  dense-eq  989.5 GB/s  2535 MHz  max_rel_err=6.7e-04;mean_rel_err=1.6e-05;replicas=6;padded_rows=2005
+sputnik_fp32           official  M= 4096 K=11008 N= 8 sp=70    166.91 us (p10   165.89, p90   169.22)   19.21 b/w  eff  648.6 GB/s  dense-eq  540.3 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N=16 sp=70     87.74 us (p10    85.79, p90    89.98)    9.61 b/w  eff  617.1 GB/s  dense-eq 1027.7 GB/s  2535 MHz  max_rel_err=6.4e-04;mean_rel_err=1.6e-05;replicas=6;padded_rows=2005
+sputnik_fp32           official  M= 4096 K=11008 N=16 sp=70    174.08 us (p10   172.80, p90   175.10)   19.21 b/w  eff  621.9 GB/s  dense-eq  518.0 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=11008 N=32 sp=70     92.16 us (p10    90.11, p90    93.92)    9.61 b/w  eff  587.5 GB/s  dense-eq  978.5 GB/s  2535 MHz  max_rel_err=6.4e-04;mean_rel_err=5.2e-06;replicas=6;padded_rows=2005
+sputnik_fp32           official  M= 4096 K=11008 N=32 sp=70    186.34 us (p10   183.07, p90   189.38)   19.21 b/w  eff  581.0 GB/s  dense-eq  484.0 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=3
+Sputnik: M=4096 K=11008 sparsity=80%
+nnz = 9017737 (+2009 padding entries in 2009 odd rows), fp16 CSR 36.1 MB = 6.41 bits/weight (9 replicas), fp32 CSR 12.81 bits/weight (5 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=11008 N= 1 sp=80    123.65 us (p10   120.83, p90   126.98)   12.81 b/w  eff  583.8 GB/s  dense-eq  729.3 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K=11008 N= 2 sp=80     58.30 us (p10    57.34, p90    59.07)    6.41 b/w  eff  619.4 GB/s  dense-eq 1546.7 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=1.3e-05;replicas=9;padded_rows=2009
+sputnik_fp32           official  M= 4096 K=11008 N= 2 sp=80    108.22 us (p10   106.21, p90   110.98)   12.81 b/w  eff  667.0 GB/s  dense-eq  833.2 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K=11008 N= 4 sp=80     59.04 us (p10    58.30, p90    59.78)    6.41 b/w  eff  611.6 GB/s  dense-eq 1527.4 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=1.4e-05;replicas=9;padded_rows=2009
+sputnik_fp32           official  M= 4096 K=11008 N= 4 sp=80    111.46 us (p10   109.22, p90   113.66)   12.81 b/w  eff  647.7 GB/s  dense-eq  809.1 GB/s  2535 MHz  max_rel_err=3.5e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K=11008 N= 8 sp=80     60.42 us (p10    59.39, p90    61.50)    6.41 b/w  eff  597.7 GB/s  dense-eq 1492.6 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=1.4e-05;replicas=9;padded_rows=2009
+sputnik_fp32           official  M= 4096 K=11008 N= 8 sp=80    111.62 us (p10   109.57, p90   113.89)   12.81 b/w  eff  646.8 GB/s  dense-eq  807.9 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K=11008 N=16 sp=80     59.39 us (p10    58.37, p90    60.26)    6.41 b/w  eff  608.0 GB/s  dense-eq 1518.3 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=1.4e-05;replicas=9;padded_rows=2009
+sputnik_fp32           official  M= 4096 K=11008 N=16 sp=80    114.69 us (p10   113.66, p90   116.74)   12.81 b/w  eff  629.5 GB/s  dense-eq  786.3 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.8e-04;replicas=5
+sputnik_fp16           official  M= 4096 K=11008 N=32 sp=80     62.46 us (p10    62.40, p90    63.49)    6.41 b/w  eff  578.1 GB/s  dense-eq 1443.7 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=4.5e-06;replicas=9;padded_rows=2009
+sputnik_fp32           official  M= 4096 K=11008 N=32 sp=80    132.16 us (p10   130.05, p90   133.86)   12.81 b/w  eff  546.2 GB/s  dense-eq  682.3 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.8e-04;replicas=5
+Sputnik: M=4096 K=11008 sparsity=90%
+nnz = 4508868 (+2048 padding entries in 2048 odd rows), fp16 CSR 18.1 MB = 3.21 bits/weight (18 replicas), fp32 CSR 6.41 bits/weight (9 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=11008 N= 1 sp=90     62.14 us (p10    60.42, p90    63.49)    6.41 b/w  eff  581.2 GB/s  dense-eq 1451.1 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M= 4096 K=11008 N= 2 sp=90     30.69 us (p10    29.70, p90    31.52)    3.21 b/w  eff  589.0 GB/s  dense-eq 2938.5 GB/s  2535 MHz  max_rel_err=7.0e-04;mean_rel_err=1.1e-05;replicas=18;padded_rows=2048
+sputnik_fp32           official  M= 4096 K=11008 N= 2 sp=90     53.15 us (p10    52.22, p90    53.92)    6.41 b/w  eff  679.6 GB/s  dense-eq 1696.6 GB/s  2535 MHz  max_rel_err=3.5e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M= 4096 K=11008 N= 4 sp=90     31.65 us (p10    30.72, p90    31.74)    3.21 b/w  eff  571.2 GB/s  dense-eq 2849.4 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=9.7e-06;replicas=18;padded_rows=2048
+sputnik_fp32           official  M= 4096 K=11008 N= 4 sp=90     54.62 us (p10    54.27, p90    55.30)    6.41 b/w  eff  661.2 GB/s  dense-eq 1650.9 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M= 4096 K=11008 N= 8 sp=90     33.79 us (p10    32.86, p90    34.43)    3.21 b/w  eff  534.9 GB/s  dense-eq 2668.6 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=9.3e-06;replicas=18;padded_rows=2048
+sputnik_fp32           official  M= 4096 K=11008 N= 8 sp=90     55.30 us (p10    54.27, p90    56.32)    6.41 b/w  eff  653.2 GB/s  dense-eq 1630.8 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.7e-04;replicas=9
+sputnik_fp16           official  M= 4096 K=11008 N=16 sp=90     37.89 us (p10    36.86, p90    38.72)    3.21 b/w  eff  477.1 GB/s  dense-eq 2380.1 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=8.9e-06;replicas=18;padded_rows=2048
+sputnik_fp32           official  M= 4096 K=11008 N=16 sp=90     57.47 us (p10    57.31, p90    59.39)    6.41 b/w  eff  628.5 GB/s  dense-eq 1569.1 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.8e-04;replicas=9
+sputnik_fp16           official  M= 4096 K=11008 N=32 sp=90     40.80 us (p10    39.94, p90    40.96)    3.21 b/w  eff  443.0 GB/s  dense-eq 2210.2 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=2.7e-06;replicas=18;padded_rows=2048
+sputnik_fp32           official  M= 4096 K=11008 N=32 sp=90     86.75 us (p10    85.79, p90    87.04)    6.41 b/w  eff  416.4 GB/s  dense-eq 1039.5 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=9
+Sputnik: M=16384 K=4096 sparsity=50%
+nnz = 33554399 (+8133 padding entries in 8133 odd rows), fp16 CSR 134.4 MB = 16.02 bits/weight (3 replicas), fp32 CSR 32.02 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=16384 K= 4096 N= 1 sp=50    402.43 us (p10   401.41, p90   405.50)   32.02 b/w  eff  667.5 GB/s  dense-eq  333.5 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 2 sp=50    201.73 us (p10   200.70, p90   203.78)   16.02 b/w  eff  666.2 GB/s  dense-eq  665.3 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=6.2e-06;replicas=3;padded_rows=8133
+sputnik_fp32           official  M=16384 K= 4096 N= 2 sp=50    405.50 us (p10   401.41, p90   408.58)   32.02 b/w  eff  662.5 GB/s  dense-eq  331.0 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 4 sp=50    202.53 us (p10   200.70, p90   204.51)   16.02 b/w  eff  663.5 GB/s  dense-eq  662.7 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=6.3e-06;replicas=3;padded_rows=8133
+sputnik_fp32           official  M=16384 K= 4096 N= 4 sp=50    399.36 us (p10   397.31, p90   404.42)   32.02 b/w  eff  672.7 GB/s  dense-eq  336.1 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 8 sp=50    203.78 us (p10   201.73, p90   205.82)   16.02 b/w  eff  659.5 GB/s  dense-eq  658.7 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=6.2e-06;replicas=3;padded_rows=8133
+sputnik_fp32           official  M=16384 K= 4096 N= 8 sp=50    409.60 us (p10   405.50, p90   412.70)   32.02 b/w  eff  655.8 GB/s  dense-eq  327.7 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N=16 sp=50    222.21 us (p10   221.09, p90   224.22)   16.02 b/w  eff  604.8 GB/s  dense-eq  604.0 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=6.3e-06;replicas=3;padded_rows=8133
+sputnik_fp32           official  M=16384 K= 4096 N=16 sp=50    410.30 us (p10   405.50, p90   414.72)   32.02 b/w  eff  654.7 GB/s  dense-eq  327.1 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N=32 sp=50    241.28 us (p10   239.58, p90   243.71)   16.02 b/w  eff  557.0 GB/s  dense-eq  556.3 GB/s  2535 MHz  max_rel_err=7.7e-04;mean_rel_err=6.4e-06;replicas=3;padded_rows=8133
+sputnik_fp32           official  M=16384 K= 4096 N=32 sp=50    509.95 us (p10   498.69, p90   523.26)   32.02 b/w  eff  526.8 GB/s  dense-eq  263.2 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=16384 K=4096 sparsity=60%
+nnz = 26843520 (+8074 padding entries in 8074 odd rows), fp16 CSR 107.5 MB = 12.82 bits/weight (3 replicas), fp32 CSR 25.62 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=16384 K= 4096 N= 1 sp=60    323.58 us (p10   322.56, p90   324.61)   25.62 b/w  eff  664.3 GB/s  dense-eq  414.8 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.7e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 2 sp=60    160.77 us (p10   159.74, p90   161.79)   12.82 b/w  eff  668.9 GB/s  dense-eq  834.9 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=6.0e-06;replicas=3;padded_rows=8074
+sputnik_fp32           official  M=16384 K= 4096 N= 2 sp=60    326.72 us (p10   325.31, p90   328.96)   25.62 b/w  eff  657.9 GB/s  dense-eq  410.8 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 4 sp=60    160.77 us (p10   159.74, p90   161.98)   12.82 b/w  eff  668.9 GB/s  dense-eq  834.9 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=6.1e-06;replicas=3;padded_rows=8074
+sputnik_fp32           official  M=16384 K= 4096 N= 4 sp=60    323.58 us (p10   320.22, p90   326.37)   25.62 b/w  eff  664.3 GB/s  dense-eq  414.8 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 8 sp=60    161.79 us (p10   160.64, p90   163.81)   12.82 b/w  eff  664.7 GB/s  dense-eq  829.6 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=5.9e-06;replicas=3;padded_rows=8074
+sputnik_fp32           official  M=16384 K= 4096 N= 8 sp=60    331.78 us (p10   328.70, p90   334.85)   25.62 b/w  eff  647.9 GB/s  dense-eq  404.5 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N=16 sp=60    180.06 us (p10   178.94, p90   181.25)   12.82 b/w  eff  597.2 GB/s  dense-eq  745.4 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=6.0e-06;replicas=3;padded_rows=8074
+sputnik_fp32           official  M=16384 K= 4096 N=16 sp=60    331.78 us (p10   328.90, p90   335.87)   25.62 b/w  eff  647.9 GB/s  dense-eq  404.5 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N=32 sp=60    192.51 us (p10   185.34, p90   196.45)   12.82 b/w  eff  558.6 GB/s  dense-eq  697.2 GB/s  2535 MHz  max_rel_err=4.1e-04;mean_rel_err=6.2e-06;replicas=3;padded_rows=8074
+sputnik_fp32           official  M=16384 K= 4096 N=32 sp=60    420.86 us (p10   412.67, p90   429.02)   25.62 b/w  eff  510.7 GB/s  dense-eq  318.9 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=16384 K=4096 sparsity=70%
+nnz = 20132641 (+8151 padding entries in 8151 odd rows), fp16 CSR 80.7 MB = 9.62 bits/weight (4 replicas), fp32 CSR 19.22 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=16384 K= 4096 N= 1 sp=70    241.66 us (p10   240.64, p90   242.69)   19.22 b/w  eff  667.3 GB/s  dense-eq  555.4 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 2 sp=70    120.83 us (p10   119.81, p90   122.66)    9.62 b/w  eff  667.8 GB/s  dense-eq 1110.8 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=5.3e-06;replicas=4;padded_rows=8151
+sputnik_fp32           official  M=16384 K= 4096 N= 2 sp=70    242.94 us (p10   241.66, p90   245.41)   19.22 b/w  eff  663.8 GB/s  dense-eq  552.5 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 4 sp=70    121.73 us (p10   120.64, p90   122.88)    9.62 b/w  eff  662.9 GB/s  dense-eq 1102.6 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=5.4e-06;replicas=4;padded_rows=8151
+sputnik_fp32           official  M=16384 K= 4096 N= 4 sp=70    242.50 us (p10   240.64, p90   244.70)   19.22 b/w  eff  665.0 GB/s  dense-eq  553.5 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N= 8 sp=70    121.86 us (p10   120.77, p90   123.20)    9.62 b/w  eff  662.2 GB/s  dense-eq 1101.4 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=5.7e-06;replicas=4;padded_rows=8151
+sputnik_fp32           official  M=16384 K= 4096 N= 8 sp=70    248.83 us (p10   246.72, p90   251.90)   19.22 b/w  eff  648.1 GB/s  dense-eq  539.4 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N=16 sp=70    134.27 us (p10   132.93, p90   135.17)    9.62 b/w  eff  601.0 GB/s  dense-eq  999.6 GB/s  2535 MHz  max_rel_err=5.2e-04;mean_rel_err=5.9e-06;replicas=4;padded_rows=8151
+sputnik_fp32           official  M=16384 K= 4096 N=16 sp=70    248.83 us (p10   246.78, p90   251.55)   19.22 b/w  eff  648.1 GB/s  dense-eq  539.4 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M=16384 K= 4096 N=32 sp=70    145.41 us (p10   143.04, p90   147.46)    9.62 b/w  eff  555.0 GB/s  dense-eq  923.0 GB/s  2535 MHz  max_rel_err=5.0e-04;mean_rel_err=5.9e-06;replicas=4;padded_rows=8151
+sputnik_fp32           official  M=16384 K= 4096 N=32 sp=70    321.54 us (p10   313.34, p90   328.03)   19.22 b/w  eff  501.5 GB/s  dense-eq  417.4 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=16384 K=4096 sparsity=80%
+nnz = 13421763 (+8177 padding entries in 8177 odd rows), fp16 CSR 53.9 MB = 6.42 bits/weight (6 replicas), fp32 CSR 12.82 bits/weight (3 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=16384 K= 4096 N= 1 sp=80    160.77 us (p10   160.00, p90   161.79)   12.82 b/w  eff  669.1 GB/s  dense-eq  834.9 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.7e-04;replicas=3
+sputnik_fp16           official  M=16384 K= 4096 N= 2 sp=80     79.87 us (p10    78.85, p90    80.90)    6.42 b/w  eff  674.2 GB/s  dense-eq 1680.4 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=4.2e-06;replicas=6;padded_rows=8177
+sputnik_fp32           official  M=16384 K= 4096 N= 2 sp=80    158.72 us (p10   158.40, p90   160.58)   12.82 b/w  eff  677.7 GB/s  dense-eq  845.6 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.7e-04;replicas=3
+sputnik_fp16           official  M=16384 K= 4096 N= 4 sp=80     80.10 us (p10    79.26, p90    81.12)    6.42 b/w  eff  672.3 GB/s  dense-eq 1675.7 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=4.7e-06;replicas=6;padded_rows=8177
+sputnik_fp32           official  M=16384 K= 4096 N= 4 sp=80    161.79 us (p10   159.62, p90   163.74)   12.82 b/w  eff  664.9 GB/s  dense-eq  829.6 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=16384 K= 4096 N= 8 sp=80     80.61 us (p10    79.10, p90    81.92)    6.42 b/w  eff  668.1 GB/s  dense-eq 1665.1 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=4.7e-06;replicas=6;padded_rows=8177
+sputnik_fp32           official  M=16384 K= 4096 N= 8 sp=80    166.91 us (p10   164.86, p90   168.96)   12.82 b/w  eff  644.5 GB/s  dense-eq  804.1 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=16384 K= 4096 N=16 sp=80     89.98 us (p10    88.06, p90    91.07)    6.42 b/w  eff  598.4 GB/s  dense-eq 1491.6 GB/s  2535 MHz  max_rel_err=6.5e-04;mean_rel_err=4.8e-06;replicas=6;padded_rows=8177
+sputnik_fp32           official  M=16384 K= 4096 N=16 sp=80    164.86 us (p10   163.74, p90   166.75)   12.82 b/w  eff  652.5 GB/s  dense-eq  814.1 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M=16384 K= 4096 N=32 sp=80     94.14 us (p10    91.14, p90    98.30)    6.42 b/w  eff  572.0 GB/s  dense-eq 1425.7 GB/s  2535 MHz  max_rel_err=6.2e-04;mean_rel_err=4.9e-06;replicas=6;padded_rows=8177
+sputnik_fp32           official  M=16384 K= 4096 N=32 sp=80    227.20 us (p10   221.18, p90   233.47)   12.82 b/w  eff  473.5 GB/s  dense-eq  590.7 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=1.8e-04;replicas=3
+Sputnik: M=16384 K=4096 sparsity=90%
+nnz = 6710881 (+8225 padding entries in 8225 odd rows), fp16 CSR 27.0 MB = 3.22 bits/weight (12 replicas), fp32 CSR 6.42 bits/weight (6 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M=16384 K= 4096 N= 1 sp=90     81.09 us (p10    80.90, p90    82.11)    6.42 b/w  eff  664.5 GB/s  dense-eq 1655.2 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.7e-04;replicas=6
+sputnik_fp16           official  M=16384 K= 4096 N= 2 sp=90     41.82 us (p10    40.96, p90    41.98)    3.22 b/w  eff  645.7 GB/s  dense-eq 3209.1 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=2.6e-06;replicas=12;padded_rows=8225
+sputnik_fp32           official  M=16384 K= 4096 N= 2 sp=90     79.87 us (p10    78.85, p90    80.13)    6.42 b/w  eff  674.6 GB/s  dense-eq 1680.4 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M=16384 K= 4096 N= 4 sp=90     41.92 us (p10    40.96, p90    41.98)    3.22 b/w  eff  644.3 GB/s  dense-eq 3201.8 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=2.9e-06;replicas=12;padded_rows=8225
+sputnik_fp32           official  M=16384 K= 4096 N= 4 sp=90     80.58 us (p10    78.85, p90    81.92)    6.42 b/w  eff  668.7 GB/s  dense-eq 1665.7 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M=16384 K= 4096 N= 8 sp=90     42.94 us (p10    41.98, p90    43.68)    3.22 b/w  eff  628.9 GB/s  dense-eq 3125.4 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=3.2e-06;replicas=12;padded_rows=8225
+sputnik_fp32           official  M=16384 K= 4096 N= 8 sp=90     82.78 us (p10    81.54, p90    83.90)    6.42 b/w  eff  650.9 GB/s  dense-eq 1621.3 GB/s  2535 MHz  max_rel_err=3.8e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M=16384 K= 4096 N=16 sp=90     48.13 us (p10    47.87, p90    49.02)    3.22 b/w  eff  561.2 GB/s  dense-eq 2788.8 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=3.1e-06;replicas=12;padded_rows=8225
+sputnik_fp32           official  M=16384 K= 4096 N=16 sp=90     80.77 us (p10    79.87, p90    81.92)    6.42 b/w  eff  667.1 GB/s  dense-eq 1661.8 GB/s  2535 MHz  max_rel_err=4.3e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M=16384 K= 4096 N=32 sp=90     57.34 us (p10    56.29, p90    59.14)    3.22 b/w  eff  471.0 GB/s  dense-eq 2340.6 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=3.2e-06;replicas=12;padded_rows=8225
+sputnik_fp32           official  M=16384 K= 4096 N=32 sp=90    118.78 us (p10   115.04, p90   121.86)    6.42 b/w  eff  453.6 GB/s  dense-eq 1129.9 GB/s  2535 MHz  max_rel_err=4.3e-04;mean_rel_err=1.8e-04;replicas=6
+Sputnik: M=4096 K=16384 sparsity=50%
+nnz = 33554399 (+2069 padding entries in 2069 odd rows), fp16 CSR 134.3 MB = 16.00 bits/weight (3 replicas), fp32 CSR 32.01 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=16384 N= 1 sp=50    460.80 us (p10   455.68, p90   468.99)   32.01 b/w  eff  582.6 GB/s  dense-eq  291.3 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 2 sp=50    217.09 us (p10   211.97, p90   224.26)   16.00 b/w  eff  618.5 GB/s  dense-eq  618.3 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=2.7e-05;replicas=3;padded_rows=2069
+sputnik_fp32           official  M= 4096 K=16384 N= 2 sp=50    403.46 us (p10   402.08, p90   405.50)   32.01 b/w  eff  665.5 GB/s  dense-eq  332.7 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 4 sp=50    219.14 us (p10   213.63, p90   227.33)   16.00 b/w  eff  612.7 GB/s  dense-eq  612.5 GB/s  2535 MHz  max_rel_err=4.4e-04;mean_rel_err=2.6e-05;replicas=3;padded_rows=2069
+sputnik_fp32           official  M= 4096 K=16384 N= 4 sp=50    412.67 us (p10   410.62, p90   416.77)   32.01 b/w  eff  650.6 GB/s  dense-eq  325.2 GB/s  2535 MHz  max_rel_err=2.5e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 8 sp=50    222.14 us (p10   215.04, p90   229.18)   16.00 b/w  eff  604.4 GB/s  dense-eq  604.2 GB/s  2535 MHz  max_rel_err=4.3e-04;mean_rel_err=2.6e-05;replicas=3;padded_rows=2069
+sputnik_fp32           official  M= 4096 K=16384 N= 8 sp=50    412.45 us (p10   410.50, p90   414.59)   32.01 b/w  eff  651.0 GB/s  dense-eq  325.4 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N=16 sp=50    215.04 us (p10   211.97, p90   221.18)   16.00 b/w  eff  624.3 GB/s  dense-eq  624.2 GB/s  2535 MHz  max_rel_err=4.2e-04;mean_rel_err=2.6e-05;replicas=3;padded_rows=2069
+sputnik_fp32           official  M= 4096 K=16384 N=16 sp=50    425.98 us (p10   422.91, p90   428.77)   32.01 b/w  eff  630.3 GB/s  dense-eq  315.1 GB/s  2535 MHz  max_rel_err=3.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N=32 sp=50    232.16 us (p10   229.38, p90   234.50)   16.00 b/w  eff  578.3 GB/s  dense-eq  578.1 GB/s  2535 MHz  max_rel_err=4.2e-04;mean_rel_err=9.1e-06;replicas=3;padded_rows=2069
+sputnik_fp32           official  M= 4096 K=16384 N=32 sp=50    458.75 us (p10   449.44, p90   468.90)   32.01 b/w  eff  585.2 GB/s  dense-eq  292.6 GB/s  2535 MHz  max_rel_err=4.0e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=4096 K=16384 sparsity=60%
+nnz = 26843520 (+2064 padding entries in 2064 odd rows), fp16 CSR 107.4 MB = 12.80 bits/weight (3 replicas), fp32 CSR 25.61 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=16384 N= 1 sp=60    367.62 us (p10   362.88, p90   372.74)   25.61 b/w  eff  584.3 GB/s  dense-eq  365.1 GB/s  2535 MHz  max_rel_err=2.6e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 2 sp=60    179.20 us (p10   175.23, p90   182.27)   12.80 b/w  eff  599.4 GB/s  dense-eq  749.0 GB/s  2535 MHz  max_rel_err=5.1e-04;mean_rel_err=2.5e-05;replicas=3;padded_rows=2064
+sputnik_fp32           official  M= 4096 K=16384 N= 2 sp=60    321.54 us (p10   318.43, p90   323.74)   25.61 b/w  eff  668.0 GB/s  dense-eq  417.4 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 4 sp=60    180.93 us (p10   177.15, p90   186.37)   12.80 b/w  eff  593.7 GB/s  dense-eq  741.8 GB/s  2535 MHz  max_rel_err=9.6e-04;mean_rel_err=2.4e-05;replicas=3;padded_rows=2064
+sputnik_fp32           official  M= 4096 K=16384 N= 4 sp=60    327.65 us (p10   325.54, p90   331.78)   25.61 b/w  eff  655.6 GB/s  dense-eq  409.6 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 8 sp=60    182.62 us (p10   181.25, p90   186.37)   12.80 b/w  eff  588.2 GB/s  dense-eq  734.9 GB/s  2535 MHz  max_rel_err=9.6e-04;mean_rel_err=2.4e-05;replicas=3;padded_rows=2064
+sputnik_fp32           official  M= 4096 K=16384 N= 8 sp=60    328.70 us (p10   325.63, p90   331.52)   25.61 b/w  eff  653.5 GB/s  dense-eq  408.3 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N=16 sp=60    180.29 us (p10   178.91, p90   184.32)   12.80 b/w  eff  595.8 GB/s  dense-eq  744.5 GB/s  2535 MHz  max_rel_err=9.6e-04;mean_rel_err=2.5e-05;replicas=3;padded_rows=2064
+sputnik_fp32           official  M= 4096 K=16384 N=16 sp=60    339.97 us (p10   338.94, p90   342.02)   25.61 b/w  eff  631.8 GB/s  dense-eq  394.8 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N=32 sp=60    191.87 us (p10   189.44, p90   194.56)   12.80 b/w  eff  559.8 GB/s  dense-eq  699.5 GB/s  2535 MHz  max_rel_err=9.5e-04;mean_rel_err=8.2e-06;replicas=3;padded_rows=2064
+sputnik_fp32           official  M= 4096 K=16384 N=32 sp=60    385.12 us (p10   361.79, p90   396.13)   25.61 b/w  eff  557.7 GB/s  dense-eq  348.5 GB/s  2535 MHz  max_rel_err=4.8e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=4096 K=16384 sparsity=70%
+nnz = 20132641 (+2079 padding entries in 2079 odd rows), fp16 CSR 80.6 MB = 9.60 bits/weight (4 replicas), fp32 CSR 19.21 bits/weight (2 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=16384 N= 1 sp=70    281.60 us (p10   274.43, p90   284.93)   19.21 b/w  eff  572.1 GB/s  dense-eq  476.6 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 2 sp=70    132.10 us (p10   130.05, p90   133.89)    9.60 b/w  eff  609.9 GB/s  dense-eq 1016.1 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=2.3e-05;replicas=4;padded_rows=2079
+sputnik_fp32           official  M= 4096 K=16384 N= 2 sp=70    254.98 us (p10   253.95, p90   257.12)   19.21 b/w  eff  631.9 GB/s  dense-eq  526.4 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 4 sp=70    133.12 us (p10   131.68, p90   137.34)    9.60 b/w  eff  605.3 GB/s  dense-eq 1008.2 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=2.5e-05;replicas=4;padded_rows=2079
+sputnik_fp32           official  M= 4096 K=16384 N= 4 sp=70    261.12 us (p10   253.79, p90   265.18)   19.21 b/w  eff  617.0 GB/s  dense-eq  514.0 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N= 8 sp=70    136.13 us (p10   133.86, p90   139.26)    9.60 b/w  eff  591.9 GB/s  dense-eq  986.0 GB/s  2535 MHz  max_rel_err=5.5e-04;mean_rel_err=2.4e-05;replicas=4;padded_rows=2079
+sputnik_fp32           official  M= 4096 K=16384 N= 8 sp=70    260.00 us (p10   255.74, p90   263.17)   19.21 b/w  eff  619.7 GB/s  dense-eq  516.2 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N=16 sp=70    132.80 us (p10   131.81, p90   134.14)    9.60 b/w  eff  606.7 GB/s  dense-eq 1010.7 GB/s  2535 MHz  max_rel_err=5.4e-04;mean_rel_err=2.3e-05;replicas=4;padded_rows=2079
+sputnik_fp32           official  M= 4096 K=16384 N=16 sp=70    266.34 us (p10   264.99, p90   268.29)   19.21 b/w  eff  604.9 GB/s  dense-eq  503.9 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=2
+sputnik_fp16           official  M= 4096 K=16384 N=32 sp=70    141.31 us (p10   140.16, p90   144.38)    9.60 b/w  eff  570.2 GB/s  dense-eq  949.8 GB/s  2535 MHz  max_rel_err=5.4e-04;mean_rel_err=8.1e-06;replicas=4;padded_rows=2079
+sputnik_fp32           official  M= 4096 K=16384 N=32 sp=70    305.95 us (p10   301.89, p90   309.44)   19.21 b/w  eff  526.6 GB/s  dense-eq  438.7 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=1.8e-04;replicas=2
+Sputnik: M=4096 K=16384 sparsity=80%
+nnz = 13421763 (+2051 padding entries in 2051 odd rows), fp16 CSR 53.7 MB = 6.40 bits/weight (6 replicas), fp32 CSR 12.81 bits/weight (3 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=16384 N= 1 sp=80    186.21 us (p10   181.89, p90   188.42)   12.81 b/w  eff  576.9 GB/s  dense-eq  720.8 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=1.7e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=16384 N= 2 sp=80     86.02 us (p10    84.86, p90    87.04)    6.40 b/w  eff  624.6 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=3.7e-04;mean_rel_err=1.8e-05;replicas=6;padded_rows=2051
+sputnik_fp32           official  M= 4096 K=16384 N= 2 sp=80    163.84 us (p10   160.83, p90   165.89)   12.81 b/w  eff  655.7 GB/s  dense-eq  819.2 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=16384 N= 4 sp=80     87.04 us (p10    86.02, p90    88.96)    6.40 b/w  eff  617.3 GB/s  dense-eq 1542.0 GB/s  2535 MHz  max_rel_err=7.3e-04;mean_rel_err=2.0e-05;replicas=6;padded_rows=2051
+sputnik_fp32           official  M= 4096 K=16384 N= 4 sp=80    167.94 us (p10   166.91, p90   169.86)   12.81 b/w  eff  639.7 GB/s  dense-eq  799.2 GB/s  2535 MHz  max_rel_err=3.8e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=16384 N= 8 sp=80     88.80 us (p10    87.71, p90    90.11)    6.40 b/w  eff  605.0 GB/s  dense-eq 1511.5 GB/s  2535 MHz  max_rel_err=6.7e-04;mean_rel_err=2.1e-05;replicas=6;padded_rows=2051
+sputnik_fp32           official  M= 4096 K=16384 N= 8 sp=80    169.98 us (p10   168.96, p90   171.01)   12.81 b/w  eff  632.0 GB/s  dense-eq  789.6 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=16384 N=16 sp=80     86.02 us (p10    85.79, p90    87.04)    6.40 b/w  eff  624.6 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=2.1e-05;replicas=6;padded_rows=2051
+sputnik_fp32           official  M= 4096 K=16384 N=16 sp=80    175.10 us (p10   174.08, p90   176.06)   12.81 b/w  eff  613.5 GB/s  dense-eq  766.5 GB/s  2535 MHz  max_rel_err=3.1e-04;mean_rel_err=1.8e-04;replicas=3
+sputnik_fp16           official  M= 4096 K=16384 N=32 sp=80     92.19 us (p10    91.14, p90    94.08)    6.40 b/w  eff  582.8 GB/s  dense-eq 1455.9 GB/s  2535 MHz  max_rel_err=5.9e-04;mean_rel_err=6.5e-06;replicas=6;padded_rows=2051
+sputnik_fp32           official  M= 4096 K=16384 N=32 sp=80    210.94 us (p10   207.87, p90   217.79)   12.81 b/w  eff  509.3 GB/s  dense-eq  636.3 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.8e-04;replicas=3
+Sputnik: M=4096 K=16384 sparsity=90%
+nnz = 6710881 (+2039 padding entries in 2039 odd rows), fp16 CSR 26.9 MB = 3.20 bits/weight (12 replicas), fp32 CSR 6.41 bits/weight (6 replicas)
+sputnik_fp16: N=1 unsupported (half2 kernels need even N); fp32 only
+sputnik_fp32           official  M= 4096 K=16384 N= 1 sp=90     92.16 us (p10    90.08, p90    94.21)    6.41 b/w  eff  583.1 GB/s  dense-eq 1456.4 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K=16384 N= 2 sp=90     44.03 us (p10    43.01, p90    44.70)    3.20 b/w  eff  610.6 GB/s  dense-eq 3048.2 GB/s  2535 MHz  max_rel_err=5.7e-04;mean_rel_err=1.4e-05;replicas=12;padded_rows=2039
+sputnik_fp32           official  M= 4096 K=16384 N= 2 sp=90     78.85 us (p10    77.82, p90    79.87)    6.41 b/w  eff  681.5 GB/s  dense-eq 1702.2 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K=16384 N= 4 sp=90     44.74 us (p10    44.03, p90    45.82)    3.20 b/w  eff  601.0 GB/s  dense-eq 3000.2 GB/s  2535 MHz  max_rel_err=5.4e-04;mean_rel_err=1.5e-05;replicas=12;padded_rows=2039
+sputnik_fp32           official  M= 4096 K=16384 N= 4 sp=90     80.90 us (p10    79.78, p90    81.92)    6.41 b/w  eff  664.3 GB/s  dense-eq 1659.1 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K=16384 N= 8 sp=90     47.10 us (p10    46.91, p90    48.13)    3.20 b/w  eff  570.7 GB/s  dense-eq 2849.4 GB/s  2535 MHz  max_rel_err=5.4e-04;mean_rel_err=1.5e-05;replicas=12;padded_rows=2039
+sputnik_fp32           official  M= 4096 K=16384 N= 8 sp=90     81.66 us (p10    80.13, p90    82.91)    6.41 b/w  eff  658.0 GB/s  dense-eq 1643.5 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K=16384 N=16 sp=90     53.89 us (p10    53.25, p90    54.27)    3.20 b/w  eff  498.9 GB/s  dense-eq 2490.7 GB/s  2535 MHz  max_rel_err=4.8e-04;mean_rel_err=1.3e-05;replicas=12;padded_rows=2039
+sputnik_fp32           official  M= 4096 K=16384 N=16 sp=90     86.02 us (p10    85.76, p90    88.06)    6.41 b/w  eff  624.7 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=4.3e-04;mean_rel_err=1.8e-04;replicas=6
+sputnik_fp16           official  M= 4096 K=16384 N=32 sp=90     59.65 us (p10    59.04, p90    60.70)    3.20 b/w  eff  450.7 GB/s  dense-eq 2250.2 GB/s  2535 MHz  max_rel_err=4.6e-04;mean_rel_err=4.3e-06;replicas=12;padded_rows=2039
+sputnik_fp32           official  M= 4096 K=16384 N=32 sp=90    134.14 us (p10   133.12, p90   135.23)    6.41 b/w  eff  400.6 GB/s  dense-eq 1000.5 GB/s  2535 MHz  max_rel_err=4.3e-04;mean_rel_err=1.8e-04;replicas=6
+done: /home/shehroz/sparse_llm/research/baselines/sputnik/../results/sputnik.csv

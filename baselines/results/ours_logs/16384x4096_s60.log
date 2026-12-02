@@ -1,0 +1,27 @@
+GPU: NVIDIA GeForce RTX 4090, 128 SMs, L2 72 MB, peak DRAM bandwidth 1008 GB/s
+Model: one random 16384 x 4096 layer, sparsity 60.0%
+
+format (all layers)              MB  bits/weight  replicas
+dense fp16                    134.2        16.00         3
+Tiled-CSL                     107.4        12.81         3
+Tiled-CSL + reorder           107.4        12.81         3
+bitmap                         62.3         7.42         6
+
+Correctness: max |ours - cuBLAS| / max |cuBLAS|, worst over all 1 layers
+kernel                       N=1        N=8        N=16       N=32  
+ours: dense                4.0e-04 ok   3.4e-04 ok   3.9e-04 ok   3.9e-04 ok
+Tiled-CSL (Flash-LLM)      4.0e-04 ok   3.4e-04 ok   3.9e-04 ok   3.9e-04 ok
+Tiled-CSL + reorder        4.0e-04 ok   3.4e-04 ok   3.9e-04 ok   3.9e-04 ok
+bitmap                     4.0e-04 ok   3.4e-04 ok   3.9e-04 ok   3.9e-04 ok
+
+Latency of one pass over all 1 weight matrices (CUDA graph replay, median of 5)
+kernel                        N=1   GB/s      x      N=8   GB/s      x     N=16   GB/s      x     N=32   GB/s      x
+cuBLAS (dense)              142us    943  1.04x    144us    930  1.04x    145us    924  1.04x    151us    887  1.03x
+ours: dense                 148us    906  1.00x    150us    894  1.00x    152us    885  1.00x    155us    864  1.00x
+Tiled-CSL (Flash-LLM)       115us    938  1.29x    115us    938  1.31x    115us    936  1.32x    116us    929  1.34x
+Tiled-CSL + reorder         115us    938  1.29x    115us    938  1.31x    115us    936  1.32x    115us    931  1.35x
+bitmap                       78us    799  1.90x     78us    798  1.92x     80us    780  1.90x     82us    760  1.90x
+launch-only floor             1us      -             1us      -             1us      -             1us      -       
+ideal dense @ peak BW       133us   1008           133us   1008           133us   1008           133us   1008       
+(x = speedup over 'ours: dense', the same kernel reading every weight including the zeros)
+not included above: zeroing the fp32 outputs of all layers costs 1.4us (N=1) 1.4us (N=8) 1.6us (N=16) 2.0us (N=32)

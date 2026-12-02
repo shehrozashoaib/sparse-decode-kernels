@@ -1,0 +1,712 @@
+234 invocations, 636 already done
+[1/234] macko|llama2-7b-nm50,layer00_q_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     30.40 us (p10    29.70, p90    30.72)   10.02 b/w  eff  691.4 GB/s  dense-eq 1103.8 GB/s  2535 MHz  max_rel_err=1.0e-05;mean_rel_err=2.1e-08;replicas=15;pad
+[2/234] macko|llama2-7b-nm50,layer00_q_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     28.29 us (p10    27.65, p90    28.67)    9.03 b/w  eff  669.4 GB/s  dense-eq 1186.2 GB/s  2535 MHz  max_rel_err=8.3e-05;mean_rel_err=2.1e-07;replicas=17;pad
+[3/234] macko|llama2-7b-nm50,layer00_q_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     26.27 us (p10    25.60, p90    26.62)    8.04 b/w  eff  642.1 GB/s  dense-eq 1277.2 GB/s  2535 MHz  max_rel_err=5.2e-06;mean_rel_err=1.0e-08;replicas=19;pad
+[4/234] macko|llama2-7b-nm50,layer00_q_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     24.45 us (p10    23.55, p90    24.67)    7.07 b/w  eff  606.3 GB/s  dense-eq 1372.5 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=4.5e-07;replicas=22;pad
+[5/234] macko|llama2-7b-nm50,layer00_q_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     22.53 us (p10    21.50, p90    23.55)    6.11 b/w  eff  568.6 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=4.0e-05;mean_rel_err=7.8e-08;replicas=25;pad
+[6/234] macko|llama2-7b-nm50,layer00_q_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     20.48 us (p10    20.16, p90    21.50)    5.17 b/w  eff  529.1 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=6.3e-07;mean_rel_err=1.1e-09;replicas=30;pad
+[7/234] macko|llama2-7b-nm50,layer00_k_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     29.70 us (p10    28.96, p90    30.72)   10.02 b/w  eff  707.8 GB/s  dense-eq 1129.9 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=3.5e-07;replicas=15;pad
+[8/234] macko|llama2-7b-nm50,layer00_k_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     27.49 us (p10    26.62, p90    28.03)    9.03 b/w  eff  688.9 GB/s  dense-eq 1220.7 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=5.7e-07;replicas=17;pad
+[9/234] macko|llama2-7b-nm50,layer00_k_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     25.54 us (p10    24.58, p90    25.60)    8.04 b/w  eff  660.5 GB/s  dense-eq 1314.0 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=4.3e-07;replicas=19;pad
+[10/234] macko|llama2-7b-nm50,layer00_k_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     23.36 us (p10    22.50, p90    23.87)    7.06 b/w  eff  634.2 GB/s  dense-eq 1436.4 GB/s  2535 MHz  max_rel_err=4.7e-06;mean_rel_err=1.6e-08;replicas=22;pad
+[11/234] macko|llama2-7b-nm50,layer00_k_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     21.50 us (p10    20.48, p90    22.21)    6.10 b/w  eff  594.7 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=7.2e-08;replicas=25;pad
+[12/234] macko|llama2-7b-nm50,layer00_k_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     19.26 us (p10    18.43, p90    20.48)    5.15 b/w  eff  560.6 GB/s  dense-eq 1741.8 GB/s  2535 MHz  max_rel_err=1.7e-08;mean_rel_err=3.4e-11;replicas=30;pad
+[13/234] macko|llama2-7b-nm50,layer00_v_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     29.50 us (p10    28.67, p90    29.92)   10.01 b/w  eff  711.4 GB/s  dense-eq 1137.3 GB/s  2535 MHz  max_rel_err=9.7e-05;mean_rel_err=3.8e-07;replicas=15;pad
+[14/234] macko|llama2-7b-nm50,layer00_v_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     27.65 us (p10    26.62, p90    28.61)    9.01 b/w  eff  683.5 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=2.4e-05;mean_rel_err=4.7e-08;replicas=17;pad
+[15/234] macko|llama2-7b-nm50,layer00_v_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     25.54 us (p10    24.58, p90    25.60)    8.02 b/w  eff  658.4 GB/s  dense-eq 1314.0 GB/s  2535 MHz  max_rel_err=2.4e-05;mean_rel_err=5.7e-08;replicas=19;pad
+[16/234] macko|llama2-7b-nm50,layer00_v_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     23.55 us (p10    22.53, p90    24.22)    7.03 b/w  eff  626.2 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=1.5e-06;mean_rel_err=3.3e-09;replicas=22;pad
+[17/234] macko|llama2-7b-nm50,layer00_v_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     21.50 us (p10    20.48, p90    22.50)    6.06 b/w  eff  591.3 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=3.9e-07;mean_rel_err=9.1e-10;replicas=25;pad
+[18/234] macko|llama2-7b-nm50,layer00_v_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     19.46 us (p10    18.43, p90    20.42)    5.12 b/w  eff  552.1 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=9.7e-05;mean_rel_err=1.9e-07;replicas=30;pad
+[19/234] macko|llama2-7b-nm50,layer00_o_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.72 us (p10    26.62, p90    27.65)   10.01 b/w  eff  785.5 GB/s  dense-eq 1255.8 GB/s  2535 MHz  max_rel_err=5.2e-07;mean_rel_err=1.0e-09;replicas=15;pad
+[20/234] macko|llama2-7b-nm50,layer00_o_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.29, p90    25.38)    8.99 b/w  eff  766.8 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=17;pad
+[21/234] macko|llama2-7b-nm50,layer00_o_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.43 us (p10    21.50, p90    22.53)    7.95 b/w  eff  743.5 GB/s  dense-eq 1495.8 GB/s  2535 MHz  max_rel_err=6.6e-05;mean_rel_err=1.8e-07;replicas=19;pad
+[22/234] macko|llama2-7b-nm50,layer00_o_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.19 us (p10    19.46, p90    20.48)    6.93 b/w  eff  719.8 GB/s  dense-eq 1661.8 GB/s  2535 MHz  max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=22;pad
+[23/234] macko|llama2-7b-nm50,layer00_o_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.24 us (p10    17.41, p90    18.43)    5.93 b/w  eff  681.8 GB/s  dense-eq 1839.6 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=2.7e-07;replicas=26;pad
+[24/234] macko|llama2-7b-nm50,layer00_o_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.10 us (p10    15.36, p90    17.02)    4.96 b/w  eff  646.5 GB/s  dense-eq 2084.6 GB/s  2535 MHz  max_rel_err=1.0e-06;mean_rel_err=2.0e-09;replicas=31;pad
+[25/234] macko|llama2-7b-nm50,layer00_gate_proj,sgpt|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.56 us (p10    66.34, p90    67.42)   10.01 b/w  eff  847.4 GB/s  dense-eq 1354.8 GB/s  2535 MHz  max_rel_err=9.0e-05;mean_rel_err=1.4e-07;replicas=6;padd
+[26/234] macko|llama2-7b-nm50,layer00_gate_proj,sgpt|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.42 us (p10    60.42, p90    61.44)    9.01 b/w  eff  840.4 GB/s  dense-eq 1492.6 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=9.8e-08;replicas=7;padd
+[27/234] macko|llama2-7b-nm50,layer00_gate_proj,sgpt|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     55.26 us (p10    54.27, p90    55.94)    8.01 b/w  eff  816.9 GB/s  dense-eq 1631.8 GB/s  2535 MHz  max_rel_err=3.8e-04;mean_rel_err=3.1e-07;replicas=7;padd
+[28/234] macko|llama2-7b-nm50,layer00_gate_proj,sgpt|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     49.25 us (p10    49.15, p90    50.18)    7.01 b/w  eff  802.6 GB/s  dense-eq 1831.1 GB/s  2535 MHz  max_rel_err=2.3e-05;mean_rel_err=3.3e-08;replicas=8;padd
+[29/234] macko|llama2-7b-nm50,layer00_gate_proj,sgpt|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     43.74 us (p10    43.01, p90    44.03)    6.02 b/w  eff  776.0 GB/s  dense-eq 2061.5 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=1.7e-07;replicas=10;pad
+[30/234] macko|llama2-7b-nm50,layer00_gate_proj,sgpt|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     38.72 us (p10    37.89, p90    38.91)    5.05 b/w  eff  735.1 GB/s  dense-eq 2329.0 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=1.1e-07;replicas=12;pad
+[31/234] macko|llama2-7b-nm50,layer00_up_proj,sgpt|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     65.54 us (p10    65.44, p90    66.43)   10.01 b/w  eff  860.7 GB/s  dense-eq 1376.0 GB/s  2535 MHz  max_rel_err=8.1e-05;mean_rel_err=1.2e-07;replicas=6;padd
+[32/234] macko|llama2-7b-nm50,layer00_up_proj,sgpt|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.16 us (p10    59.39, p90    60.42)    9.01 b/w  eff  844.0 GB/s  dense-eq 1499.0 GB/s  2535 MHz  max_rel_err=8.2e-05;mean_rel_err=5.6e-08;replicas=7;padd
+[33/234] macko|llama2-7b-nm50,layer00_up_proj,sgpt|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     54.18 us (p10    53.25, p90    54.34)    8.01 b/w  eff  833.2 GB/s  dense-eq 1664.5 GB/s  2535 MHz  max_rel_err=2.0e-05;mean_rel_err=2.1e-08;replicas=7;padd
+[34/234] macko|llama2-7b-nm50,layer00_up_proj,sgpt|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     48.06 us (p10    47.10, p90    48.22)    7.01 b/w  eff  822.3 GB/s  dense-eq 1876.2 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=3.2e-07;replicas=8;padd
+[35/234] macko|llama2-7b-nm50,layer00_up_proj,sgpt|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     41.98 us (p10    41.79, p90    42.78)    6.02 b/w  eff  808.4 GB/s  dense-eq 2147.9 GB/s  2535 MHz  max_rel_err=9.1e-05;mean_rel_err=9.1e-08;replicas=10;pad
+[36/234] macko|llama2-7b-nm50,layer00_up_proj,sgpt|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     36.74 us (p10    35.84, p90    36.86)    5.05 b/w  eff  774.5 GB/s  dense-eq 2454.7 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=2.5e-07;replicas=12;pad
+[37/234] macko|llama2-7b-nm50,layer00_down_proj,sgpt|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     66.56 us (p10    65.54, p90    67.58)   10.00 b/w  eff  847.0 GB/s  dense-eq 1354.8 GB/s  2535 MHz  max_rel_err=6.8e-06;mean_rel_err=2.7e-08;replicas=6;padd
+[38/234] macko|llama2-7b-nm50,layer00_down_proj,sgpt|55
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=55     61.41 us (p10    60.42, p90    62.46)    9.00 b/w  eff  826.3 GB/s  dense-eq 1468.5 GB/s  2535 MHz  max_rel_err=3.4e-06;mean_rel_err=1.6e-08;replicas=7;padd
+[39/234] macko|llama2-7b-nm50,layer00_down_proj,sgpt|60
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=60     56.32 us (p10    55.30, p90    57.34)    8.00 b/w  eff  800.7 GB/s  dense-eq 1601.2 GB/s  2535 MHz  max_rel_err=1.3e-05;mean_rel_err=3.3e-08;replicas=7;padd
+[40/234] macko|llama2-7b-nm50,layer00_down_proj,sgpt|65
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=65     51.20 us (p10    50.18, p90    52.22)    7.00 b/w  eff  770.6 GB/s  dense-eq 1761.3 GB/s  2535 MHz  max_rel_err=1.3e-05;mean_rel_err=6.9e-08;replicas=8;padd
+[41/234] macko|llama2-7b-nm50,layer00_down_proj,sgpt|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     46.05 us (p10    45.02, p90    47.10)    6.01 b/w  eff  735.0 GB/s  dense-eq 1958.3 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=2.2e-07;replicas=10;pad
+[42/234] macko|llama2-7b-nm50,layer00_down_proj,sgpt|75
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=75     40.77 us (p10    39.84, p90    41.15)    5.03 b/w  eff  695.2 GB/s  dense-eq 2212.0 GB/s  2535 MHz  max_rel_err=8.2e-07;mean_rel_err=2.3e-09;replicas=12;pad
+[43/234] macko|llama2-7b-nm50,layer16_q_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.29 us (p10    27.65, p90    28.67)   10.01 b/w  eff  742.5 GB/s  dense-eq 1186.2 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=8.9e-08;replicas=15;pad
+[44/234] macko|llama2-7b-nm50,layer16_q_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    25.34, p90    26.62)    9.02 b/w  eff  739.2 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=17;pad
+[45/234] macko|llama2-7b-nm50,layer16_q_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    22.53, p90    24.58)    8.04 b/w  eff  715.7 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=4.9e-04;mean_rel_err=8.9e-07;replicas=19;pad
+[46/234] macko|llama2-7b-nm50,layer16_q_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    20.48, p90    22.30)    7.06 b/w  eff  688.3 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=2.0e-07;replicas=22;pad
+[47/234] macko|llama2-7b-nm50,layer16_q_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.13)    6.09 b/w  eff  656.2 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=7.2e-07;replicas=25;pad
+[48/234] macko|llama2-7b-nm50,layer16_q_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.41 us (p10    16.38, p90    18.43)    5.13 b/w  eff  618.5 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=6.9e-08;replicas=30;pad
+[49/234] macko|llama2-7b-nm50,layer16_k_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.54 us (p10    27.65, p90    28.67)   10.02 b/w  eff  736.0 GB/s  dense-eq 1175.5 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=4.1e-07;replicas=15;pad
+[50/234] macko|llama2-7b-nm50,layer16_k_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.76 us (p10    25.60, p90    26.62)    9.03 b/w  eff  735.0 GB/s  dense-eq 1302.6 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=3.3e-07;replicas=17;pad
+[51/234] macko|llama2-7b-nm50,layer16_k_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    23.39, p90    24.38)    8.05 b/w  eff  716.4 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=1.7e-06;mean_rel_err=5.3e-09;replicas=19;pad
+[52/234] macko|llama2-7b-nm50,layer16_k_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    20.48, p90    22.43)    7.07 b/w  eff  689.4 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=1.8e-06;mean_rel_err=2.7e-09;replicas=22;pad
+[53/234] macko|llama2-7b-nm50,layer16_k_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.48)    6.10 b/w  eff  657.9 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=5.4e-05;mean_rel_err=1.6e-07;replicas=25;pad
+[54/234] macko|llama2-7b-nm50,layer16_k_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.41 us (p10    16.38, p90    18.21)    5.15 b/w  eff  620.8 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=3.6e-07;replicas=30;pad
+[55/234] macko|llama2-7b-nm50,layer16_v_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    26.62, p90    27.90)   10.01 b/w  eff  759.1 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=4.6e-05;mean_rel_err=5.8e-08;replicas=15;pad
+[56/234] macko|llama2-7b-nm50,layer16_v_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.44 us (p10    24.58, p90    25.60)    9.01 b/w  eff  742.6 GB/s  dense-eq 1319.0 GB/s  2535 MHz  max_rel_err=2.8e-06;mean_rel_err=6.5e-09;replicas=17;pad
+[57/234] macko|llama2-7b-nm50,layer16_v_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.94 us (p10    22.14, p90    23.55)    8.01 b/w  eff  732.2 GB/s  dense-eq 1462.4 GB/s  2535 MHz  max_rel_err=2.3e-05;mean_rel_err=7.2e-08;replicas=19;pad
+[58/234] macko|llama2-7b-nm50,layer16_v_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.48 us (p10    19.74, p90    21.34)    7.02 b/w  eff  718.4 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=7.5e-08;mean_rel_err=8.7e-11;replicas=22;pad
+[59/234] macko|llama2-7b-nm50,layer16_v_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    17.41, p90    19.46)    6.03 b/w  eff  686.1 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=1.9e-07;replicas=25;pad
+[60/234] macko|llama2-7b-nm50,layer16_v_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.96 us (p10    15.36, p90    17.41)    5.06 b/w  eff  625.8 GB/s  dense-eq 1978.4 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=2.7e-07;replicas=30;pad
+[61/234] macko|llama2-7b-nm50,layer16_o_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.33 us (p10    26.62, p90    27.71)   10.01 b/w  eff  768.0 GB/s  dense-eq 1227.8 GB/s  2535 MHz  max_rel_err=2.5e-05;mean_rel_err=6.1e-08;replicas=15;pad
+[62/234] macko|llama2-7b-nm50,layer16_o_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    24.96, p90    26.59)    9.01 b/w  eff  737.9 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=5.2e-07;replicas=17;pad
+[63/234] macko|llama2-7b-nm50,layer16_o_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.30 us (p10    22.37, p90    24.19)    8.00 b/w  eff  720.5 GB/s  dense-eq 1440.4 GB/s  2535 MHz  max_rel_err=1.8e-07;mean_rel_err=3.7e-10;replicas=19;pad
+[64/234] macko|llama2-7b-nm50,layer16_o_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.38 us (p10    20.48, p90    22.24)    7.00 b/w  eff  686.8 GB/s  dense-eq 1569.7 GB/s  2535 MHz  max_rel_err=2.4e-05;mean_rel_err=3.0e-08;replicas=22;pad
+[65/234] macko|llama2-7b-nm50,layer16_o_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.30 us (p10    18.43, p90    19.46)    6.01 b/w  eff  653.1 GB/s  dense-eq 1738.9 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=3.2e-07;replicas=25;pad
+[66/234] macko|llama2-7b-nm50,layer16_o_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.41 us (p10    16.38, p90    18.43)    5.04 b/w  eff  606.6 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.1e-07;replicas=30;pad
+[67/234] macko|llama2-7b-nm50,layer16_gate_proj,sgpt|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     65.79 us (p10    65.54, p90    66.56)   10.01 b/w  eff  857.4 GB/s  dense-eq 1370.6 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=1.3e-07;replicas=6;padd
+[68/234] macko|llama2-7b-nm50,layer16_gate_proj,sgpt|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.42 us (p10    59.39, p90    60.48)    9.01 b/w  eff  840.4 GB/s  dense-eq 1492.6 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=5.7e-08;replicas=7;padd
+[69/234] macko|llama2-7b-nm50,layer16_gate_proj,sgpt|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     54.43 us (p10    54.27, p90    55.30)    8.01 b/w  eff  829.5 GB/s  dense-eq 1656.7 GB/s  2535 MHz  max_rel_err=5.4e-05;mean_rel_err=3.9e-08;replicas=7;padd
+[70/234] macko|llama2-7b-nm50,layer16_gate_proj,sgpt|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     49.15 us (p10    48.13, p90    49.15)    7.02 b/w  eff  804.7 GB/s  dense-eq 1834.7 GB/s  2535 MHz  max_rel_err=2.2e-04;mean_rel_err=2.0e-07;replicas=8;padd
+[71/234] macko|llama2-7b-nm50,layer16_gate_proj,sgpt|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     43.23 us (p10    43.01, p90    44.03)    6.03 b/w  eff  786.5 GB/s  dense-eq 2085.9 GB/s  2535 MHz  max_rel_err=2.7e-05;mean_rel_err=3.2e-08;replicas=10;pad
+[72/234] macko|llama2-7b-nm50,layer16_gate_proj,sgpt|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     37.89 us (p10    37.15, p90    38.21)    5.07 b/w  eff  753.6 GB/s  dense-eq 2380.1 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=4.1e-08;replicas=12;pad
+[73/234] macko|llama2-7b-nm50,layer16_up_proj,sgpt|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     65.54 us (p10    65.25, p90    65.79)   10.01 b/w  eff  860.7 GB/s  dense-eq 1376.0 GB/s  2535 MHz  max_rel_err=7.5e-05;mean_rel_err=9.1e-08;replicas=6;padd
+[74/234] macko|llama2-7b-nm50,layer16_up_proj,sgpt|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     59.65 us (p10    59.36, p90    60.42)    9.01 b/w  eff  851.2 GB/s  dense-eq 1511.8 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=3.1e-08;replicas=7;padd
+[75/234] macko|llama2-7b-nm50,layer16_up_proj,sgpt|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     54.27 us (p10    53.25, p90    54.30)    8.01 b/w  eff  831.9 GB/s  dense-eq 1661.6 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=4.7e-08;replicas=7;padd
+[76/234] macko|llama2-7b-nm50,layer16_up_proj,sgpt|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     48.13 us (p10    47.10, p90    48.19)    7.02 b/w  eff  821.5 GB/s  dense-eq 1873.7 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=4.0e-08;replicas=8;padd
+[77/234] macko|llama2-7b-nm50,layer16_up_proj,sgpt|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     41.98 us (p10    41.22, p90    42.94)    6.03 b/w  eff  809.1 GB/s  dense-eq 2147.9 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=1.0e-07;replicas=10;pad
+[78/234] macko|llama2-7b-nm50,layer16_up_proj,sgpt|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     36.70 us (p10    35.84, p90    36.86)    5.06 b/w  eff  776.3 GB/s  dense-eq 2456.9 GB/s  2535 MHz  max_rel_err=5.1e-06;mean_rel_err=3.3e-09;replicas=12;pad
+[79/234] macko|llama2-7b-nm50,layer16_down_proj,sgpt|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     65.54 us (p10    64.51, p90    66.56)   10.00 b/w  eff  860.3 GB/s  dense-eq 1376.0 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=4.2e-08;replicas=6;padd
+[80/234] macko|llama2-7b-nm50,layer16_down_proj,sgpt|55
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=55     60.10 us (p10    58.37, p90    60.67)    9.00 b/w  eff  844.4 GB/s  dense-eq 1500.6 GB/s  2535 MHz  max_rel_err=5.7e-05;mean_rel_err=1.5e-07;replicas=7;padd
+[81/234] macko|llama2-7b-nm50,layer16_down_proj,sgpt|60
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=60     55.17 us (p10    53.98, p90    56.32)    8.01 b/w  eff  817.9 GB/s  dense-eq 1634.6 GB/s  2535 MHz  max_rel_err=7.5e-06;mean_rel_err=8.8e-09;replicas=7;padd
+[82/234] macko|llama2-7b-nm50,layer16_down_proj,sgpt|65
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=65     49.44 us (p10    48.74, p90    50.21)    7.01 b/w  eff  799.2 GB/s  dense-eq 1824.0 GB/s  2535 MHz  max_rel_err=3.0e-05;mean_rel_err=5.9e-08;replicas=8;padd
+[83/234] macko|llama2-7b-nm50,layer16_down_proj,sgpt|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     43.33 us (p10    41.98, p90    44.03)    6.02 b/w  eff  783.5 GB/s  dense-eq 2081.3 GB/s  2535 MHz  max_rel_err=6.1e-05;mean_rel_err=1.5e-07;replicas=10;pad
+[84/234] macko|llama2-7b-nm50,layer16_down_proj,sgpt|75
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=75     37.89 us (p10    37.18, p90    38.91)    5.05 b/w  eff  751.6 GB/s  dense-eq 2380.1 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=1.9e-07;replicas=12;pad
+[85/234] macko|llama2-7b-nm50,layer31_q_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.78 us (p10    27.58, p90    28.67)   10.01 b/w  eff  756.0 GB/s  dense-eq 1208.0 GB/s  2535 MHz  max_rel_err=6.6e-05;mean_rel_err=1.3e-07;replicas=15;pad
+[86/234] macko|llama2-7b-nm50,layer31_q_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    25.38, p90    26.62)    9.02 b/w  eff  738.7 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=2.0e-07;replicas=17;pad
+[87/234] macko|llama2-7b-nm50,layer31_q_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    23.20, p90    24.54)    8.02 b/w  eff  714.6 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=3.4e-05;mean_rel_err=6.8e-08;replicas=19;pad
+[88/234] macko|llama2-7b-nm50,layer31_q_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    21.15, p90    22.53)    7.04 b/w  eff  686.5 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=8.4e-06;mean_rel_err=1.8e-08;replicas=22;pad
+[89/234] macko|llama2-7b-nm50,layer31_q_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.71 us (p10    18.43, p90    20.48)    6.06 b/w  eff  645.0 GB/s  dense-eq 1702.2 GB/s  2535 MHz  max_rel_err=8.2e-06;mean_rel_err=1.8e-08;replicas=25;pad
+[90/234] macko|llama2-7b-nm50,layer31_q_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     18.14 us (p10    17.15, p90    18.43)    5.10 b/w  eff  589.7 GB/s  dense-eq 1849.3 GB/s  2535 MHz  max_rel_err=3.1e-08;mean_rel_err=7.0e-11;replicas=30;pad
+[91/234] macko|llama2-7b-nm50,layer31_k_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.38 us (p10    27.65, p90    28.67)   10.01 b/w  eff  740.0 GB/s  dense-eq 1182.2 GB/s  2535 MHz  max_rel_err=1.4e-05;mean_rel_err=3.9e-08;replicas=15;pad
+[92/234] macko|llama2-7b-nm50,layer31_k_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     26.27 us (p10    25.60, p90    26.62)    9.02 b/w  eff  720.0 GB/s  dense-eq 1277.2 GB/s  2535 MHz  max_rel_err=7.1e-06;mean_rel_err=2.0e-08;replicas=17;pad
+[93/234] macko|llama2-7b-nm50,layer31_k_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.65 us (p10    23.46, p90    24.58)    8.03 b/w  eff  712.1 GB/s  dense-eq 1418.9 GB/s  2535 MHz  max_rel_err=5.7e-05;mean_rel_err=1.5e-07;replicas=19;pad
+[94/234] macko|llama2-7b-nm50,layer31_k_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.66 us (p10    21.38, p90    22.53)    7.05 b/w  eff  682.1 GB/s  dense-eq 1548.9 GB/s  2535 MHz  max_rel_err=1.5e-05;mean_rel_err=2.2e-08;replicas=22;pad
+[95/234] macko|llama2-7b-nm50,layer31_k_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.71 us (p10    18.43, p90    20.48)    6.07 b/w  eff  646.1 GB/s  dense-eq 1702.2 GB/s  2535 MHz  max_rel_err=9.4e-07;mean_rel_err=1.4e-09;replicas=25;pad
+[96/234] macko|llama2-7b-nm50,layer31_k_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.41 us (p10    16.38, p90    18.43)    5.11 b/w  eff  616.1 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=6.6e-05;mean_rel_err=1.2e-07;replicas=30;pad
+[97/234] macko|llama2-7b-nm50,layer31_v_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    26.62, p90    27.81)   10.01 b/w  eff  759.1 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=4.1e-05;mean_rel_err=6.4e-08;replicas=15;pad
+[98/234] macko|llama2-7b-nm50,layer31_v_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    24.93, p90    26.30)    9.01 b/w  eff  738.0 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=5.2e-06;mean_rel_err=1.7e-08;replicas=17;pad
+[99/234] macko|llama2-7b-nm50,layer31_v_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    23.23, p90    24.32)    8.01 b/w  eff  713.4 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=8.4e-05;mean_rel_err=2.3e-07;replicas=19;pad
+[100/234] macko|llama2-7b-nm50,layer31_v_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.44 us (p10    20.48, p90    21.73)    7.02 b/w  eff  686.4 GB/s  dense-eq 1565.0 GB/s  2535 MHz  max_rel_err=1.1e-05;mean_rel_err=1.7e-08;replicas=22;pad
+[101/234] macko|llama2-7b-nm50,layer31_v_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.14 us (p10    18.21, p90    20.32)    6.03 b/w  eff  661.1 GB/s  dense-eq 1753.5 GB/s  2535 MHz  max_rel_err=1.1e-05;mean_rel_err=2.0e-08;replicas=25;pad
+[102/234] macko|llama2-7b-nm50,layer31_v_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.45 us (p10    16.13, p90    17.41)    5.06 b/w  eff  645.5 GB/s  dense-eq 2040.0 GB/s  2535 MHz  max_rel_err=8.7e-05;mean_rel_err=1.2e-07;replicas=30;pad
+[103/234] macko|llama2-7b-nm50,layer31_o_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    27.01, p90    28.61)   10.01 b/w  eff  759.1 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=8.2e-08;mean_rel_err=4.4e-10;replicas=15;pad
+[104/234] macko|llama2-7b-nm50,layer31_o_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    24.58, p90    26.62)    9.00 b/w  eff  737.0 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=5.2e-06;mean_rel_err=1.7e-08;replicas=17;pad
+[105/234] macko|llama2-7b-nm50,layer31_o_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    22.53, p90    24.32)    7.98 b/w  eff  710.3 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=4.1e-05;mean_rel_err=1.0e-07;replicas=19;pad
+[106/234] macko|llama2-7b-nm50,layer31_o_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    20.48, p90    22.46)    6.96 b/w  eff  678.8 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=5.3e-07;replicas=22;pad
+[107/234] macko|llama2-7b-nm50,layer31_o_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.36 us (p10    18.27, p90    20.48)    5.96 b/w  eff  645.5 GB/s  dense-eq 1733.2 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=4.4e-07;replicas=26;pad
+[108/234] macko|llama2-7b-nm50,layer31_o_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.47 us (p10    17.15, p90    18.43)    4.98 b/w  eff  598.3 GB/s  dense-eq 1920.5 GB/s  2535 MHz  max_rel_err=8.3e-05;mean_rel_err=3.5e-07;replicas=31;pad
+[109/234] macko|llama2-7b-nm50,layer31_gate_proj,sgpt|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.53 us (p10    65.54, p90    67.30)   10.01 b/w  eff  847.9 GB/s  dense-eq 1355.5 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=1.6e-07;replicas=6;padd
+[110/234] macko|llama2-7b-nm50,layer31_gate_proj,sgpt|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.70 us (p10    60.42, p90    61.44)    9.01 b/w  eff  836.4 GB/s  dense-eq 1485.5 GB/s  2535 MHz  max_rel_err=2.5e-05;mean_rel_err=4.8e-08;replicas=7;padd
+[111/234] macko|llama2-7b-nm50,layer31_gate_proj,sgpt|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     55.30 us (p10    55.10, p90    56.32)    8.01 b/w  eff  816.6 GB/s  dense-eq 1630.8 GB/s  2535 MHz  max_rel_err=5.2e-05;mean_rel_err=5.7e-08;replicas=7;padd
+[112/234] macko|llama2-7b-nm50,layer31_gate_proj,sgpt|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     49.92 us (p10    49.15, p90    50.18)    7.02 b/w  eff  792.4 GB/s  dense-eq 1806.4 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=7.3e-08;replicas=8;padd
+[113/234] macko|llama2-7b-nm50,layer31_gate_proj,sgpt|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     44.03 us (p10    43.01, p90    44.06)    6.03 b/w  eff  772.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=5.0e-05;mean_rel_err=6.3e-08;replicas=10;pad
+[114/234] macko|llama2-7b-nm50,layer31_gate_proj,sgpt|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     37.89 us (p10    37.60, p90    38.72)    5.07 b/w  eff  753.6 GB/s  dense-eq 2380.1 GB/s  2535 MHz  max_rel_err=5.0e-05;mean_rel_err=4.2e-08;replicas=12;pad
+[115/234] macko|llama2-7b-nm50,layer31_up_proj,sgpt|50
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=50     66.37 us (p10    65.54, p90    66.62)   10.01 b/w  eff  849.9 GB/s  dense-eq 1358.8 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=1.6e-07;replicas=6;padd
+[116/234] macko|llama2-7b-nm50,layer31_up_proj,sgpt|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.35 us (p10    59.39, p90    60.54)    9.01 b/w  eff  841.3 GB/s  dense-eq 1494.2 GB/s  2535 MHz  max_rel_err=1.5e-04;mean_rel_err=1.5e-07;replicas=7;padd
+[117/234] macko|llama2-7b-nm50,layer31_up_proj,sgpt|60
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=60     54.27 us (p10    54.18, p90    55.30)    8.01 b/w  eff  831.9 GB/s  dense-eq 1661.6 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=1.7e-07;replicas=7;padd
+[118/234] macko|llama2-7b-nm50,layer31_up_proj,sgpt|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     48.13 us (p10    48.10, p90    49.15)    7.02 b/w  eff  821.7 GB/s  dense-eq 1873.7 GB/s  2535 MHz  max_rel_err=7.3e-05;mean_rel_err=1.0e-07;replicas=8;padd
+[119/234] macko|llama2-7b-nm50,layer31_up_proj,sgpt|70
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=70     43.01 us (p10    41.98, p90    43.87)    6.03 b/w  eff  790.3 GB/s  dense-eq 2096.8 GB/s  2535 MHz  max_rel_err=2.8e-04;mean_rel_err=2.0e-07;replicas=10;pad
+[120/234] macko|llama2-7b-nm50,layer31_up_proj,sgpt|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     37.89 us (p10    37.50, p90    38.56)    5.06 b/w  eff  752.4 GB/s  dense-eq 2380.1 GB/s  2535 MHz  max_rel_err=1.7e-05;mean_rel_err=1.8e-08;replicas=12;pad
+[121/234] macko|llama2-7b-nm50,layer31_down_proj,sgpt|50
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=50     64.51 us (p10    64.26, p90    65.54)   10.00 b/w  eff  873.9 GB/s  dense-eq 1397.8 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.9e-07;replicas=6;padd
+[122/234] macko|llama2-7b-nm50,layer31_down_proj,sgpt|55
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=55     59.07 us (p10    58.37, p90    59.39)    9.00 b/w  eff  859.0 GB/s  dense-eq 1526.6 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=3.2e-08;replicas=7;padd
+[123/234] macko|llama2-7b-nm50,layer31_down_proj,sgpt|60
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=60     53.25 us (p10    52.45, p90    54.27)    8.00 b/w  eff  847.2 GB/s  dense-eq 1693.5 GB/s  2535 MHz  max_rel_err=2.2e-04;mean_rel_err=2.7e-07;replicas=7;padd
+[124/234] macko|llama2-7b-nm50,layer31_down_proj,sgpt|65
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=65     48.13 us (p10    47.10, p90    49.15)    7.01 b/w  eff  820.7 GB/s  dense-eq 1873.7 GB/s  2535 MHz  max_rel_err=9.5e-07;mean_rel_err=1.0e-09;replicas=8;padd
+[125/234] macko|llama2-7b-nm50,layer31_down_proj,sgpt|70
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=70     42.78 us (p10    41.98, p90    43.94)    6.02 b/w  eff  793.0 GB/s  dense-eq 2107.7 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=2.2e-07;replicas=10;pad
+[126/234] macko|llama2-7b-nm50,layer31_down_proj,sgpt|75
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=75     37.54 us (p10    36.86, p90    37.92)    5.05 b/w  eff  757.9 GB/s  dense-eq 2402.4 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=2.9e-07;replicas=12;pad
+[127/234] macko|opt-6.7b,layer00_k_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.29 us (p10    27.65, p90    28.67)   10.01 b/w  eff  742.0 GB/s  dense-eq 1186.2 GB/s  2535 MHz  max_rel_err=7.9e-05;mean_rel_err=1.3e-07;replicas=15;pad
+[128/234] macko|opt-6.7b,layer00_k_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.95 us (p10    25.60, p90    26.62)    9.01 b/w  eff  728.0 GB/s  dense-eq 1292.9 GB/s  2535 MHz  max_rel_err=8.1e-05;mean_rel_err=1.5e-07;replicas=17;pad
+[129/234] macko|opt-6.7b,layer00_k_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    22.53, p90    24.58)    8.01 b/w  eff  713.3 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=8.4e-05;mean_rel_err=2.0e-07;replicas=19;pad
+[130/234] macko|opt-6.7b,layer00_k_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    20.86, p90    22.50)    7.02 b/w  eff  684.4 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=3.2e-07;replicas=22;pad
+[131/234] macko|opt-6.7b,layer00_k_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.55 us (p10    18.43, p90    20.48)    6.03 b/w  eff  647.2 GB/s  dense-eq 1716.2 GB/s  2535 MHz  max_rel_err=4.3e-05;mean_rel_err=8.9e-08;replicas=25;pad
+[132/234] macko|opt-6.7b,layer00_k_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.41 us (p10    16.38, p90    18.43)    5.07 b/w  eff  610.8 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=3.7e-07;replicas=30;pad
+[133/234] macko|opt-6.7b,layer00_v_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.35 us (p10    27.65, p90    28.67)   10.01 b/w  eff  740.3 GB/s  dense-eq 1183.5 GB/s  2535 MHz  max_rel_err=2.9e-04;mean_rel_err=3.8e-07;replicas=15;pad
+[134/234] macko|opt-6.7b,layer00_v_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.70 us (p10    25.34, p90    26.62)    9.01 b/w  eff  735.3 GB/s  dense-eq 1305.8 GB/s  2535 MHz  max_rel_err=2.7e-04;mean_rel_err=4.2e-07;replicas=17;pad
+[135/234] macko|opt-6.7b,layer00_v_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     24.45 us (p10    23.55, p90    24.58)    8.01 b/w  eff  687.2 GB/s  dense-eq 1372.5 GB/s  2535 MHz  max_rel_err=6.9e-05;mean_rel_err=1.3e-07;replicas=19;pad
+[136/234] macko|opt-6.7b,layer00_v_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.60 us (p10    21.18, p90    22.53)    7.02 b/w  eff  681.5 GB/s  dense-eq 1553.4 GB/s  2535 MHz  max_rel_err=1.9e-05;mean_rel_err=5.5e-08;replicas=22;pad
+[137/234] macko|opt-6.7b,layer00_v_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.48)    6.04 b/w  eff  650.8 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=3.5e-05;mean_rel_err=5.4e-08;replicas=25;pad
+[138/234] macko|opt-6.7b,layer00_v_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.63 us (p10    17.28, p90    18.43)    5.08 b/w  eff  603.9 GB/s  dense-eq 1903.0 GB/s  2535 MHz  max_rel_err=3.2e-04;mean_rel_err=4.3e-07;replicas=30;pad
+[139/234] macko|opt-6.7b,layer00_q_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.78 us (p10    27.58, p90    28.67)   10.01 b/w  eff  755.6 GB/s  dense-eq 1208.0 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=3.6e-07;replicas=15;pad
+[140/234] macko|opt-6.7b,layer00_q_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.63 us (p10    25.60, p90    26.62)    9.01 b/w  eff  737.1 GB/s  dense-eq 1309.1 GB/s  2535 MHz  max_rel_err=8.0e-05;mean_rel_err=2.9e-07;replicas=17;pad
+[141/234] macko|opt-6.7b,layer00_q_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    22.53, p90    24.58)    8.01 b/w  eff  713.3 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=5.6e-07;replicas=19;pad
+[142/234] macko|opt-6.7b,layer00_q_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    20.48, p90    22.34)    7.02 b/w  eff  684.3 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=7.6e-05;mean_rel_err=1.7e-07;replicas=22;pad
+[143/234] macko|opt-6.7b,layer00_q_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.32)    6.03 b/w  eff  650.2 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=3.6e-07;replicas=25;pad
+[144/234] macko|opt-6.7b,layer00_q_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.41 us (p10    16.38, p90    18.43)    5.07 b/w  eff  610.3 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=1.2e-05;mean_rel_err=2.0e-08;replicas=30;pad
+[145/234] macko|opt-6.7b,layer00_out_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     28.86 us (p10    28.45, p90    29.70)   10.01 b/w  eff  727.1 GB/s  dense-eq 1162.5 GB/s  2535 MHz  max_rel_err=4.8e-06;mean_rel_err=3.6e-07;replicas=15;pad
+[146/234] macko|opt-6.7b,layer00_out_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     27.62 us (p10    26.62, p90    28.29)    9.01 b/w  eff  684.1 GB/s  dense-eq 1215.0 GB/s  2535 MHz  max_rel_err=4.8e-06;mean_rel_err=1.9e-07;replicas=17;pad
+[147/234] macko|opt-6.7b,layer00_out_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     25.60 us (p10    24.58, p90    26.50)    8.01 b/w  eff  656.2 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=6.0e-07;mean_rel_err=2.1e-08;replicas=19;pad
+[148/234] macko|opt-6.7b,layer00_out_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     23.55 us (p10    23.20, p90    24.58)    7.02 b/w  eff  624.7 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=9.5e-06;mean_rel_err=4.0e-07;replicas=22;pad
+[149/234] macko|opt-6.7b,layer00_out_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     21.70 us (p10    21.34, p90    22.53)    6.03 b/w  eff  582.8 GB/s  dense-eq 1546.6 GB/s  2535 MHz  max_rel_err=2.4e-06;mean_rel_err=6.6e-08;replicas=25;pad
+[150/234] macko|opt-6.7b,layer00_out_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     20.48 us (p10    19.46, p90    21.50)    5.06 b/w  eff  518.4 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=1.2e-06;mean_rel_err=6.0e-08;replicas=30;pad
+[151/234] macko|opt-6.7b,layer00_fc1,sgpt|50
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=50     97.28 us (p10    96.38, p90    98.46)   10.01 b/w  eff  863.3 GB/s  dense-eq 1379.7 GB/s  2535 MHz  max_rel_err=9.9e-05;mean_rel_err=1.6e-07;replicas=4;padd
+[152/234] macko|opt-6.7b,layer00_fc1,sgpt|55
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=55     88.45 us (p10    87.04, p90    89.09)    9.02 b/w  eff  855.2 GB/s  dense-eq 1517.5 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=1.3e-07;replicas=5;padd
+[153/234] macko|opt-6.7b,layer00_fc1,sgpt|60
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=60     79.87 us (p10    78.85, p90    81.92)    8.03 b/w  eff  843.0 GB/s  dense-eq 1680.4 GB/s  2535 MHz  max_rel_err=3.8e-04;mean_rel_err=4.3e-07;replicas=5;padd
+[154/234] macko|opt-6.7b,layer00_fc1,sgpt|65
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=65     71.39 us (p10    70.53, p90    72.54)    7.04 b/w  eff  827.6 GB/s  dense-eq 1880.0 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=1.6e-07;replicas=6;padd
+[155/234] macko|opt-6.7b,layer00_fc1,sgpt|70
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=70     62.66 us (p10    61.73, p90    63.49)    6.07 b/w  eff  812.6 GB/s  dense-eq 2142.1 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=1.0e-07;replicas=7;padd
+[156/234] macko|opt-6.7b,layer00_fc1,sgpt|75
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=75     54.27 us (p10    53.57, p90    55.23)    5.11 b/w  eff  790.1 GB/s  dense-eq 2473.1 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=1.5e-07;replicas=8;padd
+[157/234] macko|opt-6.7b,layer00_fc2,sgpt|50
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=50     96.26 us (p10    95.04, p90    98.30)   10.00 b/w  eff  871.7 GB/s  dense-eq 1394.4 GB/s  2535 MHz  max_rel_err=3.3e-05;mean_rel_err=9.5e-08;replicas=4;padd
+[158/234] macko|opt-6.7b,layer00_fc2,sgpt|55
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=55     88.93 us (p10    86.98, p90    91.14)    9.00 b/w  eff  849.2 GB/s  dense-eq 1509.3 GB/s  2535 MHz  max_rel_err=6.5e-05;mean_rel_err=2.9e-07;replicas=5;padd
+[159/234] macko|opt-6.7b,layer00_fc2,sgpt|60
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=60     81.76 us (p10    79.87, p90    82.94)    8.00 b/w  eff  821.2 GB/s  dense-eq 1641.6 GB/s  2535 MHz  max_rel_err=6.6e-05;mean_rel_err=2.6e-07;replicas=5;padd
+[160/234] macko|opt-6.7b,layer00_fc2,sgpt|65
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=65     74.72 us (p10    72.70, p90    76.80)    7.01 b/w  eff  786.8 GB/s  dense-eq 1796.3 GB/s  2535 MHz  max_rel_err=6.5e-05;mean_rel_err=4.0e-07;replicas=6;padd
+[161/234] macko|opt-6.7b,layer00_fc2,sgpt|70
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=70     67.58 us (p10    66.56, p90    68.61)    6.02 b/w  eff  747.3 GB/s  dense-eq 1985.9 GB/s  2535 MHz  max_rel_err=3.3e-05;mean_rel_err=2.5e-07;replicas=7;padd
+[162/234] macko|opt-6.7b,layer00_fc2,sgpt|75
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=75     61.38 us (p10    60.26, p90    62.43)    5.05 b/w  eff  690.4 GB/s  dense-eq 2186.8 GB/s  2535 MHz  max_rel_err=1.0e-06;mean_rel_err=8.2e-09;replicas=8;padd
+[163/234] macko|opt-6.7b,layer16_k_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.65 us (p10    26.62, p90    28.42)   10.01 b/w  eff  759.5 GB/s  dense-eq 1213.6 GB/s  2535 MHz  max_rel_err=5.0e-05;mean_rel_err=1.2e-07;replicas=15;pad
+[164/234] macko|opt-6.7b,layer16_k_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    24.58, p90    26.34)    9.02 b/w  eff  738.7 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=4.2e-04;mean_rel_err=6.1e-07;replicas=17;pad
+[165/234] macko|opt-6.7b,layer16_k_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.39 us (p10    22.53, p90    23.68)    8.02 b/w  eff  719.4 GB/s  dense-eq 1434.4 GB/s  2535 MHz  max_rel_err=1.3e-05;mean_rel_err=2.5e-08;replicas=19;pad
+[166/234] macko|opt-6.7b,layer16_k_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.25 us (p10    20.42, p90    22.40)    7.04 b/w  eff  694.6 GB/s  dense-eq 1579.2 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.3e-07;replicas=22;pad
+[167/234] macko|opt-6.7b,layer16_k_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.07 us (p10    18.21, p90    19.52)    6.06 b/w  eff  666.1 GB/s  dense-eq 1759.4 GB/s  2535 MHz  max_rel_err=5.6e-05;mean_rel_err=8.9e-08;replicas=25;pad
+[168/234] macko|opt-6.7b,layer16_k_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.58 us (p10    16.03, p90    17.41)    5.09 b/w  eff  644.5 GB/s  dense-eq 2024.3 GB/s  2535 MHz  max_rel_err=5.9e-05;mean_rel_err=8.0e-08;replicas=30;pad
+[169/234] macko|opt-6.7b,layer16_v_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.39 us (p10    26.62, p90    27.65)   10.01 b/w  eff  766.2 GB/s  dense-eq 1225.0 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=1.7e-07;replicas=15;pad
+[170/234] macko|opt-6.7b,layer16_v_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.41 us (p10    24.58, p90    25.60)    9.01 b/w  eff  743.6 GB/s  dense-eq 1320.6 GB/s  2535 MHz  max_rel_err=6.3e-05;mean_rel_err=1.0e-07;replicas=17;pad
+[171/234] macko|opt-6.7b,layer16_v_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.69 us (p10    22.53, p90    23.55)    8.01 b/w  eff  740.5 GB/s  dense-eq 1479.0 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=3.5e-07;replicas=19;pad
+[172/234] macko|opt-6.7b,layer16_v_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.48 us (p10    19.81, p90    21.50)    7.02 b/w  eff  718.5 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=1.7e-07;replicas=22;pad
+[173/234] macko|opt-6.7b,layer16_v_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    17.41, p90    19.46)    6.03 b/w  eff  686.3 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=1.5e-07;replicas=25;pad
+[174/234] macko|opt-6.7b,layer16_v_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.58 us (p10    15.36, p90    17.41)    5.07 b/w  eff  641.0 GB/s  dense-eq 2024.3 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=2.1e-07;replicas=30;pad
+[175/234] macko|opt-6.7b,layer16_q_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.36 us (p10    26.62, p90    27.65)   10.01 b/w  eff  767.6 GB/s  dense-eq 1226.4 GB/s  2535 MHz  max_rel_err=7.6e-05;mean_rel_err=3.2e-07;replicas=15;pad
+[176/234] macko|opt-6.7b,layer16_q_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.50 us (p10    24.58, p90    25.60)    9.02 b/w  eff  741.6 GB/s  dense-eq 1315.7 GB/s  2535 MHz  max_rel_err=3.9e-05;mean_rel_err=1.7e-07;replicas=17;pad
+[177/234] macko|opt-6.7b,layer16_q_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.17 us (p10    22.46, p90    23.55)    8.03 b/w  eff  726.5 GB/s  dense-eq 1448.3 GB/s  2535 MHz  max_rel_err=9.7e-06;mean_rel_err=3.5e-08;replicas=19;pad
+[178/234] macko|opt-6.7b,layer16_q_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.48 us (p10    20.32, p90    21.50)    7.04 b/w  eff  720.6 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=4.4e-05;mean_rel_err=6.1e-08;replicas=22;pad
+[179/234] macko|opt-6.7b,layer16_q_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    18.21, p90    19.46)    6.06 b/w  eff  689.1 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=2.6e-07;replicas=25;pad
+[180/234] macko|opt-6.7b,layer16_q_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.26, p90    17.41)    5.09 b/w  eff  651.8 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=2.5e-05;mean_rel_err=4.1e-08;replicas=30;pad
+[181/234] macko|opt-6.7b,layer16_out_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.39 us (p10    26.62, p90    27.65)   10.01 b/w  eff  766.3 GB/s  dense-eq 1225.0 GB/s  2535 MHz  max_rel_err=2.4e-04;mean_rel_err=3.8e-07;replicas=15;pad
+[182/234] macko|opt-6.7b,layer16_out_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.54, p90    25.60)    9.01 b/w  eff  768.8 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=4.1e-07;replicas=17;pad
+[183/234] macko|opt-6.7b,layer16_out_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.46 us (p10    21.50, p90    22.53)    8.01 b/w  eff  747.9 GB/s  dense-eq 1493.7 GB/s  2535 MHz  max_rel_err=6.0e-05;mean_rel_err=1.2e-07;replicas=19;pad
+[184/234] macko|opt-6.7b,layer16_out_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.45 us (p10    19.46, p90    20.48)    7.02 b/w  eff  719.7 GB/s  dense-eq 1641.0 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=3.1e-07;replicas=22;pad
+[185/234] macko|opt-6.7b,layer16_out_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    17.41, p90    19.33)    6.03 b/w  eff  686.3 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=3.8e-06;mean_rel_err=1.3e-08;replicas=25;pad
+[186/234] macko|opt-6.7b,layer16_out_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.34)    5.07 b/w  eff  648.5 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.9e-06;mean_rel_err=3.7e-09;replicas=30;pad
+[187/234] macko|opt-6.7b,layer16_fc1,sgpt|50
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=50     96.03 us (p10    95.20, p90    97.02)   10.01 b/w  eff  874.2 GB/s  dense-eq 1397.6 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=1.8e-07;replicas=4;padd
+[188/234] macko|opt-6.7b,layer16_fc1,sgpt|55
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=55     87.04 us (p10    86.21, p90    88.06)    9.01 b/w  eff  868.3 GB/s  dense-eq 1542.0 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=2.6e-07;replicas=5;padd
+[189/234] macko|opt-6.7b,layer16_fc1,sgpt|60
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=60     77.89 us (p10    77.70, p90    79.68)    8.01 b/w  eff  862.8 GB/s  dense-eq 1723.2 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=1.2e-07;replicas=5;padd
+[190/234] macko|opt-6.7b,layer16_fc1,sgpt|65
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=65     69.63 us (p10    68.74, p90    70.66)    7.02 b/w  eff  845.5 GB/s  dense-eq 1927.5 GB/s  2535 MHz  max_rel_err=9.6e-05;mean_rel_err=8.6e-08;replicas=6;padd
+[191/234] macko|opt-6.7b,layer16_fc1,sgpt|70
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=70     61.44 us (p10    60.42, p90    62.46)    6.03 b/w  eff  823.8 GB/s  dense-eq 2184.5 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=1.9e-07;replicas=7;padd
+[192/234] macko|opt-6.7b,layer16_fc1,sgpt|75
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=75     53.25 us (p10    52.22, p90    53.95)    5.07 b/w  eff  798.5 GB/s  dense-eq 2520.6 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=1.2e-07;replicas=8;padd
+[193/234] macko|opt-6.7b,layer16_fc2,sgpt|50
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=50     94.21 us (p10    94.08, p90    95.23)   10.00 b/w  eff  890.7 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=2.3e-04;mean_rel_err=4.3e-07;replicas=4;padd
+[194/234] macko|opt-6.7b,layer16_fc2,sgpt|55
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=55     85.79 us (p10    84.99, p90    86.21)    9.00 b/w  eff  880.4 GB/s  dense-eq 1564.5 GB/s  2535 MHz  max_rel_err=4.5e-04;mean_rel_err=7.0e-07;replicas=5;padd
+[195/234] macko|opt-6.7b,layer16_fc2,sgpt|60
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=60     76.45 us (p10    75.71, p90    77.57)    8.01 b/w  eff  878.5 GB/s  dense-eq 1755.7 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=5.5e-07;replicas=5;padd
+[196/234] macko|opt-6.7b,layer16_fc2,sgpt|65
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=65     67.58 us (p10    66.56, p90    68.61)    7.01 b/w  eff  870.2 GB/s  dense-eq 1985.9 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=4.1e-07;replicas=6;padd
+[197/234] macko|opt-6.7b,layer16_fc2,sgpt|70
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=70     58.37 us (p10    58.14, p90    59.39)    6.02 b/w  eff  865.7 GB/s  dense-eq 2299.5 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=3.6e-07;replicas=7;padd
+[198/234] macko|opt-6.7b,layer16_fc2,sgpt|75
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=75     50.18 us (p10    49.15, p90    50.82)    5.05 b/w  eff  844.8 GB/s  dense-eq 2674.9 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=2.4e-07;replicas=8;padd
+[199/234] macko|opt-6.7b,layer31_k_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.62 us (p10    26.62, p90    27.65)   10.01 b/w  eff  788.4 GB/s  dense-eq 1260.3 GB/s  2535 MHz  max_rel_err=5.6e-05;mean_rel_err=2.6e-07;replicas=15;pad
+[200/234] macko|opt-6.7b,layer31_k_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.64 us (p10    24.58, p90    25.60)    9.01 b/w  eff  766.8 GB/s  dense-eq 1361.8 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=2.8e-07;replicas=17;pad
+[201/234] macko|opt-6.7b,layer31_k_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.53 us (p10    21.50, p90    23.55)    8.01 b/w  eff  745.9 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=7.1e-06;mean_rel_err=1.2e-08;replicas=19;pad
+[202/234] macko|opt-6.7b,layer31_k_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.48 us (p10    20.13, p90    21.47)    7.02 b/w  eff  718.8 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=2.2e-04;mean_rel_err=4.3e-07;replicas=22;pad
+[203/234] macko|opt-6.7b,layer31_k_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    18.02, p90    19.33)    6.04 b/w  eff  686.7 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=5.7e-05;mean_rel_err=1.0e-07;replicas=25;pad
+[204/234] macko|opt-6.7b,layer31_k_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.25)    5.07 b/w  eff  648.9 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=5.9e-05;mean_rel_err=9.9e-08;replicas=30;pad
+[205/234] macko|opt-6.7b,layer31_v_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     26.75 us (p10    26.62, p90    27.65)   10.01 b/w  eff  784.6 GB/s  dense-eq 1254.3 GB/s  2535 MHz  max_rel_err=7.5e-05;mean_rel_err=3.1e-07;replicas=15;pad
+[206/234] macko|opt-6.7b,layer31_v_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.25 us (p10    24.58, p90    25.60)    9.01 b/w  eff  748.5 GB/s  dense-eq 1329.0 GB/s  2535 MHz  max_rel_err=3.8e-05;mean_rel_err=1.5e-07;replicas=17;pad
+[207/234] macko|opt-6.7b,layer31_v_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.53 us (p10    22.21, p90    23.49)    8.02 b/w  eff  746.3 GB/s  dense-eq 1489.5 GB/s  2535 MHz  max_rel_err=1.9e-05;mean_rel_err=4.8e-08;replicas=19;pad
+[208/234] macko|opt-6.7b,layer31_v_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.48 us (p10    19.46, p90    21.06)    7.03 b/w  eff  719.7 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=2.1e-05;mean_rel_err=3.3e-08;replicas=22;pad
+[209/234] macko|opt-6.7b,layer31_v_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.40 us (p10    17.41, p90    19.46)    6.05 b/w  eff  689.6 GB/s  dense-eq 1823.6 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=2.5e-07;replicas=25;pad
+[210/234] macko|opt-6.7b,layer31_v_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.31)    5.09 b/w  eff  651.7 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=4.3e-07;replicas=30;pad
+[211/234] macko|opt-6.7b,layer31_q_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.33 us (p10    26.62, p90    27.65)   10.01 b/w  eff  768.0 GB/s  dense-eq 1227.8 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=9.6e-08;replicas=15;pad
+[212/234] macko|opt-6.7b,layer31_q_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.34 us (p10    24.58, p90    25.60)    9.01 b/w  eff  745.5 GB/s  dense-eq 1324.0 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=2.1e-07;replicas=17;pad
+[213/234] macko|opt-6.7b,layer31_q_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     22.62 us (p10    22.53, p90    23.55)    8.01 b/w  eff  742.7 GB/s  dense-eq 1483.1 GB/s  2535 MHz  max_rel_err=3.0e-05;mean_rel_err=4.1e-08;replicas=19;pad
+[214/234] macko|opt-6.7b,layer31_q_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.48 us (p10    20.10, p90    21.50)    7.02 b/w  eff  718.8 GB/s  dense-eq 1638.4 GB/s  2535 MHz  max_rel_err=3.0e-05;mean_rel_err=5.3e-08;replicas=22;pad
+[215/234] macko|opt-6.7b,layer31_q_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     18.43 us (p10    17.41, p90    19.42)    6.04 b/w  eff  686.9 GB/s  dense-eq 1820.4 GB/s  2535 MHz  max_rel_err=3.8e-06;mean_rel_err=5.7e-09;replicas=25;pad
+[216/234] macko|opt-6.7b,layer31_q_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.06, p90    17.41)    5.07 b/w  eff  649.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=2.4e-07;replicas=30;pad
+[217/234] macko|opt-6.7b,layer31_out_proj,sgpt|50
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=50     27.46 us (p10    26.62, p90    27.90)   10.01 b/w  eff  764.4 GB/s  dense-eq 1222.1 GB/s  2535 MHz  max_rel_err=1.8e-04;mean_rel_err=2.5e-07;replicas=15;pad
+[218/234] macko|opt-6.7b,layer31_out_proj,sgpt|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.60 us (p10    24.86, p90    26.59)    9.01 b/w  eff  738.0 GB/s  dense-eq 1310.7 GB/s  2535 MHz  max_rel_err=2.2e-05;mean_rel_err=3.0e-08;replicas=17;pad
+[219/234] macko|opt-6.7b,layer31_out_proj,sgpt|60
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=60     23.55 us (p10    22.53, p90    24.45)    8.01 b/w  eff  713.4 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=1.2e-05;mean_rel_err=2.3e-08;replicas=19;pad
+[220/234] macko|opt-6.7b,layer31_out_proj,sgpt|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     21.50 us (p10    20.48, p90    22.34)    7.02 b/w  eff  684.5 GB/s  dense-eq 1560.4 GB/s  2535 MHz  max_rel_err=5.5e-06;mean_rel_err=1.1e-08;replicas=22;pad
+[221/234] macko|opt-6.7b,layer31_out_proj,sgpt|70
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=70     19.46 us (p10    18.43, p90    20.32)    6.04 b/w  eff  650.7 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=1.0e-04;mean_rel_err=2.9e-07;replicas=25;pad
+[222/234] macko|opt-6.7b,layer31_out_proj,sgpt|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.50 us (p10    17.34, p90    18.53)    5.08 b/w  eff  608.1 GB/s  dense-eq 1917.0 GB/s  2535 MHz  max_rel_err=2.5e-05;mean_rel_err=4.9e-08;replicas=30;pad
+[223/234] macko|opt-6.7b,layer31_fc1,sgpt|50
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=50     96.26 us (p10    95.23, p90    97.28)   10.01 b/w  eff  872.2 GB/s  dense-eq 1394.4 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.3e-07;replicas=4;padd
+[224/234] macko|opt-6.7b,layer31_fc1,sgpt|55
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=55     87.17 us (p10    86.11, p90    88.99)    9.01 b/w  eff  867.0 GB/s  dense-eq 1539.8 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.2e-07;replicas=5;padd
+[225/234] macko|opt-6.7b,layer31_fc1,sgpt|60
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=60     79.87 us (p10    78.59, p90    80.90)    8.01 b/w  eff  841.4 GB/s  dense-eq 1680.4 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=3.3e-07;replicas=5;padd
+[226/234] macko|opt-6.7b,layer31_fc1,sgpt|65
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=65     70.66 us (p10    69.63, p90    71.68)    7.02 b/w  eff  833.2 GB/s  dense-eq 1899.6 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.5e-07;replicas=6;padd
+[227/234] macko|opt-6.7b,layer31_fc1,sgpt|70
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=70     61.50 us (p10    60.42, p90    63.20)    6.03 b/w  eff  822.9 GB/s  dense-eq 2182.3 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=3.0e-07;replicas=7;padd
+[228/234] macko|opt-6.7b,layer31_fc1,sgpt|75
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=75     53.25 us (p10    52.86, p90    54.24)    5.07 b/w  eff  798.3 GB/s  dense-eq 2520.6 GB/s  2535 MHz  max_rel_err=5.1e-05;mean_rel_err=6.2e-08;replicas=8;padd
+[229/234] macko|opt-6.7b,layer31_fc2,sgpt|50
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=50     97.28 us (p10    95.23, p90   100.45)   10.00 b/w  eff  862.5 GB/s  dense-eq 1379.7 GB/s  2535 MHz  max_rel_err=3.8e-05;mean_rel_err=1.6e-07;replicas=4;padd
+[230/234] macko|opt-6.7b,layer31_fc2,sgpt|55
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=55     87.90 us (p10    86.72, p90    89.82)    9.00 b/w  eff  859.1 GB/s  dense-eq 1526.9 GB/s  2535 MHz  max_rel_err=4.0e-05;mean_rel_err=9.0e-08;replicas=5;padd
+[231/234] macko|opt-6.7b,layer31_fc2,sgpt|60
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=60     80.13 us (p10    78.85, p90    81.66)    8.00 b/w  eff  838.0 GB/s  dense-eq 1675.0 GB/s  2535 MHz  max_rel_err=3.3e-04;mean_rel_err=5.2e-07;replicas=5;padd
+[232/234] macko|opt-6.7b,layer31_fc2,sgpt|65
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=65     73.54 us (p10    71.78, p90    74.75)    7.01 b/w  eff  799.6 GB/s  dense-eq 1825.2 GB/s  2535 MHz  max_rel_err=4.2e-05;mean_rel_err=5.9e-08;replicas=6;padd
+[233/234] macko|opt-6.7b,layer31_fc2,sgpt|70
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=70     65.76 us (p10    64.51, p90    66.56)    6.02 b/w  eff  768.2 GB/s  dense-eq 2041.0 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=3.4e-07;replicas=7;padd
+[234/234] macko|opt-6.7b,layer31_fc2,sgpt|75
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=75     58.37 us (p10    57.25, p90    59.39)    5.05 b/w  eff  726.2 GB/s  dense-eq 2299.5 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=4.8e-07;replicas=8;padd
+new-baselines sweep done
+117 invocations, 870 already done
+[1/117] macko|opt-6.7b,layer16_q_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.58, p90    25.60)    9.01 b/w  eff  768.6 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=3.5e-07;replicas=17;pad
+[2/117] macko|opt-6.7b,layer16_q_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.58 us (p10    19.39, p90    20.48)    7.02 b/w  eff  751.4 GB/s  dense-eq 1713.4 GB/s  2535 MHz  max_rel_err=4.4e-05;mean_rel_err=5.8e-08;replicas=22;pad
+[3/117] macko|opt-6.7b,layer16_q_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.22, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.1e-07;replicas=30;pad
+[4/117] macko|opt-6.7b,layer00_k_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.48, p90    25.60)    9.01 b/w  eff  768.6 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=2.2e-05;mean_rel_err=5.2e-08;replicas=17;pad
+[5/117] macko|opt-6.7b,layer00_k_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.71 us (p10    19.39, p90    20.48)    7.02 b/w  eff  746.5 GB/s  dense-eq 1702.2 GB/s  2535 MHz  max_rel_err=1.1e-05;mean_rel_err=1.7e-08;replicas=22;pad
+[6/117] macko|opt-6.7b,layer00_k_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.13, p90    17.41)    5.06 b/w  eff  647.5 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=5.0e-07;replicas=30;pad
+[7/117] macko|opt-6.7b,layer00_v_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.48, p90    25.60)    9.01 b/w  eff  768.6 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=7.5e-08;replicas=17;pad
+[8/117] macko|opt-6.7b,layer00_v_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.13 us (p10    19.23, p90    20.48)    7.02 b/w  eff  731.1 GB/s  dense-eq 1667.1 GB/s  2535 MHz  max_rel_err=3.5e-05;mean_rel_err=5.0e-08;replicas=22;pad
+[9/117] macko|opt-6.7b,layer00_v_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.74, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=7.0e-07;replicas=30;pad
+[10/117] macko|opt-6.7b,layer00_q_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.74 us (p10    24.54, p90    25.60)    9.01 b/w  eff  763.7 GB/s  dense-eq 1356.5 GB/s  2535 MHz  max_rel_err=1.0e-05;mean_rel_err=2.5e-08;replicas=17;pad
+[11/117] macko|opt-6.7b,layer00_q_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.13 us (p10    19.30, p90    20.61)    7.02 b/w  eff  731.1 GB/s  dense-eq 1667.1 GB/s  2535 MHz  max_rel_err=4.3e-05;mean_rel_err=1.0e-07;replicas=22;pad
+[12/117] macko|opt-6.7b,layer00_q_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.13, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.2e-07;replicas=30;pad
+[13/117] macko|opt-6.7b,layer00_out_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.58, p90    25.60)    9.02 b/w  eff  769.5 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=8.2e-06;mean_rel_err=2.3e-07;replicas=17;pad
+[14/117] macko|opt-6.7b,layer00_out_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.32 us (p10    19.39, p90    20.48)    7.09 b/w  eff  731.5 GB/s  dense-eq 1651.3 GB/s  2535 MHz  max_rel_err=1.6e-05;mean_rel_err=3.6e-07;replicas=22;pad
+[15/117] macko|opt-6.7b,layer00_out_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.70 us (p10    16.26, p90    17.41)    5.31 b/w  eff  666.8 GB/s  dense-eq 2008.8 GB/s  2535 MHz  max_rel_err=3.5e-05;mean_rel_err=3.1e-07;replicas=29;pad
+[16/117] macko|opt-6.7b,layer00_fc1,wanda|55
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=55     87.74 us (p10    87.04, p90    88.06)    9.01 b/w  eff  861.1 GB/s  dense-eq 1529.7 GB/s  2535 MHz  max_rel_err=1.9e-04;mean_rel_err=2.9e-07;replicas=5;padd
+[17/117] macko|opt-6.7b,layer00_fc1,wanda|65
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=65     67.58 us (p10    67.39, p90    68.61)    7.02 b/w  eff  870.9 GB/s  dense-eq 1985.9 GB/s  2535 MHz  max_rel_err=9.6e-05;mean_rel_err=1.7e-07;replicas=6;padd
+[18/117] macko|opt-6.7b,layer00_fc1,wanda|75
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=75     52.22 us (p10    51.87, p90    52.99)    5.06 b/w  eff  812.5 GB/s  dense-eq 2570.0 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=1.5e-07;replicas=8;padd
+[19/117] macko|opt-6.7b,layer00_fc2,wanda|55
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=55     83.97 us (p10    83.81, p90    84.99)    9.00 b/w  eff  899.4 GB/s  dense-eq 1598.4 GB/s  2535 MHz  max_rel_err=7.9e-05;mean_rel_err=2.5e-07;replicas=5;padd
+[20/117] macko|opt-6.7b,layer00_fc2,wanda|65
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=65     67.42 us (p10    66.56, p90    68.22)    7.01 b/w  eff  871.9 GB/s  dense-eq 1990.7 GB/s  2535 MHz  max_rel_err=1.6e-05;mean_rel_err=7.2e-08;replicas=6;padd
+[21/117] macko|opt-6.7b,layer00_fc2,wanda|75
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=75     50.18 us (p10    49.15, p90    50.21)    5.05 b/w  eff  844.5 GB/s  dense-eq 2674.9 GB/s  2535 MHz  max_rel_err=7.8e-06;mean_rel_err=2.8e-08;replicas=8;padd
+[22/117] macko|opt-6.7b,layer16_k_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.64 us (p10    24.58, p90    25.60)    9.01 b/w  eff  766.6 GB/s  dense-eq 1361.8 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=5.3e-07;replicas=17;pad
+[23/117] macko|opt-6.7b,layer16_k_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.58 us (p10    19.42, p90    20.48)    7.02 b/w  eff  751.4 GB/s  dense-eq 1713.4 GB/s  2535 MHz  max_rel_err=2.7e-05;mean_rel_err=4.0e-08;replicas=22;pad
+[24/117] macko|opt-6.7b,layer16_k_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.10, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=5.8e-05;mean_rel_err=7.0e-08;replicas=30;pad
+[25/117] macko|opt-6.7b,layer16_v_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.77 us (p10    24.58, p90    25.60)    9.01 b/w  eff  762.7 GB/s  dense-eq 1354.7 GB/s  2535 MHz  max_rel_err=8.0e-06;mean_rel_err=1.6e-08;replicas=17;pad
+[26/117] macko|opt-6.7b,layer16_v_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.06 us (p10    19.36, p90    20.48)    7.02 b/w  eff  733.4 GB/s  dense-eq 1672.4 GB/s  2535 MHz  max_rel_err=6.0e-05;mean_rel_err=1.7e-07;replicas=22;pad
+[27/117] macko|opt-6.7b,layer16_v_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.41)    5.06 b/w  eff  647.5 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=6.2e-05;mean_rel_err=1.1e-07;replicas=30;pad
+[28/117] macko|opt-6.7b,layer16_out_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.54, p90    25.60)    9.04 b/w  eff  771.7 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.3e-07;replicas=17;pad
+[29/117] macko|opt-6.7b,layer16_out_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.62 us (p10    19.36, p90    20.61)    7.08 b/w  eff  756.9 GB/s  dense-eq 1710.6 GB/s  2535 MHz  max_rel_err=4.2e-06;mean_rel_err=6.6e-09;replicas=22;pad
+[30/117] macko|opt-6.7b,layer16_out_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.51 us (p10    16.32, p90    17.41)    5.16 b/w  eff  655.1 GB/s  dense-eq 2032.1 GB/s  2535 MHz  max_rel_err=1.6e-05;mean_rel_err=3.0e-08;replicas=30;pad
+[31/117] macko|opt-6.7b,layer16_fc1,wanda|55
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=55     87.04 us (p10    87.04, p90    88.06)    9.01 b/w  eff  868.1 GB/s  dense-eq 1542.0 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=3.5e-07;replicas=5;padd
+[32/117] macko|opt-6.7b,layer16_fc1,wanda|65
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=65     67.58 us (p10    67.46, p90    68.61)    7.02 b/w  eff  870.9 GB/s  dense-eq 1985.9 GB/s  2535 MHz  max_rel_err=9.8e-05;mean_rel_err=7.7e-08;replicas=6;padd
+[33/117] macko|opt-6.7b,layer16_fc1,wanda|75
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=75     52.22 us (p10    51.20, p90    52.45)    5.06 b/w  eff  812.4 GB/s  dense-eq 2570.0 GB/s  2535 MHz  max_rel_err=9.7e-05;mean_rel_err=1.0e-07;replicas=8;padd
+[34/117] macko|opt-6.7b,layer16_fc2,wanda|55
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=55     83.97 us (p10    83.78, p90    84.93)    9.00 b/w  eff  899.4 GB/s  dense-eq 1598.4 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=5.2e-07;replicas=5;padd
+[35/117] macko|opt-6.7b,layer16_fc2,wanda|65
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=65     67.36 us (p10    66.56, p90    67.74)    7.01 b/w  eff  872.8 GB/s  dense-eq 1992.5 GB/s  2535 MHz  max_rel_err=2.1e-04;mean_rel_err=6.5e-07;replicas=6;padd
+[36/117] macko|opt-6.7b,layer16_fc2,wanda|75
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=75     49.95 us (p10    49.15, p90    50.18)    5.05 b/w  eff  848.5 GB/s  dense-eq 2686.9 GB/s  2535 MHz  max_rel_err=6.5e-05;mean_rel_err=1.0e-07;replicas=8;padd
+[37/117] macko|opt-6.7b,layer31_k_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.77 us (p10    24.58, p90    25.60)    9.01 b/w  eff  762.7 GB/s  dense-eq 1354.7 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=1.6e-07;replicas=17;pad
+[38/117] macko|opt-6.7b,layer31_k_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.84 us (p10    19.46, p90    20.48)    7.02 b/w  eff  741.7 GB/s  dense-eq 1691.3 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=2.3e-07;replicas=22;pad
+[39/117] macko|opt-6.7b,layer31_k_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.16, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=1.8e-07;replicas=30;pad
+[40/117] macko|opt-6.7b,layer31_v_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.58, p90    25.60)    9.01 b/w  eff  768.6 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=7.4e-05;mean_rel_err=3.3e-07;replicas=17;pad
+[41/117] macko|opt-6.7b,layer31_v_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.71 us (p10    19.39, p90    20.48)    7.02 b/w  eff  746.5 GB/s  dense-eq 1702.2 GB/s  2535 MHz  max_rel_err=4.2e-05;mean_rel_err=5.7e-08;replicas=22;pad
+[42/117] macko|opt-6.7b,layer31_v_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.19, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=2.4e-05;mean_rel_err=3.4e-08;replicas=30;pad
+[43/117] macko|opt-6.7b,layer31_q_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.61 us (p10    24.51, p90    25.60)    9.01 b/w  eff  767.6 GB/s  dense-eq 1363.6 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.6e-07;replicas=17;pad
+[44/117] macko|opt-6.7b,layer31_q_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.46 us (p10    19.30, p90    20.45)    7.02 b/w  eff  756.3 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.8e-05;mean_rel_err=4.0e-08;replicas=22;pad
+[45/117] macko|opt-6.7b,layer31_q_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=4.7e-04;mean_rel_err=8.3e-07;replicas=30;pad
+[46/117] macko|opt-6.7b,layer31_out_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     25.18 us (p10    24.58, p90    25.60)    9.08 b/w  eff  755.9 GB/s  dense-eq 1332.4 GB/s  2535 MHz  max_rel_err=4.9e-05;mean_rel_err=6.8e-08;replicas=17;pad
+[47/117] macko|opt-6.7b,layer31_out_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.38 us (p10    19.46, p90    20.54)    7.15 b/w  eff  735.9 GB/s  dense-eq 1646.1 GB/s  2535 MHz  max_rel_err=2.6e-05;mean_rel_err=8.2e-08;replicas=21;pad
+[48/117] macko|opt-6.7b,layer31_out_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.58 us (p10    16.26, p90    17.41)    5.27 b/w  eff  666.3 GB/s  dense-eq 2024.3 GB/s  2535 MHz  max_rel_err=2.4e-05;mean_rel_err=5.1e-08;replicas=29;pad
+[49/117] macko|opt-6.7b,layer31_fc1,wanda|55
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=55     87.78 us (p10    87.04, p90    88.06)    9.01 b/w  eff  860.8 GB/s  dense-eq 1529.1 GB/s  2535 MHz  max_rel_err=1.1e-04;mean_rel_err=1.5e-07;replicas=5;padd
+[50/117] macko|opt-6.7b,layer31_fc1,wanda|65
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=65     67.58 us (p10    67.52, p90    68.61)    7.02 b/w  eff  870.9 GB/s  dense-eq 1985.9 GB/s  2535 MHz  max_rel_err=1.4e-04;mean_rel_err=1.9e-07;replicas=6;padd
+[51/117] macko|opt-6.7b,layer31_fc1,wanda|75
+   macko_spmv             official  M=16384 K= 4096 N= 1 sp=75     52.22 us (p10    51.20, p90    52.90)    5.06 b/w  eff  812.4 GB/s  dense-eq 2570.0 GB/s  2535 MHz  max_rel_err=4.9e-05;mean_rel_err=4.1e-08;replicas=8;padd
+[52/117] macko|opt-6.7b,layer31_fc2,wanda|55
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=55     83.97 us (p10    83.97, p90    84.93)    9.00 b/w  eff  899.4 GB/s  dense-eq 1598.4 GB/s  2535 MHz  max_rel_err=7.8e-05;mean_rel_err=1.8e-07;replicas=5;padd
+[53/117] macko|opt-6.7b,layer31_fc2,wanda|65
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=65     67.46 us (p10    66.56, p90    68.32)    7.01 b/w  eff  871.6 GB/s  dense-eq 1989.7 GB/s  2535 MHz  max_rel_err=1.1e-05;mean_rel_err=1.5e-08;replicas=6;padd
+[54/117] macko|opt-6.7b,layer31_fc2,wanda|75
+   macko_spmv             official  M= 4096 K=16384 N= 1 sp=75     50.05 us (p10    49.15, p90    50.18)    5.05 b/w  eff  847.0 GB/s  dense-eq 2681.8 GB/s  2535 MHz  max_rel_err=4.9e-05;mean_rel_err=1.7e-07;replicas=8;padd
+[55/117] macko|llama2-7b-nm50,layer00_q_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     23.17 us (p10    22.53, p90    23.55)    8.09 b/w  eff  732.5 GB/s  dense-eq 1448.3 GB/s  2535 MHz  max_rel_err=1.0e-05;mean_rel_err=1.8e-08;replicas=19;pad
+[56/117] macko|llama2-7b-nm50,layer00_q_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.46 us (p10    18.43, p90    20.22)    6.67 b/w  eff  719.0 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=2.0e-05;mean_rel_err=7.3e-08;replicas=23;pad
+[57/117] macko|llama2-7b-nm50,layer00_q_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.31)    4.97 b/w  eff  636.7 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.9e-05;mean_rel_err=3.6e-08;replicas=31;pad
+[58/117] macko|llama2-7b-nm50,layer00_k_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     23.23 us (p10    22.53, p90    23.55)    8.18 b/w  eff  738.2 GB/s  dense-eq 1444.3 GB/s  2535 MHz  max_rel_err=9.0e-06;mean_rel_err=1.8e-08;replicas=19;pad
+[59/117] macko|llama2-7b-nm50,layer00_k_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.42 us (p10    18.43, p90    20.10)    6.68 b/w  eff  721.6 GB/s  dense-eq 1727.5 GB/s  2535 MHz  max_rel_err=9.1e-06;mean_rel_err=2.0e-08;replicas=23;pad
+[60/117] macko|llama2-7b-nm50,layer00_k_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.31)    4.97 b/w  eff  636.0 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=7.5e-05;mean_rel_err=1.4e-07;replicas=31;pad
+[61/117] macko|llama2-7b-nm50,layer00_v_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.19 us (p10    23.55, p90    24.58)    8.56 b/w  eff  742.4 GB/s  dense-eq 1387.0 GB/s  2535 MHz  max_rel_err=6.2e-06;mean_rel_err=1.2e-08;replicas=18;pad
+[62/117] macko|llama2-7b-nm50,layer00_v_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.16 us (p10    19.20, p90    20.48)    7.02 b/w  eff  729.8 GB/s  dense-eq 1664.4 GB/s  2535 MHz  max_rel_err=5.6e-06;mean_rel_err=1.3e-08;replicas=22;pad
+[63/117] macko|llama2-7b-nm50,layer00_v_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.06, p90    17.31)    5.06 b/w  eff  647.3 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=6.1e-07;mean_rel_err=4.1e-09;replicas=30;pad
+[64/117] macko|llama2-7b-nm50,layer00_o_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.80 us (p10    24.58, p90    25.60)    8.97 b/w  eff  758.2 GB/s  dense-eq 1353.0 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=5.7e-07;replicas=17;pad
+[65/117] macko|llama2-7b-nm50,layer00_o_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.58 us (p10    19.33, p90    20.48)    7.02 b/w  eff  752.1 GB/s  dense-eq 1713.4 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=1.4e-07;replicas=22;pad
+[66/117] macko|llama2-7b-nm50,layer00_o_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     17.12 us (p10    16.38, p90    17.41)    5.13 b/w  eff  628.7 GB/s  dense-eq 1960.0 GB/s  2535 MHz  max_rel_err=3.7e-05;mean_rel_err=6.3e-08;replicas=30;pad
+[67/117] macko|llama2-7b-nm50,layer00_gate_proj,wanda|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.38 us (p10    59.39, p90    61.22)    8.99 b/w  eff  839.2 GB/s  dense-eq 1493.4 GB/s  2535 MHz  max_rel_err=4.0e-05;mean_rel_err=7.1e-08;replicas=7;padd
+[68/117] macko|llama2-7b-nm50,layer00_gate_proj,wanda|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     47.10 us (p10    46.30, p90    47.10)    7.02 b/w  eff  839.5 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=4.1e-05;mean_rel_err=5.9e-08;replicas=8;padd
+[69/117] macko|llama2-7b-nm50,layer00_gate_proj,wanda|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     36.86 us (p10    36.86, p90    37.89)    5.06 b/w  eff  773.3 GB/s  dense-eq 2446.2 GB/s  2535 MHz  max_rel_err=2.3e-06;mean_rel_err=3.5e-09;replicas=12;pad
+[70/117] macko|llama2-7b-nm50,layer00_up_proj,wanda|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.42 us (p10    59.74, p90    61.25)    9.00 b/w  eff  839.2 GB/s  dense-eq 1492.6 GB/s  2535 MHz  max_rel_err=5.1e-06;mean_rel_err=5.1e-09;replicas=7;padd
+[71/117] macko|llama2-7b-nm50,layer00_up_proj,wanda|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     47.10 us (p10    46.66, p90    47.90)    7.02 b/w  eff  839.4 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=1.2e-07;replicas=8;padd
+[72/117] macko|llama2-7b-nm50,layer00_up_proj,wanda|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     37.57 us (p10    36.86, p90    37.89)    5.06 b/w  eff  758.8 GB/s  dense-eq 2400.4 GB/s  2535 MHz  max_rel_err=6.1e-06;mean_rel_err=1.1e-08;replicas=12;pad
+[73/117] macko|llama2-7b-nm50,layer00_down_proj,wanda|55
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=55     59.26 us (p10    58.37, p90    60.03)    9.00 b/w  eff  855.9 GB/s  dense-eq 1521.6 GB/s  2535 MHz  max_rel_err=1.2e-05;mean_rel_err=3.3e-08;replicas=7;padd
+[74/117] macko|llama2-7b-nm50,layer00_down_proj,wanda|65
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=65     47.10 us (p10    46.98, p90    48.13)    7.01 b/w  eff  838.6 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=4.7e-05;mean_rel_err=2.5e-07;replicas=8;padd
+[75/117] macko|llama2-7b-nm50,layer00_down_proj,wanda|75
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=75     34.82 us (p10    33.98, p90    34.85)    5.05 b/w  eff  818.0 GB/s  dense-eq 2590.1 GB/s  2535 MHz  max_rel_err=2.6e-08;mean_rel_err=7.1e-11;replicas=12;pad
+[76/117] macko|llama2-7b-nm50,layer16_q_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     23.55 us (p10    23.55, p90    24.58)    8.39 b/w  eff  746.7 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=1.5e-05;mean_rel_err=3.9e-08;replicas=18;pad
+[77/117] macko|llama2-7b-nm50,layer16_q_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.46 us (p10    18.43, p90    20.48)    6.84 b/w  eff  737.3 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=1.9e-06;mean_rel_err=4.2e-09;replicas=22;pad
+[78/117] macko|llama2-7b-nm50,layer16_q_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.41)    5.03 b/w  eff  644.0 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=5.0e-08;replicas=30;pad
+[79/117] macko|llama2-7b-nm50,layer16_k_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     23.55 us (p10    22.75, p90    23.78)    8.27 b/w  eff  736.7 GB/s  dense-eq 1424.7 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=9.5e-08;replicas=19;pad
+[80/117] macko|llama2-7b-nm50,layer16_k_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.46 us (p10    18.43, p90    20.48)    6.77 b/w  eff  729.3 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=7.7e-06;mean_rel_err=2.4e-08;replicas=23;pad
+[81/117] macko|llama2-7b-nm50,layer16_k_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.41)    5.01 b/w  eff  641.6 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=5.6e-07;replicas=30;pad
+[82/117] macko|llama2-7b-nm50,layer16_v_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.51, p90    25.60)    8.99 b/w  eff  767.4 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=7.0e-07;mean_rel_err=1.5e-09;replicas=17;pad
+[83/117] macko|llama2-7b-nm50,layer16_v_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.71 us (p10    19.23, p90    20.48)    7.02 b/w  eff  746.4 GB/s  dense-eq 1702.2 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=6.5e-08;replicas=22;pad
+[84/117] macko|llama2-7b-nm50,layer16_v_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.45 us (p10    16.03, p90    17.41)    5.06 b/w  eff  644.9 GB/s  dense-eq 2040.0 GB/s  2535 MHz  max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=30;pad
+[85/117] macko|llama2-7b-nm50,layer16_o_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.77 us (p10    24.58, p90    25.60)    9.00 b/w  eff  762.3 GB/s  dense-eq 1354.7 GB/s  2535 MHz  max_rel_err=2.4e-05;mean_rel_err=3.0e-08;replicas=17;pad
+[86/117] macko|llama2-7b-nm50,layer16_o_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.16 us (p10    19.46, p90    20.48)    7.05 b/w  eff  733.6 GB/s  dense-eq 1664.4 GB/s  2535 MHz  max_rel_err=5.3e-05;mean_rel_err=7.7e-08;replicas=22;pad
+[87/117] macko|llama2-7b-nm50,layer16_o_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.38, p90    17.41)    5.13 b/w  eff  656.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=1.3e-05;mean_rel_err=1.8e-08;replicas=30;pad
+[88/117] macko|llama2-7b-nm50,layer16_gate_proj,wanda|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     59.62 us (p10    59.39, p90    60.42)    8.97 b/w  eff  847.9 GB/s  dense-eq 1512.6 GB/s  2535 MHz  max_rel_err=7.9e-06;mean_rel_err=1.0e-08;replicas=7;padd
+[89/117] macko|llama2-7b-nm50,layer16_gate_proj,wanda|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     47.10 us (p10    46.40, p90    47.90)    7.02 b/w  eff  839.4 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=5.9e-05;mean_rel_err=1.2e-07;replicas=8;padd
+[90/117] macko|llama2-7b-nm50,layer16_gate_proj,wanda|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     36.86 us (p10    36.86, p90    37.89)    5.06 b/w  eff  773.3 GB/s  dense-eq 2446.2 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=1.6e-07;replicas=12;pad
+[91/117] macko|llama2-7b-nm50,layer16_up_proj,wanda|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.42 us (p10    59.39, p90    61.09)    8.99 b/w  eff  839.0 GB/s  dense-eq 1492.6 GB/s  2535 MHz  max_rel_err=3.0e-04;mean_rel_err=2.5e-07;replicas=7;padd
+[92/117] macko|llama2-7b-nm50,layer16_up_proj,wanda|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     47.10 us (p10    46.08, p90    47.23)    7.02 b/w  eff  839.5 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=1.6e-04;mean_rel_err=9.0e-08;replicas=8;padd
+[93/117] macko|llama2-7b-nm50,layer16_up_proj,wanda|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     36.86 us (p10    36.86, p90    37.89)    5.06 b/w  eff  773.2 GB/s  dense-eq 2446.2 GB/s  2535 MHz  max_rel_err=1.8e-05;mean_rel_err=1.6e-08;replicas=12;pad
+[94/117] macko|llama2-7b-nm50,layer16_down_proj,wanda|55
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=55     58.40 us (p10    58.27, p90    59.39)    8.99 b/w  eff  867.3 GB/s  dense-eq 1544.1 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=1.8e-07;replicas=7;padd
+[95/117] macko|llama2-7b-nm50,layer16_down_proj,wanda|65
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=65     47.10 us (p10    46.72, p90    48.13)    7.01 b/w  eff  838.2 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=1.3e-04;mean_rel_err=1.3e-07;replicas=8;padd
+[96/117] macko|llama2-7b-nm50,layer16_down_proj,wanda|75
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=75     34.69 us (p10    33.79, p90    35.20)    5.05 b/w  eff  820.9 GB/s  dense-eq 2599.7 GB/s  2535 MHz  max_rel_err=5.0e-07;mean_rel_err=1.3e-09;replicas=12;pad
+[97/117] macko|llama2-7b-nm50,layer31_q_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.38 us (p10    23.55, p90    24.58)    8.56 b/w  eff  736.0 GB/s  dense-eq 1376.1 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=1.2e-07;replicas=18;pad
+[98/117] macko|llama2-7b-nm50,layer31_q_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.49 us (p10    19.10, p90    20.48)    6.89 b/w  eff  741.7 GB/s  dense-eq 1721.8 GB/s  2535 MHz  max_rel_err=4.3e-06;mean_rel_err=1.1e-08;replicas=22;pad
+[99/117] macko|llama2-7b-nm50,layer31_q_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.03, p90    17.41)    5.04 b/w  eff  645.2 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=0.0e+00;mean_rel_err=0.0e+00;replicas=30;pad
+[100/117] macko|llama2-7b-nm50,layer31_k_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.32 us (p10    23.55, p90    24.58)    8.47 b/w  eff  730.2 GB/s  dense-eq 1379.7 GB/s  2535 MHz  max_rel_err=2.9e-05;mean_rel_err=1.1e-07;replicas=18;pad
+[101/117] macko|llama2-7b-nm50,layer31_k_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.46 us (p10    19.17, p90    20.48)    6.85 b/w  eff  737.8 GB/s  dense-eq 1724.6 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=9.5e-08;replicas=22;pad
+[102/117] macko|llama2-7b-nm50,layer31_k_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    15.36, p90    17.41)    5.03 b/w  eff  643.7 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=3.3e-05;mean_rel_err=4.8e-08;replicas=30;pad
+[103/117] macko|llama2-7b-nm50,layer31_v_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.58 us (p10    24.48, p90    25.44)    8.93 b/w  eff  761.7 GB/s  dense-eq 1365.3 GB/s  2535 MHz  max_rel_err=3.4e-04;mean_rel_err=4.4e-07;replicas=17;pad
+[104/117] macko|llama2-7b-nm50,layer31_v_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     19.74 us (p10    19.46, p90    20.48)    7.01 b/w  eff  744.8 GB/s  dense-eq 1699.5 GB/s  2535 MHz  max_rel_err=1.7e-04;mean_rel_err=2.2e-07;replicas=22;pad
+[105/117] macko|llama2-7b-nm50,layer31_v_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.03, p90    17.41)    5.06 b/w  eff  647.4 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=5.6e-06;mean_rel_err=1.8e-08;replicas=30;pad
+[106/117] macko|llama2-7b-nm50,layer31_o_proj,wanda|55
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=55     24.61 us (p10    24.58, p90    25.57)    9.01 b/w  eff  767.8 GB/s  dense-eq 1363.6 GB/s  2535 MHz  max_rel_err=7.7e-05;mean_rel_err=2.1e-07;replicas=17;pad
+[107/117] macko|llama2-7b-nm50,layer31_o_proj,wanda|65
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=65     20.19 us (p10    19.46, p90    20.48)    7.05 b/w  eff  732.5 GB/s  dense-eq 1661.8 GB/s  2535 MHz  max_rel_err=1.9e-05;mean_rel_err=6.7e-08;replicas=22;pad
+[108/117] macko|llama2-7b-nm50,layer31_o_proj,wanda|75
+   macko_spmv             official  M= 4096 K= 4096 N= 1 sp=75     16.38 us (p10    16.10, p90    18.05)    5.15 b/w  eff  659.7 GB/s  dense-eq 2048.0 GB/s  2535 MHz  max_rel_err=4.5e-08;mean_rel_err=1.4e-10;replicas=30;pad
+[109/117] macko|llama2-7b-nm50,layer31_gate_proj,wanda|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     60.26 us (p10    59.39, p90    60.42)    8.97 b/w  eff  839.1 GB/s  dense-eq 1496.6 GB/s  2535 MHz  max_rel_err=2.0e-04;mean_rel_err=1.5e-07;replicas=7;padd
+[110/117] macko|llama2-7b-nm50,layer31_gate_proj,wanda|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     47.10 us (p10    46.08, p90    47.84)    7.01 b/w  eff  839.3 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=5.9e-05;mean_rel_err=4.2e-08;replicas=8;padd
+[111/117] macko|llama2-7b-nm50,layer31_gate_proj,wanda|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     37.02 us (p10    36.86, p90    37.89)    5.06 b/w  eff  769.9 GB/s  dense-eq 2435.7 GB/s  2535 MHz  max_rel_err=6.4e-05;mean_rel_err=5.8e-08;replicas=12;pad
+[112/117] macko|llama2-7b-nm50,layer31_up_proj,wanda|55
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=55     59.39 us (p10    59.39, p90    60.32)    8.93 b/w  eff  847.6 GB/s  dense-eq 1518.3 GB/s  2535 MHz  max_rel_err=2.3e-05;mean_rel_err=2.3e-08;replicas=7;padd
+[113/117] macko|llama2-7b-nm50,layer31_up_proj,wanda|65
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=65     47.10 us (p10    46.08, p90    47.36)    7.01 b/w  eff  838.4 GB/s  dense-eq 1914.4 GB/s  2535 MHz  max_rel_err=7.6e-05;mean_rel_err=9.8e-08;replicas=8;padd
+[114/117] macko|llama2-7b-nm50,layer31_up_proj,wanda|75
+   macko_spmv             official  M=11008 K= 4096 N= 1 sp=75     37.12 us (p10    36.86, p90    37.89)    5.06 b/w  eff  767.8 GB/s  dense-eq 2429.4 GB/s  2535 MHz  max_rel_err=5.5e-05;mean_rel_err=5.0e-08;replicas=12;pad
+[115/117] macko|llama2-7b-nm50,layer31_down_proj,wanda|55
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=55     59.23 us (p10    58.37, p90    60.29)    9.00 b/w  eff  856.7 GB/s  dense-eq 1522.4 GB/s  2535 MHz  max_rel_err=2.2e-04;mean_rel_err=2.6e-07;replicas=7;padd
+[116/117] macko|llama2-7b-nm50,layer31_down_proj,wanda|65
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=65     47.23 us (p10    47.04, p90    48.13)    7.01 b/w  eff  836.5 GB/s  dense-eq 1909.2 GB/s  2535 MHz  max_rel_err=1.2e-04;mean_rel_err=3.8e-07;replicas=8;padd
+[117/117] macko|llama2-7b-nm50,layer31_down_proj,wanda|75
+   macko_spmv             official  M= 4096 K=11008 N= 1 sp=75     34.46 us (p10    33.79, p90    34.82)    5.05 b/w  eff  826.4 GB/s  dense-eq 2616.6 GB/s  2535 MHz  max_rel_err=6.5e-05;mean_rel_err=8.2e-08;replicas=12;pad
+new-baselines sweep done
+1930 rows -> results/baselines.csv; BASELINES.md written
+BASELINES_REAL.md written
+1930 rows -> results/baselines.csv; BASELINES.md written
+wrote results/ISO_PPL.md; 84 speedup rows, 143 points
+wrote /home/shehroz/sparse_llm/research/results/RESULTS.md tables: 14 figures: 20
+99d_macko_iso done Mon Nov 30 01:42:13 PM +03 2026

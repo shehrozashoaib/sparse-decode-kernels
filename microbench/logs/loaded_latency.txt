@@ -1,0 +1,15 @@
+loaded_latency.cu: 256 MB pointer chase (20000 dependent DRAM loads, disjoint segment per row) vs background streaming read, 128 SMs
+background grid               bg GB/s      bg ms chase+spin ms    ns/load   cyc/load      GHz
+none (unloaded)                     0        0.0          5.3        242        614     2.53
+8 blk x 256 thr (2x1)             120       17.8          5.4        248        629     2.53
+16 blk x 256 thr (2x1)            238        9.0          5.4        252        639     2.53
+32 blk x 256 thr (4x1)            460        9.3          5.6        261        662     2.54
+48 blk x 256 thr (6x1)            657        9.8          5.9        276        699     2.54
+64 blk x 256 thr (8x1)            798       10.8          6.4        302        766     2.54
+96 blk x 256 thr (12x1)           922       14.0          8.4        401       1018     2.53
+128 blk x 256 thr (16x1)          951       18.1         11.0        529       1341     2.53
+192 blk x 256 thr (24x1)          958       26.9         16.1        787       1995     2.53
+256 blk x 256 thr (32x1)          960       35.8         20.9       1023       2593     2.54
+512 blk x 256 thr (48x1)          960       53.7         40.9       2026       5135     2.54
+1024 blk x 256 thr (48x1)         959       53.7         47.6       2361       6298     2.67
+SM clock during run (samples>300 MHz): n=10 min=2535 mean=2535 max=2535 MHz
