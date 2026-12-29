@@ -1,5 +1,6 @@
 """results/E2E_DECODE.md from results/E2E_decode.csv (+ E2E_breakdown.csv if present) and weights/ppl_results.jsonl."""
 import csv, json, os, collections
+from decode_bench import parse_cfg
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, "..", "results")
 rows = list(csv.DictReader(open(os.path.join(R, "E2E_decode.csv"))))
 ppl = {}
@@ -27,6 +28,8 @@ for model, rs in by_model.items():
     for r in rs:
         key = (r["config"])
         if key not in [c[0] for c in cfgs]: cfgs.append((key, r))
+    order = ["cublas", "k2_comp24", "k2_comp24_w4", "k1_rowgather", "k0_sp24", "cusparselt_24"]
+    cfgs.sort(key=lambda c: (order.index(c[1]["kernel"]) if c[1]["kernel"] in order else 99, float(c[1]["sparsity"])))
     out += [f"## {model}", "", "| kernel | pattern | sparsity | bits/w | wikitext-2 ppl | " + " | ".join(f"N={n}: ms/token (x dense)" for n in Ns) +
             " | tok/s N=1 | of roofline N=1 | eager N=1 ms |", "|---|---|---|---|---|" + "---|" * len(Ns) + "---|---|---|"]
     for key, r0 in cfgs:
@@ -54,6 +57,23 @@ for model, rs in by_model.items():
                   f"{max(float(r['logit_maxabs_vs_masked_dense']) for r in lossy):.2f}, top-1 identical in {sum(r['top1_agree_vs_masked_dense'] == '1' for r in lossy)}/{len(lossy)} rows; "
                   f"its accuracy is the +w4 perplexity column." if lossy else ""))
     out.append("")
+# the paper's per-layer estimate (median over the three exported blocks per layer type, summed, x 32) vs the
+# linears' kernel time measured inside the model (breakdown)
+import statistics
+def _load(f): return [r for r in csv.DictReader(open(os.path.join(R, f))) if r["pass"] == "1"]
+_FULL = {"le2of4": _load("FULL_le2of4.csv"), "wanda": _load("FULL_wanda.csv"), "2of4": _load("FULL_2of4.csv")}
+def per_layer_sum(model, kernel, pattern, sp, N):
+    rows, tag = {"le2of4": (_FULL["le2of4"], model + ":wanda_le2of4"), "unstructured": (_FULL["wanda"], model), "2of4": (_FULL["2of4"], model + ":wanda_2of4"),
+                 "dense": (_FULL["wanda"], model)}[pattern]
+    kern = "cublas_dense" if kernel == "cublas" else kernel
+    by = collections.defaultdict(list)
+    for r in rows:
+        if r["kernel"] == kern and r["model"] == tag and int(r["N"]) == N and (pattern == "dense" or abs(float(r["sparsity_actual"]) - sp) < 0.02):
+            t = r["layer"].split("_", 1)[1]
+            for suf in ("_wanda_le2of4", "_wanda_2of4", "_magnitude_2of4"): t = t.replace(suf, "")
+            by[t].append(float(r["us_median"]))
+    return sum(statistics.median(v) for v in by.values()) * 32 / 1000 if by else None
+
 bpath = os.path.join(R, "E2E_breakdown.csv")
 if os.path.exists(bpath):
     b = list(csv.DictReader(open(bpath)))
@@ -65,6 +85,17 @@ if os.path.exists(bpath):
     for r in b:
         out.append(f"| {r['model']} | {r['config']} | {r['N']} | {float(r['ms_per_token_graph']):.2f} | {float(r['total_kernel_ms']):.2f} | {float(r['sparse_linear']):.2f} | "
                    f"{float(r['cublas']):.2f} | {float(r['attention']):.2f} | {float(r['memset']):.2f} | {float(r['other']):.2f} | {r['top'][:160]} |")
+    out.append("")
+    out += ["## The paper's per-layer estimate against the linears measured inside the model", "",
+            "Per-layer estimate = for each layer type the median harness latency over the three exported blocks (cache defeated), summed over "
+            "one block's layer types, x 32 blocks (the rule of the paper's accuracy-matched analysis). In-model = kernel time of the decoder "
+            "Linears inside the replayed graph (`sparse_linear`, or `cublas` for the dense model minus the dense lm_head GEMV: 0.28 ms on LLaMA, 0.43 ms on OPT).", "",
+            "| model | config | N | per-layer estimate ms | in-model ms | in-model / estimate |", "|---|---|---|---|---|---|"]
+    for r in b:
+        cfg = parse_cfg(r["config"]); kernel = cfg["kernel"] or "cublas"; pattern = cfg["pattern"] or "dense"
+        est = per_layer_sum(r["model"], kernel, pattern, cfg["sparsity"], int(r["N"]))
+        meas = float(r["sparse_linear"]) if kernel != "cublas" else float(r["cublas"]) - {"llama2-7b-nm50": 0.28, "opt-6.7b": 0.43}.get(r["model"], 0.28)
+        if est: out.append(f"| {r['model']} | {r['config']} | {r['N']} | {est:.2f} | {meas:.2f} | {meas/est:.3f} |")
     out.append("")
 open(os.path.join(R, "E2E_DECODE.md"), "w").write("\n".join(out))
 print("\n".join(out))

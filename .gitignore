@@ -50,3 +50,4 @@ results/*.png
 # end-to-end decode
 e2e/libsparse.so
 e2e/logs/
+paper/build.log

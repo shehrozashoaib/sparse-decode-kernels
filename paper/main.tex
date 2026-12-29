@@ -58,7 +58,7 @@
 \title{\LARGE Sparse Decode Kernels on RTX 4090: Measured Results\\[4pt]
 \large Two 1-bit-mask SpMM kernels, eight published and vendor baselines, real pruned weights of two 7B models, and what is left when accuracy is held equal}
 \author{Shehroz}
-\date{30 November 2026}
+\date{29 December 2026}
 
 \begin{document}
 \maketitle
@@ -69,7 +69,7 @@ When a large language model generates text one token at a time, the GPU spends a
 
 Two of the kernels are ours. K1 reads a bitmap of which weights survive, gathers the matching inputs, and multiplies on the ordinary CUDA cores; it reaches 84\% of the memory roofline at batch 1 and is 1.6 to 4.4\x{} faster than dense cuBLAS at 50 to 90\% sparsity. K2 packs the weights into the GPU's hardware 2:4 sparse format in groups of four, which requires the pruner to leave at most two weights in every group of four, and feeds the tensor cores; it is 1.1 to 1.5\x{} faster than the best published kernel at every batch size and stays flat as the batch grows. The rest are the published and vendor kernels: Flash-LLM, SpInfer, Sputnik, cuSPARSE, cuSPARSELt, MACKO-SpMV, GeneralSparse, and dense cuBLAS.
 
-The honest result is in what happens when accuracy is held equal instead of sparsity. K2's mask constraint costs 10 to 15\% perplexity, with either a one-shot pruner (Wanda) or a reconstruction pruner (our SparseGPT). Once each kernel is charged with the perplexity of the mask it needs, the constrained path is about 1.0\x{} the best unconstrained path at batch 1 to 8 and 1.1 to 1.2\x{} at batch 32. What survives at matched accuracy is K2 at 2.4\x{} over dense cuBLAS and 1.7 to 1.8\x{} over cuSPARSELt's hardware 2:4. Along the way we found that the official Flash-LLM returns wrong results silently on a third of real layers and that SpInfer crashes on the most uneven ones.
+The honest result is in what happens when accuracy is held equal instead of sparsity. K2's mask constraint costs 10 to 15\% perplexity, with either a one-shot pruner (Wanda) or a reconstruction pruner (our SparseGPT). Once each kernel is charged with the perplexity of the mask it needs, the constrained path is about 1.0\x{} the best unconstrained path at batch 1 to 8 and 1.1 to 1.2\x{} at batch 32. What survives at matched accuracy is K2 at 2.4\x{} over dense cuBLAS and 1.7 to 1.8\x{} over cuSPARSELt's hardware 2:4. Inside the complete models, with every decoder layer replaced and one CUDA graph per token, K2 at 70\% sparsity generates a token 2.0 to 2.1\x{} faster than dense fp16, and the per-layer sums predict the measured linear-layer time within 10\%. Along the way we found that the official Flash-LLM returns wrong results silently on a third of real layers and that SpInfer crashes on the most uneven ones.
 \end{abstract}
 
 \section{The problem in plain words}
@@ -188,6 +188,8 @@ The at-most-2-of-4 cap is nearly free at high sparsity and expensive at 50\%. In
 \paragraph{Perplexity.} Accuracy is whole-model wikitext-2 test perplexity in fp16, sequence length 2048, non-overlapping windows, with every linear layer in every decoder block pruned to the same sparsity. Both pruners use the same $128\times2048$ calibration windows from the wikitext-2 training set with seed 0. The int4 rows quantise the surviving weights with round-to-nearest per block of 128 and evaluate the same way.
 
 \paragraph{Per-token time for the accuracy comparison.} Section~\ref{sec:iso} needs one time per model configuration, not per layer. We take, for each layer type, the median latency over the three exported blocks, sum over the layer types of one block, and multiply by the 32 blocks. Between measured sparsities, log-perplexity and time are interpolated linearly; nothing is extrapolated beyond the measured range.
+
+\paragraph{Whole-model decode.} Section~\ref{sec:e2e} measures the same kernels inside the complete models: every decoder linear layer replaced, Wanda masks for all 32 blocks from the same calibration, a 64-token prompt, 128 greedy tokens in a static 256-position KV cache at batch 1, 8 and 32, the decode step captured in a CUDA graph and replayed, the sparse model's logits checked against the masked dense model before timing, and a kernel-level profile of the replayed step. The harness kernels were driven through a thin C interface from PyTorch; no kernel code changed.
 
 \section{Results at equal sparsity}
 \label{sec:equal}
@@ -411,6 +413,37 @@ The last column is the one that matters: the fastest kernel that needs the cap, 
 
 \paragraph{K2-w4 at matched accuracy.} Charged with its sparse-plus-int4 perplexity, K2-w4 reaches the 70\% budget at 67\% on LLaMA and 62\% on OPT and is then 4.6\x{} faster than dense cuBLAS and 1.9 to 2.1\x{} faster than K1 at $N=1$ to 8. But every kernel it is compared with runs fp16 weights. A dense int4 GEMM kernel, or Sparse-Marlin's 2:4-plus-int4, would be the right comparison and was not measured, so this number says ``int4 beats fp16'' more than it says anything about the kernel.
 
+\section{Decoding whole models}
+\label{sec:e2e}
+
+Everything so far is the time of one weight matrix with the cache defeated. This section puts the kernels into every linear layer of every decoder block of LLaMA-2-7B and OPT-6.7B and times the generation of a token. The result is the number a user would see, and it also checks the per-layer method: the per-token times of Section~\ref{sec:iso} were sums of per-layer medians, and that sum can now be compared with a measurement.
+
+\paragraph{How it was measured.} The 224 (LLaMA) or 192 (OPT) linear layers of the decoder blocks are replaced by the kernel under test, holding the weights in its packed format; embeddings, the output projection and the normalisations stay dense fp16. Masks are Wanda masks for all 32 blocks, built with the same calibration as Section~\ref{sec:masks} and the pattern each kernel needs. The model then decodes 128 tokens greedily after a 64-token prompt into a static KV cache of 256 positions, at batch sizes 1, 8 and 32, every row of a batch decoding the same prompt. One decode step, the whole forward pass plus the argmax and the position update, is captured into a CUDA graph and replayed, so the time per token is one graph launch and contains no Python. We also report the same loop run eagerly through the HF modelling code. Before timing, the logits of the sparse-kernel model on the prompt are compared with those of the masked dense model: the largest difference is 0.04 on logits of magnitude 15, and the top-1 token agrees in all 96 exact-format rows. K2-w4 differs more because its values are int4; its accuracy is its own perplexity column. Scripts and every row are in \code{e2e/} and \code{results/E2E\_decode.csv}.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Milliseconds per generated token for the whole model, one CUDA graph per token, RTX 4090 (speedup over dense fp16 in parentheses). $s$ = sparsity of every decoder linear layer; b/w = bits per weight of the format; ppl = wikitext-2 perplexity of the same mask rule, Wanda, whole model. K2 and K2-w4 run on capped masks, K1 on unstructured ones, K0 and cuSPARSELt on 2:4. Source: \code{results/E2E\_decode.csv}.}
+\label{tab:e2e}
+{\setlength{\tabcolsep}{2.2pt}\input{e2e_tables_main}}
+\end{table}
+
+\paragraph{What a token costs.} Table~\ref{tab:e2e} gives the times. Dense fp16 decodes LLaMA-2-7B in 16.3~ms per token at batch 1, 87\% of the 14.1~ms that reading its 13.5~GB of weights at 957~GB/s would take; OPT-6.7B is the same within 0.5~ms. With K2 on 70\% capped masks a token takes 8.1~ms on LLaMA and 7.5~ms on OPT, 2.0 and 2.1\x{} faster than dense; at 50\% the factor is 1.5 on both models, at 90\% it is 3.0 and 3.2. K1 on unstructured masks of the same sparsity is 1 to 5\% slower than K2 at batch 1 and 5 to 13\% slower at batch 8; at batch 32 it is \emph{slower than dense} at 50\% (1.3 to 1.7\x) and only breaks even at 70\% on OPT, as the per-layer results said it would be. K0 beats cuSPARSELt by 1.01 to 1.16\x{} on the same 2:4 masks inside the model, and K2 at 50\% is within 5\% of K0 while needing no fixed pattern. The eager loop costs 1 to 2~ms more per token than the graph and flattens at about 10.6~ms on LLaMA whatever the kernel: below that the Python overhead of the modelling code, not the GPU, sets the speed, which is why the graph numbers are the ones to quote.
+
+\paragraph{Where the rest of the time goes.} A profile of the replayed graph (Table~\ref{tab:e2e-breakdown}) separates the decoder linears from everything else. At batch 1 the linears are 14.1~ms of the 16.3~ms dense step and 5.7~ms of the 8.2~ms K2 step at 70\% (their 224 output memsets included); the remaining 2.6~ms are attention over the 256-position cache (0.5~ms), the dense output projection (0.3~ms), and about 1.9~ms of normalisation, rotary, residual, casting and argmax kernels, of which 0.4~ms is our integration's conversion of the kernels' fp32 output to fp16. That fixed part is why a kernel that is nearly 5\x{} faster than cuBLAS at 90\% sparsity makes the model only 3\x{} faster, and why the roofline fraction of the whole step falls from 87\% dense to 51\% at 90\%. At batch 32 the KV cache dominates: the 4.3~GB static cache is read on every step and attention alone takes 5.0~ms, so even at 90\% sparsity the speedup is 1.9 to 2.0\x. A shorter cache, a smaller batch or an attention kernel that reads only the filled positions would change those two numbers; nothing in them is specific to the sparse kernels.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Kernel time inside one replayed decode step, ms per token, by category (\code{torch.profiler} over the graph). ``linears'' is the decoder linear layers including their output memsets; ``other'' is normalisation, rotary, residual adds, casts, argmax and copies; ``step'' is the measured graph time. Source: \code{results/E2E\_breakdown.csv}.}
+\label{tab:e2e-breakdown}
+\input{e2e_tables_breakdown}
+\end{table}
+
+\paragraph{The per-layer sum was right.} Section~\ref{sec:iso} estimated a per-token time by summing per-layer medians over the three exported blocks and multiplying by 32. For the 38 (model, kernel, sparsity, $N$) points profiled here, the linears measured inside the model are 0.90 to 1.01 times that estimate: 1.00 to 1.01 for dense cuBLAS, 0.97 to 1.01 for K1, 0.97 to 1.00 for K2 at 50 to 70\%, and 0.90 to 0.95 for K2 at 90\%, where the in-model kernel benefits a little from activations that are already in L2. The cache-defeated protocol is therefore slightly conservative for the sparsest formats and otherwise exact, and the accuracy-matched ratios of Section~\ref{sec:iso}, which are ratios of such sums, carry over.
+
+\paragraph{At equal accuracy, in the model.} The finer sparsity grid in \code{results/E2E\_decode.csv} lets the comparison of Section~\ref{sec:iso} be repeated with measured whole-model times, with K1 as the unconstrained path. On LLaMA, K1 at 70\% (perplexity 10.2) takes 8.55~ms; K2 reaches that perplexity between 65\% (8.4, 8.78~ms) and 70\% (12.4, 8.13~ms), so at equal perplexity the two are within 5\% of each other at batch 1, and K2 is 2 to 9\% faster at batch 8. On OPT the cap costs more: K1 at 60\% (15.0) takes 9.05~ms, and the most accurate capped mask, 50\% at 15.8, takes 10.30~ms, so K1 is 1.14\x{} faster at the same or better accuracy. At batch 32 K2 is faster than K1 at every sparsity on both models, by 1.6 to 2.3\x{} at 50 to 70\%, because K1 is shuffle-bound there. Against the kernels that cannot use high sparsity the whole-model gain at matched accuracy is smaller than the per-layer gain: at the perplexity of cuSPARSELt's 2:4 mask on LLaMA (7.3), K2 at 55\% is 1.19\x{} faster per token where its linears alone are about 1.4\x{} faster; K1 at 50\%, whose perplexity is within 0.1 of dense, is 1.42\x{} faster than dense per token.
+
+\paragraph{Limits of this measurement.} One prompt, repeated across the batch; a 256-position cache; HF's attention and normalisation kernels, not an inference engine's; and no tensor-core unconstrained kernel inside the model, so the batch-32 comparison at equal accuracy is against K1, not against SpInfer. The absolute times would be lower in a tuned engine and the speedups over dense somewhat higher, since the fixed 2.6~ms would shrink; the ranking of the sparse kernels among themselves follows the linears and would not change.
+
 \section{Correctness on real weights}
 \label{sec:correctness}
 
@@ -452,6 +485,7 @@ The practical rule that follows: any comparison against Flash-LLM or SpInfer on 
 \item Tile-based kernels are blind to mask structure; row-based library kernels lose 1.2 to 1.6\x{} on unbalanced SparseGPT rows; K1 pays for Wanda's column structure at $N$ of 16 and above, not for row imbalance.
 \item Flash-LLM is silently wrong on 179 of 588 real cases and SpInfer crashes on 67; every kernel of ours passes every case.
 \item At equal perplexity the capped path is 0.96 to 1.06\x{} the best unconstrained path at $N=1$ to 8 and 1.09 to 1.15\x{} at $N=32$, with either pruner; the accuracy-matched wins are 2.4\x{} over dense cuBLAS and 1.7 to 1.8\x{} over cuSPARSELt, at the 70\% budget only.
+\item Inside the whole model, one CUDA graph per token, K2 at 70\% decodes LLaMA-2-7B and OPT-6.7B 2.0 and 2.1\x{} faster than dense fp16 at batch 1 (1.5\x{} at 50\%, 3.0 to 3.2\x{} at 90\%), 1.6 to 2.0\x{} at batch 32 where the KV cache dominates; the linears inside the model take 0.90 to 1.01 of the per-layer sum, so the per-layer method predicts whole-model time; at equal perplexity K1 and K2 are within 5\% of each other at batch 1 on LLaMA and K1 is 1.14\x{} faster on OPT.
 \end{enumerate}
 
 \paragraph{Not supported, or not shown.}
@@ -461,7 +495,7 @@ The practical rule that follows: any comparison against Flash-LLM or SpInfer on 
 \item K1 at $N$ of 16 and above. It is slower than the bitmap decoder, K2 and SpInfer at every sparsity, and the reason is structural.
 \item An accuracy-matched speedup for the capped format over unconstrained kernels at $N$ of 8 or below. There is none.
 \item Anything at 80 to 90\% sparsity as a deployable operating point. One-shot perplexities there exceed 100 on both models for every mask family.
-\item End-to-end decode latency. Every number is a per-layer kernel time with the cache defeated; attention, normalisation, the embedding and the token loop were not integrated or timed.
+\item Whole-model speedups beyond what Section~\ref{sec:e2e} measured: one prompt, a 256-position cache, HF's attention and normalisation kernels, and no unconstrained tensor-core kernel inside the model. A tuned inference engine would shrink the fixed 2.6~ms per step and raise the speedups over dense; the ranking among the sparse kernels would not change.
 \item Generality beyond the RTX 4090. The crossovers, roofline fractions and the half-rate fp32-accumulate tensor cores are specific to this consumer part; A100 or H100 would need the budget model re-parameterised and the measurements repeated.
 \item An int4 comparison. No dense or sparse int4 kernel was measured against K2-w4, and its quantiser is a plain round-to-nearest that fails on OPT's outliers.
 \item A permuted SparseGPT mask or any retraining after pruning. Both could narrow the capped family's gap and neither was tried.
@@ -474,11 +508,11 @@ The practical rule that follows: any comparison against Flash-LLM or SpInfer on 
 
 On a memory-bound decode workload, the kernel that wins is the one that reads the fewest bytes and spends the fewest instructions per byte turning them back into multiplications. Measured on real pruned weights of two 7B models with the cache defeated, our 1-bit-mask formats do that well: K1 runs at 84\% of its memory roofline on CUDA cores at batch 1 and matches the best published $N=1$ kernel; K2 runs the same bytes through the sparse tensor cores and is 1.1 to 1.5\x{} faster than the best published kernel at every batch size from 1 to 32, where the CUDA-core design falls off a cliff at 16.
 
-The price of K2 is a constraint on the pruner, and once accuracy is held equal that price cancels the gain at batch sizes up to 8. The at-most-2-of-4 cap costs 10 to 15\% perplexity whether the pruner is one-shot Wanda or reconstruction-based SparseGPT, which moves K2's operating point about 2.5 sparsity points below K1's for the same model quality and leaves the two kernels within a few percent of each other. The cap is simply too expensive at the 50 to 60\% budgets to enter at all. What remains at matched accuracy is K2 against the kernels that cannot use high sparsity: 2.4\x{} over dense cuBLAS and 1.7 to 1.8\x{} over hardware 2:4, plus a 1.1 to 1.2\x{} edge at batch 32.
+The price of K2 is a constraint on the pruner, and once accuracy is held equal that price cancels the gain at batch sizes up to 8. The at-most-2-of-4 cap costs 10 to 15\% perplexity whether the pruner is one-shot Wanda or reconstruction-based SparseGPT, which moves K2's operating point about 2.5 sparsity points below K1's for the same model quality and leaves the two kernels within a few percent of each other. The cap is simply too expensive at the 50 to 60\% budgets to enter at all. What remains at matched accuracy is K2 against the kernels that cannot use high sparsity: 2.4\x{} over dense cuBLAS and 1.7 to 1.8\x{} over hardware 2:4, plus a 1.1 to 1.2\x{} edge at batch 32. Inside the whole model those per-layer numbers hold for the linears, within 10\%, and a token of LLaMA-2-7B or OPT-6.7B comes out 2.0 to 2.1\x{} faster than dense at 70\% sparsity and 1.5\x{} at 50\%, the rest of the step being attention, the output projection and small kernels that no weight format touches.
 
 The measurements also say something about how such comparisons should be run. The two most cited tensor-core kernels for unstructured LLM sparsity fail on real weights, one silently; random masks are a fair stand-in for real ones only for tile kernels and for CUDA-core kernels at small batch; and equal-sparsity tables, which every kernel paper including this one presents, hide an accuracy cost that can be as large as the speed gain.
 
-\paragraph{What we would do next.} Measure an int4 reference so that K2-w4's 2\x-over-everything can be judged as a kernel result. Try a permuted or lightly retrained capped mask, since each closes part of the 10 to 15\% gap and the accuracy-matched ratio is sensitive to it. Integrate K1 and K2 into a real decode loop to replace the per-layer sum with a measured per-token time. And repeat the roofline and crossover map on a data-centre GPU, where full-rate tensor cores would move the crossover toward smaller $N$ and change the answer.
+\paragraph{What we would do next.} Measure an int4 reference so that K2-w4's 2\x-over-everything can be judged as a kernel result. Try a permuted or lightly retrained capped mask, since each closes part of the 10 to 15\% gap and the accuracy-matched ratio is sensitive to it. Put the kernels into an inference engine rather than the HF modelling code, so that the fixed 2.6~ms per step shrinks and the attention reads only the filled cache. And repeat the roofline and crossover map on a data-centre GPU, where full-rate tensor cores would move the crossover toward smaller $N$ and change the answer.
 
 \appendix
 \section{Reproducibility and sources}
@@ -495,6 +529,7 @@ All numbers in this paper are regenerated from CSV files by one script, so a rea
 what & where \\
 \midrule
 Full auto-generated results with every per-layer table & \code{results/RESULTS.md} (regenerated 2026-11-30 13:42 by \code{results/make\_results.py}) \\
+Whole-model decode (Section~\ref{sec:e2e}): scripts, every row, kernel-time breakdown & \code{e2e/} (\code{decode\_bench.py}, \code{sparse\_lib.py}, \code{libsparse.cu}), \code{results/E2E\_decode.csv}, \code{results/E2E\_breakdown.csv}, \code{results/E2E\_DECODE.md} \\
 Accuracy-matched analysis, all budgets and families & \code{results/ISO\_PPL.md}, \code{results/iso\_ppl.py}, \code{results/tables/iso\_ppl\_*.csv}, \code{results/fig/iso\_ppl\_*.png} \\
 Perplexity of every mask family, both pruners, int4 rows & \code{weights/PPL.md}, raw records in \code{weights/ppl\_results.jsonl} \\
 Our SparseGPT with the three mask rules & \code{weights/scripts/sparsegpt\_prune.py}; Wanda and mask export in \code{weights/scripts/wanda\_prune.py}, \code{export\_iso.py} \\
@@ -511,6 +546,6 @@ Unattended job queue that produced the sweeps & \code{queue/} (runner, done jobs
 
 \paragraph{Prior work referred to in the text.} Flash-LLM (Xia et al., VLDB 2024); SpInfer (Fan et al., EuroSys 2025); Sputnik (Gale et al., SC 2020); MACKO-SpMV (Macko and Boza, arXiv 2511.13061); GeneralSparse (Wang et al., USENIX ATC 2025); DASP (Lu and Liu, SC 2023); SparseGPT (Frantar and Alistarh, ICML 2023); Wanda (Sun et al., ICLR 2024); channel permutation for 2:4 (Pool and Yu, NeurIPS 2021); Sparse-Marlin (PPoPP 2025); nmSPARSE (MLSys 2023); the RS-SpMM family (Hong et al., HPDC 2018) and the register-cache technique (Ben-Sasson et al., ICS 2016) that K1 builds on. The two novelty reviews that bound the claims in Section~\ref{sec:claims} are \code{lit/NOVELTY\_REVIEW\_K1.md} and \code{lit/NOVELTY\_REVIEW\_K2.md}.
 
-\paragraph{Things still open on the measurement side.} Hardware-counter profiles of K1 and K2 (the ncu commands in \code{profile\_queue/QUEUE.md} need sudo); an end-to-end decode integration; a second GPU.
+\paragraph{Things still open on the measurement side.} Hardware-counter profiles of K1 and K2 (the ncu commands in \code{profile\_queue/QUEUE.md} need sudo); a second GPU.
 
 \end{document}

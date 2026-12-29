@@ -70,3 +70,10 @@ Do NOT implement SparseGPT; the user writes it (weights/scripts is the place for
   from 2.4x/1.8x to ~1.0-1.1x (MACKO ~= K1 at N=1); nothing else moves.
 - SparseGPT pruner: weights/scripts/sparsegpt_prune.py (ours; see JOURNAL 2026-11-29 23:40 for validation and the
   OPT-1.3B anomaly). Grid runs are resumable (`have()` in 99a); re-exporting masks needs --export.
+
+## Update 2026-12-29 — whole-model decode done (e2e/)
+- e2e/decode_bench.py measures the kernels inside the complete LLaMA-2-7B / OPT-6.7B (see e2e/README.md and JOURNAL 2026-12-29).
+  Results in results/E2E_decode.csv, E2E_breakdown.csv, E2E_DECODE.md (regenerate: `python e2e/make_e2e_results.py`); the paper's
+  tables 9/10 come from `python e2e/paper_tables.py` -> paper/e2e_tables_*.tex. The paper's "end-to-end not measured" item is closed.
+- Still open: ncu profiles (sudo); a second GPU (A6000 now, RTX PRO 6000 later: build with ARCH=sm_86 / sm_120 + CUDA >= 12.8;
+  run microbench/ first and write the budget predictions before measuring).

@@ -23,7 +23,9 @@ import sparse_lib as sl
 
 PROMPT = ("The history of the GPU begins with fixed-function graphics pipelines in the 1990s. Over the following "
           "decades, programmable shaders turned these chips into general-purpose parallel processors, and today "
-          "they run most of the world's machine learning. This essay describes how that happened, starting with ")
+          "they run most of the world's machine learning. This essay describes how that happened, starting with the "
+          "first consumer cards, the arrival of unified shader architectures, and the research groups that first noticed "
+          "that a graphics card could multiply matrices faster than any processor they could buy. It then turns to ")
 
 
 def parse_cfg(s):
@@ -49,17 +51,28 @@ def set_module(model, name, mod):
     setattr(parent, name.rsplit(".", 1)[1], mod)
 
 
+def extra_kwargs(model, B, ctx):
+    """OPT builds attention_mask = ones(B, past_seen + 1) when none is given, and past_seen comes from a device
+    reduction over the static cache, which needs a host sync and cannot be captured. An explicit all-ones mask of
+    the cache length takes that path out; the causal part still comes from cache_position. LLaMA needs nothing."""
+    if model.config.model_type == "opt":
+        return {"attention_mask": torch.ones(B, ctx, device="cuda", dtype=torch.long)}
+    return {}
+
+
 @torch.no_grad()
-def prefill(model, cache, ids):
+def prefill(model, cache, ids, ctx):
     B, P = ids.shape
     pos = torch.arange(P, device="cuda")
-    out = model(input_ids=ids, position_ids=pos.unsqueeze(0).expand(B, -1), cache_position=pos, past_key_values=cache, use_cache=True)
+    out = model(input_ids=ids, position_ids=pos.unsqueeze(0).expand(B, -1), cache_position=pos, past_key_values=cache, use_cache=True,
+                **extra_kwargs(model, B, ctx))
     return out.logits
 
 
 @torch.no_grad()
-def decode_eager(model, cache, first, P, steps):
+def decode_eager(model, cache, first, P, steps, ctx):
     B = first.shape[0]
+    kw = extra_kwargs(model, B, ctx)
     ids = first.clone()
     pos = torch.full((B, 1), P, device="cuda", dtype=torch.long)
     cpos = torch.tensor([P], device="cuda", dtype=torch.long)
@@ -68,7 +81,7 @@ def decode_eager(model, cache, first, P, steps):
     torch.cuda.synchronize(); t0 = torch.cuda.Event(enable_timing=True); t1 = torch.cuda.Event(enable_timing=True)
     t0.record()
     for i in range(steps):
-        out = model(input_ids=ids, position_ids=pos, cache_position=cpos, past_key_values=cache, use_cache=True)
+        out = model(input_ids=ids, position_ids=pos, cache_position=cpos, past_key_values=cache, use_cache=True, **kw)
         lg = out.logits[:, -1].float()
         if i == 0: first_logits = lg.clone()
         ids = lg.argmax(-1, keepdim=True)
@@ -79,16 +92,17 @@ def decode_eager(model, cache, first, P, steps):
 
 
 @torch.no_grad()
-def decode_graph(model, cache, first, P, steps):
+def decode_graph(model, cache, first, P, steps, ctx):
     """One CUDA graph = forward step + argmax + advance; replayed `steps` times."""
     B = first.shape[0]
+    kw = extra_kwargs(model, B, ctx)
     g_ids = first.clone()
     g_pos = torch.full((B, 1), P, device="cuda", dtype=torch.long)
     g_cpos = torch.tensor([P], device="cuda", dtype=torch.long)
     g_logits = torch.empty(B, model.config.vocab_size, device="cuda", dtype=torch.float32)
 
     def step():
-        out = model(input_ids=g_ids, position_ids=g_pos, cache_position=g_cpos, past_key_values=cache, use_cache=True)
+        out = model(input_ids=g_ids, position_ids=g_pos, cache_position=g_cpos, past_key_values=cache, use_cache=True, **kw)
         g_logits.copy_(out.logits[:, -1].float())
         g_ids.copy_(g_logits.argmax(-1, keepdim=True))
         g_pos.add_(1); g_cpos.add_(1)
@@ -117,9 +131,10 @@ def decode_graph(model, cache, first, P, steps):
     return t0.elapsed_time(t1) / steps, toks, first_logits, g
 
 
+# order matters: the SDPA kernels are "fmha_cutlassF_..." and must not be counted as cuBLAS/CUTLASS GEMMs
 CATS = [("sparse_linear", ("k2_comp24", "k1_rowgather", "k0_sp24", "xmma_sparse", "spmma", "cusparseLt", "sparse_gemm")),
-        ("cublas", ("gemm", "gemv", "cutlass", "xmma", "splitk", "cublas")),
         ("attention", ("fmha", "flash", "attention", "sdp", "mem_eff", "softmax")),
+        ("cublas", ("gemm", "gemv", "cutlass", "xmma", "splitk", "cublas")),
         ("memset", ("memset", "Memset", "fill"))]
 
 
@@ -207,16 +222,19 @@ def main():
                     masks[n] = mk.cpu()
                 # reference: masked dense model on the prompt
                 cache = StaticCache(config=model.config, max_cache_len=a.ctx)
-                ref_logits = prefill(model, cache, ids1)[0, -1].float().clone()
+                ref_logits = prefill(model, cache, ids1, a.ctx)[0, -1].float().clone()
                 del cache
                 linear_bytes = 0
-                for n in targets:
+                for i, n in enumerate(targets):
                     m = model.get_submodule(n)
                     Wm = m.weight.data.to("cpu", torch.float16).contiguous()
+                    # replace this module first so its dense weight is dropped, then hand the memory back to the
+                    # driver before the plugin's cudaMalloc (torch's caching allocator would otherwise keep it)
+                    set_module(model, n, torch.nn.Identity()); del m
+                    if i % 8 == 0: torch.cuda.empty_cache()
                     sp = sl.SparseLinear(cfg["kernel"], Wm, masks[n], bias_cpu[n])
                     linear_bytes += sp.p.bytes
                     set_module(model, n, sp)
-                    del m
                 torch.cuda.empty_cache()
             bpw = 8.0 * linear_bytes / sum(w.numel() for w in dense_cpu.values())
             act = sum(int(mk.sum()) for mk in masks.values()) / sum(mk.numel() for mk in masks.values())
@@ -225,7 +243,7 @@ def main():
         total_bytes = linear_bytes + other_bytes
         # correctness of the sparse model vs the masked dense model (prompt logits)
         cache = StaticCache(config=model.config, max_cache_len=a.ctx)
-        lg = prefill(model, cache, ids1)[0, -1].float()
+        lg = prefill(model, cache, ids1, a.ctx)[0, -1].float()
         del cache
         if ref_logits is None: ref_logits = lg
         maxabs = (lg - ref_logits).abs().max().item()
@@ -238,12 +256,12 @@ def main():
                 print(f"N={N}: unsupported by {cfg['kernel']}", flush=True); continue
             ids = ids1.expand(N, -1).contiguous()
             cache = StaticCache(config=model.config, max_cache_len=a.ctx)
-            first = prefill(model, cache, ids)[:, -1].float().argmax(-1, keepdim=True)
-            ms_e, toks_e, lg_e = decode_eager(model, cache, first, a.prompt, a.steps)
+            first = prefill(model, cache, ids, a.ctx)[:, -1].float().argmax(-1, keepdim=True)
+            ms_e, toks_e, lg_e = decode_eager(model, cache, first, a.prompt, a.steps, a.ctx)
             del cache; torch.cuda.empty_cache()
             cache = StaticCache(config=model.config, max_cache_len=a.ctx)
-            first = prefill(model, cache, ids)[:, -1].float().argmax(-1, keepdim=True)
-            ms_g, toks_g, lg_g, g = decode_graph(model, cache, first, a.prompt, a.steps)
+            first = prefill(model, cache, ids, a.ctx)[:, -1].float().argmax(-1, keepdim=True)
+            ms_g, toks_g, lg_g, g = decode_graph(model, cache, first, a.prompt, a.steps, a.ctx)
             if a.profile:
                 by = profile_graph(g)
                 brow = dict(model=a.tag, config=cfg["name"], N=N, ms_per_token_graph=round(ms_g, 3),
