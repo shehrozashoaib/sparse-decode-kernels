@@ -47,3 +47,6 @@ results/*.png
 
 # --- runtime lock file of gpu_run.sh ---
 .gpu.lock
+# end-to-end decode
+e2e/libsparse.so
+e2e/logs/

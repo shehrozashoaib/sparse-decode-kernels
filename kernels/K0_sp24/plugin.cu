@@ -71,7 +71,8 @@ __global__ void __launch_bounds__(THREADS) k0_sp24(const uint8_t* __restrict__ W
 }
 
 struct K0 : Kernel {
-    int M = 0, K = 0;
+    int M = 0, K = 0;  // of the last pack(); launch() reads the shape from the Packed's State
+    struct State { int M, K; };
     const char* name() const override { return "k0_sp24"; }
     bool zero_y() const override { return true; }
     bool supports(int N) const override { return N <= 32; }
@@ -120,9 +121,13 @@ struct K0 : Kernel {
         Packed p;
         p.bytes = buf.size();
         dev_upload(buf, p);
+        p.state = new State{M, K};
         return p;
     }
+    void release(Packed& p) override { delete (State*)p.state; p.state = nullptr; }
     void launch(const Packed& p, const half* X, int N, void* Y, cudaStream_t s) override {
+        const State* st = (const State*)p.state;
+        const int M = st->M, K = st->K;
         const Plan pl = make_plan(M, K);
         const dim3 grid(M / M_TILE, pl.splits);
         const uint8_t* W = (const uint8_t*)p.dev[0];

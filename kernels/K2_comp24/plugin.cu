@@ -328,8 +328,8 @@ static bool le2of4_ok(const uint8_t* mask, int M, int K) {
 // smaller smem footprint keeps more blocks per SM (measured: 80% 27.4 vs 28.2 us, 70% equal, NOTES.md).
 template <int DEC, bool F16ACC>
 struct K2 : Kernel {
-    int M = 0, K = 0;
-    struct State { int vmax = 0; bool kt4 = false; };
+    int M = 0, K = 0;  // of the last pack(); launch() reads the shape from the Packed's State (several matrices may be live)
+    struct State { int vmax = 0; bool kt4 = false; int M = 0, K = 0; };
     const char* name() const override { return F16ACC ? "k2_comp24_f16acc" : DEC ? "k2_comp24" : "k2_comp24_popc"; }
     bool zero_y() const override { return true; }
     bool supports(int N) const override { return N <= 32; }
@@ -340,6 +340,7 @@ struct K2 : Kernel {
         M = M_; K = K_;
         Packed p;
         State* st = new State;
+        st->M = M; st->K = K;
         size_t nnz = 0;
         for (size_t i = 0; i < (size_t)M * K; ++i) nnz += mask[i] != 0;
         st->kt4 = (K % 128 == 0) && nnz * 8 <= (size_t)M * K;
@@ -349,8 +350,8 @@ struct K2 : Kernel {
     }
     void launch(const Packed& p, const half* X, int N, void* Y, cudaStream_t s) override {
         const State* st = (const State*)p.state;
-        if (st->kt4) run_n<4, DEC, F16ACC>(p, 0, st->vmax, X, N, (float*)Y, s, M, K);
-        else run_n<2, DEC, F16ACC>(p, 0, st->vmax, X, N, (float*)Y, s, M, K);
+        if (st->kt4) run_n<4, DEC, F16ACC>(p, 0, st->vmax, X, N, (float*)Y, s, st->M, st->K);
+        else run_n<2, DEC, F16ACC>(p, 0, st->vmax, X, N, (float*)Y, s, st->M, st->K);
     }
     void release(Packed& p) override { delete (State*)p.state; p.state = nullptr; }
 };
@@ -574,7 +575,8 @@ static size_t pack_w4(const half* W, const uint8_t* mask, int M, int K, Packed& 
 }
 
 struct K2W4 : Kernel {
-    int M = 0, K = 0, vmax = 0;
+    int M = 0, K = 0, vmax = 0;  // of the last pack(); run() reads them from the Packed's State
+    struct State { int M, K, vmax; };
     std::vector<uint16_t> weff;  // dequantised weights of the current matrix (first pack)
     const char* name() const override { return "k2_comp24_w4"; }
     bool zero_y() const override { return true; }
@@ -587,8 +589,10 @@ struct K2W4 : Kernel {
         M = M_; K = K_;
         Packed p;
         p.bytes = pack_w4(W, mask, M, K, p, vmax, first ? &weff : nullptr);
+        p.state = new State{M, K, vmax};
         return p;
     }
+    void release(Packed& p) override { delete (State*)p.state; p.state = nullptr; }
     bool effective_weights(const Packed&, int M_, int K_, half* W_eff) const override {
         if ((size_t)M_ * K_ != weff.size()) return false;
         memcpy(W_eff, weff.data(), weff.size() * 2);
@@ -597,6 +601,8 @@ struct K2W4 : Kernel {
     template <int NFRAG>
     void run(const Packed& p, const half* X, int N, float* Y, cudaStream_t s) {
         constexpr int STAGES = 2;
+        const State* st = (const State*)p.state;
+        const int M = st->M, K = st->K, vmax = st->vmax;
         Plan pl = make_plan(M, K / 2);
         if (pl.ktps > MAX_KTPS) { pl.ktps = MAX_KTPS; pl.splits = (K / 128 + MAX_KTPS - 1) / MAX_KTPS; }
         const int vstride = vmax * 16 + 16;
@@ -615,7 +621,8 @@ REGISTER_KERNEL(K2W4)
 // Fixed-width variants for NOTES.md comparisons.
 template <int KT, int DEC>
 struct K2fixed : Kernel {
-    int M = 0, K = 0, vmax = 0;
+    int M = 0, K = 0, vmax = 0;  // of the last pack(); launch() reads them from the Packed's State
+    struct State { int M, K, vmax; };
     const char* name() const override { return KT == 4 ? (DEC ? "k2_comp24_k128" : "k2_comp24_k128_popc") : (DEC ? "k2_comp24_k64" : "k2_comp24_k64_popc"); }
     bool zero_y() const override { return true; }
     bool supports(int N) const override { return N <= 32; }
@@ -626,11 +633,14 @@ struct K2fixed : Kernel {
         M = M_; K = K_;
         Packed p;
         p.bytes = pack_fmt<KT>(W, mask, M, K, p, vmax);
+        p.state = new State{M, K, vmax};
         return p;
     }
     void launch(const Packed& p, const half* X, int N, void* Y, cudaStream_t s) override {
-        run_n<KT, DEC, false>(p, 0, vmax, X, N, (float*)Y, s, M, K);
+        const State* st = (const State*)p.state;
+        run_n<KT, DEC, false>(p, 0, st->vmax, X, N, (float*)Y, s, st->M, st->K);
     }
+    void release(Packed& p) override { delete (State*)p.state; p.state = nullptr; }
 };
 using K2auto = K2<1, false>;
 using K2autopopc = K2<0, false>;

@@ -344,11 +344,14 @@ static void encode(const half* W, const uint8_t* mask, int M, int K, Encoded& e)
     e.mean_trip = sum_trip / npasses;
 }
 
-struct State {  // per-replica device pointers
+struct State {  // per-replica device pointers and per-N launch choices (several matrices may be live at once)
     K1Args args;
     int Mp;
     Packed* owner = nullptr;          // to append the per-N boundary tables to p.dev
     const int* bounds_for[6] = {};    // per padded N
+    std::vector<uint32_t> tile_off_host;  // host copy of the tile offsets: the slice boundaries are cut from it in prepare()
+    int depth_for[6] = {2, 2, 2, 2, 2, 2};  // chosen ring depth per padded N (index log2 N), set in prepare()
+    int split_for[6] = {0, 0, 0, 0, 0, 0};  // chosen split-K slice count per padded N, set in prepare()
 };
 
 static std::mutex g_mutex;
@@ -388,6 +391,7 @@ struct K1RowGather : Kernel {
         Packed p;
         State* st = new State();
         st->Mp = g_cache.Mp;
+        st->tile_off_host = g_cache.tile_off;
         st->args.chunks = dev_upload(g_cache.chunks, p);
         st->args.tile_off = dev_upload(g_cache.tile_off, p);
         st->args.M = M; st->args.K = K; st->args.S = 0; st->args.T = g_cache.T; st->args.stage = g_cache.stage;
@@ -399,8 +403,7 @@ struct K1RowGather : Kernel {
 
     static int pad_n(int N) { int n = 1; while (n < N) n <<= 1; return n; }
     static int log2i(int n) { int l = 0; while ((1 << l) < n) ++l; return l; }
-    int depth_for[6] = {2, 2, 2, 2, 2, 2};  // chosen ring depth per padded N (index log2 N), set in prepare()
-    int split_for[6] = {0, 0, 0, 0, 0, 0};  // chosen split-K slice count per padded N, set in prepare()
+    // depth_for / split_for live in State (per packed matrix), see prepare_n().
     // Slice boundaries for S slices per row group. N >= 16 (long slices, one wave): cut each group's chunk
     // stream at equal BYTES so that column-structured real masks do not leave one slice with 20-30% more work
     // than the others. N <= 8 (1-2 tiles per slice): uniform tile boundaries (a byte quota would give 0 or 2
@@ -452,16 +455,17 @@ struct K1RowGather : Kernel {
         if (xm == XMODE_F32) { if constexpr (N <= 8) d = warps == 4 ? pick_depth<N, 4, XMODE_F32>(st) : pick_depth<N, 2, XMODE_F32>(st); else d = 2; }
         else if (xm == XMODE_SMEM) d = warps == 4 ? pick_depth<N, 4, XMODE_SMEM>(st) : pick_depth<N, 2, XMODE_SMEM>(st);
         else d = warps == 4 ? pick_depth<N, 4, XMODE_H2>(st) : pick_depth<N, 2, XMODE_H2>(st);
-        depth_for[log2i(N)] = d;
-        split_for[log2i(N)] = choose_split(N, st->Mp, st->args.T, st->args.stage, warps);
+        st->depth_for[log2i(N)] = d;
+        st->split_for[log2i(N)] = choose_split(N, st->Mp, st->args.T, st->args.stage, warps);
         {   // slice boundary table for this N (device copy owned by the Packed, freed by the harness)
-            std::lock_guard<std::mutex> lk(g_mutex);
-            std::vector<int> b = make_bounds(g_cache, split_for[log2i(N)], N >= 16);
+            Encoded e;  // only Mp, T and tile_off are read by make_bounds
+            e.Mp = st->Mp; e.T = st->args.T; e.tile_off = st->tile_off_host;
+            std::vector<int> b = make_bounds(e, st->split_for[log2i(N)], N >= 16);
             st->bounds_for[log2i(N)] = dev_upload(b, *st->owner);
         }
         if (env_int("K1_STATS", 0))
             fprintf(stderr, "[%s] N=%d: split %d (%.1f tiles/task), ring depth %d, x mode %d (0 fp16x2 shfl, 1 fp32 shfl, 2 smem)\n",
-                    nm, N, split_for[log2i(N)], (double)st->args.T / split_for[log2i(N)], d, xm);
+                    nm, N, st->split_for[log2i(N)], (double)st->args.T / st->split_for[log2i(N)], d, xm);
     }
     void prepare(Packed& p, int N) override {
         State* st = static_cast<State*>(p.state);
@@ -480,7 +484,7 @@ struct K1RowGather : Kernel {
     void launch_t(const State* st, const half* X, float* Y, cudaStream_t s) const {
         K1Args a = st->args;
         a.X = X; a.Y = Y;
-        a.S = split_for[log2i(N)];
+        a.S = st->split_for[log2i(N)];
         a.bounds = st->bounds_for[log2i(N)];
         const size_t smem = smem_bytes<N, WARPS, D, XMODE>(a.stage);
         auto kern = k1_rowgather_kernel<N, WARPS, D, XMODE>;
@@ -501,7 +505,7 @@ struct K1RowGather : Kernel {
     }
     template <int N>
     void launch_n(const State* st, const half* X, float* Y, cudaStream_t s) const {
-        const int warps = env_int("K1_WARPS", 2), depth = depth_for[log2i(N)];
+        const int warps = env_int("K1_WARPS", 2), depth = st->depth_for[log2i(N)];
         if (warps == 4) {
             if (depth == 2) launch_x<N, 4, 2>(st, X, Y, s);
             else if (depth == 4) launch_x<N, 4, 4>(st, X, Y, s);

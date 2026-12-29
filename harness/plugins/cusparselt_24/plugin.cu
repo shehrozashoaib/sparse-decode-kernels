@@ -7,6 +7,7 @@
 #include <cusparseLt.h>
 
 #include <map>
+#include <tuple>
 
 #include "../../plugin.h"
 
@@ -29,11 +30,12 @@ struct CusparseLt24 : Kernel {
         bool has_plan = false;
         void* ws = nullptr;
         size_t ws_bytes = 0;
+        int M = 0, K = 0;  // this matrix's shape (several matrices may be live at once)
     };
     cusparseLtHandle_t h;
     bool init = false;
-    int M = 0, K = 0;
-    std::map<int, int> best_alg;  // N -> algorithm id found by the search on the first replica
+    int M = 0, K = 0;  // of the last pack(); prepare() reads the shape from the Packed's State
+    std::map<std::tuple<int, int, int>, int> best_alg;  // (M, K, N) -> algorithm id found by the search on the first replica
 
     const char* name() const override { return "cusparselt_24"; }
     bool y_half() const override { return true; }
@@ -50,6 +52,7 @@ struct CusparseLt24 : Kernel {
         M = M_; K = K_;
         if (!init) { LT_CHECK(cusparseLtInit(&h)); init = true; }
         State* st = new State;
+        st->M = M; st->K = K;
         LT_CHECK(cusparseLtStructuredDescriptorInit(&h, &st->matB, M, K, K, 16, CUDA_R_16F, CUSPARSE_ORDER_ROW,
                                                     CUSPARSELT_SPARSITY_50_PERCENT));
         size_t csize = 0, cbuf = 0;
@@ -70,6 +73,7 @@ struct CusparseLt24 : Kernel {
     }
     void prepare(Packed& p, int N) override {
         State* st = (State*)p.state;
+        const int M = st->M, K = st->K;
         const int Np = pad8(N);
         if (st->has_plan) {
             LT_CHECK(cusparseLtMatmulPlanDestroy(&st->plan));
@@ -82,8 +86,8 @@ struct CusparseLt24 : Kernel {
                                                 &st->matA, &st->matB, &st->matC, &st->matC, CUSPARSE_COMPUTE_32F));
         LT_CHECK(cusparseLtMatmulAlgSelectionInit(&h, &st->alg, &st->mm, CUSPARSELT_MATMUL_ALG_DEFAULT));
         const float one = 1.f, zero = 0.f;
-        if (best_alg.count(N)) {
-            LT_CHECK(cusparseLtMatmulAlgSetAttribute(&h, &st->alg, CUSPARSELT_MATMUL_ALG_CONFIG_ID, &best_alg[N], sizeof(int)));
+        if (best_alg.count(std::make_tuple(M, K, N))) {
+            LT_CHECK(cusparseLtMatmulAlgSetAttribute(&h, &st->alg, CUSPARSELT_MATMUL_ALG_CONFIG_ID, &best_alg[std::make_tuple(M, K, N)], sizeof(int)));
             LT_CHECK(cusparseLtMatmulPlanInit(&h, &st->plan, &st->mm, &st->alg));
             st->has_plan = true;
             size_t need = 0;
@@ -111,7 +115,7 @@ struct CusparseLt24 : Kernel {
         cusparseLtMatmulAlgGetAttribute(&h, &st->alg, CUSPARSELT_MATMUL_SPLIT_K, &splitk, sizeof(int));
         LT_CHECK(cusparseLtMatmulGetWorkspace(&h, &st->plan, &need));
         if (need > st->ws_bytes) { if (st->ws) CUDA_CHECK(cudaFree(st->ws)); CUDA_CHECK(cudaMalloc(&st->ws, need + 16)); st->ws_bytes = need; }
-        best_alg[N] = id;
+        best_alg[std::make_tuple(M, K, N)] = id;
         fprintf(stderr, "[cusparselt_24] N=%d (padded %d): search picked alg %d, split-K %d, workspace %zu B\n", N, Np, id, splitk, need);
     }
     void launch(const Packed& p, const half* X, int N, void* Y, cudaStream_t s) override {
