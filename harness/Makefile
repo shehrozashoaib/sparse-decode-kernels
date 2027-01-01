@@ -8,7 +8,7 @@ export NVCC_PREPEND_FLAGS :=   # conda sets -ccbin to its own g++ here; we pick 
 HOSTCC     ?= -ccbin /usr/bin/g++ -Xcompiler -B/usr/bin # system g++ and ld: conda's toolchain links an old libm that cuSPARSELt rejects
 ARCH       ?= sm_89
 CUDA_LIB   ?= $(HOME)/anaconda3/targets/x86_64-linux/lib
-FLASH_LLM  ?= $(abspath ../../flash_llm)
+FLASH_LLM  ?= $(abspath ../flash_llm)
 CUSPARSELT ?= $(HOME)/anaconda3/envs/py312/lib/python3.12/site-packages/nvidia/cusparselt
 
 CFLAGS_H  := $(HOSTCC) -O3 -std=c++17 -arch=$(ARCH) -lineinfo -I$(abspath .) -I$(FLASH_LLM)

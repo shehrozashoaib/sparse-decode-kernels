@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Our Flash-LLM re-implementation (/home/shehroz/sparse_llm/flash_llm/flash_bench) on the reference shapes.
+# Our Flash-LLM re-implementation (flash_llm/ at the repo root; build with make there) on the reference shapes.
 # One lock hold per (shape, sparsity). Logs in ../results/ours_logs/, rows in ../results/ours.csv.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(cd "$HERE/../.." && pwd)
-FB=/home/shehroz/sparse_llm/flash_llm
+FB=${FB:-$(dirname "$0")/../../flash_llm}
 OUT=${1:-$HERE/../results/ours.csv}
 : > "$OUT"
 mkdir -p "$HERE/../results/ours_logs"

@@ -1,4 +1,4 @@
-# Our Flash-LLM re-implementation (`/home/shehroz/sparse_llm/flash_llm/flash_bench`) — notes
+# Our Flash-LLM re-implementation (`flash_llm/flash_bench`, source in `flash_llm/` at the repo root) — notes
 
 `run.sh` runs `./flash_bench --synthetic M K 0.<sp>` for the reference grid (BLOCKS_PER_SM=4, its default) and
 `parse_flash_bench.py` turns the printed table into CSV rows (source `ours`): `flashllm_reimpl` (our Tiled-CSL kernel),
