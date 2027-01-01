@@ -73,6 +73,11 @@ class Packed:
         return bool(_lib.sp_supports_n(self.h, N))
 
     def prepare(self, N):
+        # cusparselt_24 holds one plan per matrix, for the last N prepared: going back to an earlier N (the 32-row
+        # prefill after an N = 1 decode) must rebuild it, or the library computes only the smaller plan's rows.
+        # N is constant inside a timed decode, so this never runs there. The other plugins keep every N they prepared.
+        if self.kernel == "cusparselt_24" and N not in self._prepared:
+            self._prepared.clear()
         if N not in self._prepared:
             _lib.sp_prepare(self.h, N)
             self._prepared.add(N)

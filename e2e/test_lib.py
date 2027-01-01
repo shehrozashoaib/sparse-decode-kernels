@@ -6,6 +6,7 @@ import sparse_lib as sl
 torch.manual_seed(0)
 print("plugins:", sl.kernels())
 M, K = 4096, 11008
+# w4 is compared with the unquantised weights, so its limit allows the int4 rounding (9 to 11% of the largest output on random data)
 W = torch.randn(M, K, dtype=torch.float16)
 score = torch.rand(M, K)
 cases = [("k2_comp24", le2of4_rows_mask(score, 0.7)), ("k2_comp24_w4", le2of4_rows_mask(score, 0.7)),
@@ -30,7 +31,19 @@ for name, mask in cases:
             yg = lin(X[:N])
         g.replay(); torch.cuda.synchronize()
         errg = (yg.float() - ref[:N]).abs().max().item() / ref[:N].abs().max().item()
-        print(f"{name:16s} N={N:2d} bits/w={8*lin.p.bytes/(M*K):5.2f} max_rel_err={err:.2e} graph={errg:.2e} {'PASS' if max(err,errg) < (3e-2 if 'w4' in name else 1e-2) else 'FAIL'}")
+        print(f"{name:16s} N={N:2d} bits/w={8*lin.p.bytes/(M*K):5.2f} max_rel_err={err:.2e} graph={errg:.2e} {'PASS' if max(err,errg) < (0.15 if 'w4' in name else 1e-2) else 'FAIL'}")
+    lin.p.release()
+
+# N going back to an earlier value: prefill (32 rows), decode at N, prefill again
+print("--- N switching")
+Xs = torch.randn(32, 4096, dtype=torch.float16, device="cuda"); mks = n_m_mask(torch.rand(4096, 4096)); Ws = torch.randn(4096, 4096, dtype=torch.float16) * mks.half()
+refs = Xs.float() @ Ws.cuda().float().T
+for name in ("k2_comp24", "k1_rowgather", "k0_sp24", "cusparselt_24"):
+    lin = sl.SparseLinear(name, Ws, mks); ok = True
+    for N in (32, 1, 32, 8, 32, 1):
+        sl._ybuf(4096, lin.p.y_half).zero_()
+        ok &= ((lin(Xs[:N]).float() - refs[:N]).abs().max() / refs.abs().max()).item() < 1e-2
+    print(f"{name:16s} N = 32,1,32,8,32,1: {'PASS' if ok else 'FAIL'}")
     lin.p.release()
 
 # several matrices of different shapes live at once, launched alternately (the end-to-end use)

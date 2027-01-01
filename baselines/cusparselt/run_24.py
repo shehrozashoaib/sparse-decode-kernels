@@ -7,10 +7,22 @@ N in {8, 16, 32} only; cuBLAS is recorded at N in {1, 2, 4, 8, 16, 32}.
     python run_24.py --out ../results/cusparselt.csv [--shapes 4096x4096,11008x4096,...] [--iters 50]
 """
 import argparse
+import ctypes
 import os
 import statistics
 import subprocess
+import sys
 import time
+
+# torch ships its own cuSPARSELt (0.7.1 in torch 2.10+cu128). To time another version, name its library in $CUSPARSELT_LIB or in lib_path.txt
+# next to this file; it is preloaded (same soname, so it wins) and the version actually bound is written into every row's notes.
+_cfg = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib_path.txt")
+LT_LIB = os.environ.get("CUSPARSELT_LIB") or (open(_cfg).read().strip() if os.path.exists(_cfg) else "")
+if LT_LIB and os.environ.get("LD_PRELOAD") != LT_LIB:
+    if not os.path.exists(LT_LIB):
+        sys.exit(f"cuSPARSELt library not found: {LT_LIB}")
+    os.environ["LD_PRELOAD"] = LT_LIB
+    os.execv(sys.executable, [sys.executable, "-I"] + sys.argv)
 
 import torch
 from torch.sparse import SparseSemiStructuredTensor, to_sparse_semi_structured
@@ -28,6 +40,27 @@ ap.add_argument("--N", default="1,2,4,8,16,32")
 args = ap.parse_args()
 import numpy as np
 dev = "cuda"
+
+
+def lt_version():
+    torch.cuda.init()
+    g, h = ctypes.CDLL(None), ctypes.c_void_p()
+    try:
+        g.cusparseLtInit
+    except AttributeError:  # not preloaded: torch's own copy is only visible inside torch
+        return "torch-bundled"
+    v = []
+    assert g.cusparseLtInit(ctypes.byref(h)) == 0
+    for part in (0, 1, 2):  # CUSPARSELT_VERSION_MAJOR / MINOR / PATCH components
+        x = ctypes.c_int()
+        assert g.cusparseLtGetProperty(part, ctypes.byref(x)) == 0
+        v.append(str(x.value))
+    g.cusparseLtDestroy(ctypes.byref(h))
+    return ".".join(v)
+
+
+LT_VERSION = lt_version()
+print("cuSPARSELt", LT_VERSION)
 HEADER = ("kernel,source,M,K,N,sparsity,us_median,us_p10,us_p90,format_bits_per_weight,effective_GBps,"
           "dense_equiv_GBps,sm_clock_MHz,notes" + (",model,layer,method" if args.tag else "") + "\n")
 EXTRA = ("," + args.tag) if args.tag else ""
@@ -127,4 +160,4 @@ for shape in shapes:
                                        ("cutlass_24", lambda: Ws_ct @ xt, ct_bytes, "torch CUTLASS backend")):
             err = (fn().float() - y_ref).abs().max().item() / y_ref.abs().max().item()
             t = timed(fn, args.iters)
-            row(name, "official", M, K, N, 50, t, nbytes, f"{note};max_rel_err={err:.1e}".replace(",", ";"))
+            row(name, "official", M, K, N, 50, t, nbytes, f"{note};lt={LT_VERSION};max_rel_err={err:.1e}".replace(",", ";"))

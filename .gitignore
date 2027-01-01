@@ -51,3 +51,13 @@ results/*.png
 e2e/libsparse.so
 e2e/logs/
 paper/build.log
+
+# --- cluster runs: job logs, copied CUDA libraries, resume lists, local library path ---
+slurm/logs/
+cudalib/
+results/*/*.done
+results/*/synthetic_parts/
+baselines/cusparselt/lib_path.txt
+harness/bench_lt071
+microbench/build_*/
+paper/gpu_*.tex

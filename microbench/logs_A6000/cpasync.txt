@@ -1,0 +1,12 @@
+cpasync.cu: 16 B cp.async.cg per thread, D outstanding, 1 block/SM, 84 SMs, slice 3.57 MB per SM (300 MB total, rotating)
+D=1 pipe  |  4w:  3.40 B/cyc/SM   497 GB/s (1.74 GHz,   2.0 KB in flight) |  8w:  4.68 B/cyc/SM   691 GB/s (1.76 GHz,   4.0 KB in flight) | 12w:  4.74 B/cyc/SM   705 GB/s (1.77 GHz,   6.0 KB in flight)
+D=2 pipe  |  4w:  4.68 B/cyc/SM   692 GB/s (1.76 GHz,   4.0 KB in flight) |  8w:  4.73 B/cyc/SM   710 GB/s (1.79 GHz,   8.0 KB in flight) | 12w:  4.73 B/cyc/SM   710 GB/s (1.79 GHz,  12.0 KB in flight)
+D=3 pipe  |  4w:  4.74 B/cyc/SM   708 GB/s (1.78 GHz,   6.0 KB in flight) |  8w:  4.73 B/cyc/SM   710 GB/s (1.79 GHz,  12.0 KB in flight) | 12w:  4.74 B/cyc/SM   711 GB/s (1.79 GHz,  18.0 KB in flight)
+D=4 pipe  |  4w:  4.74 B/cyc/SM   710 GB/s (1.78 GHz,   8.0 KB in flight) |  8w:  4.74 B/cyc/SM   709 GB/s (1.78 GHz,  16.0 KB in flight) | 12w:  4.73 B/cyc/SM   711 GB/s (1.79 GHz,  24.0 KB in flight)
+D=6 pipe  |  4w:  4.73 B/cyc/SM   710 GB/s (1.79 GHz,  12.0 KB in flight) |  8w:  4.74 B/cyc/SM   711 GB/s (1.79 GHz,  24.0 KB in flight) | 12w:  4.73 B/cyc/SM   710 GB/s (1.79 GHz,  36.0 KB in flight)
+D=8 pipe  |  4w:  4.74 B/cyc/SM   710 GB/s (1.78 GHz,  16.0 KB in flight) |  8w:  4.73 B/cyc/SM   710 GB/s (1.79 GHz,  32.0 KB in flight) | 12w:  4.72 B/cyc/SM   709 GB/s (1.79 GHz,  48.0 KB in flight)
+D=1 batch |  4w:  3.37 B/cyc/SM   493 GB/s (1.74 GHz,   2.0 KB in flight) |  8w:  4.68 B/cyc/SM   691 GB/s (1.76 GHz,   4.0 KB in flight) | 12w:  4.74 B/cyc/SM   707 GB/s (1.78 GHz,   6.0 KB in flight)
+D=2 batch |  4w:  4.62 B/cyc/SM   679 GB/s (1.75 GHz,   4.0 KB in flight) |  8w:  4.74 B/cyc/SM   710 GB/s (1.78 GHz,   8.0 KB in flight) | 12w:  4.75 B/cyc/SM   711 GB/s (1.78 GHz,  12.0 KB in flight)
+D=4 batch |  4w:  4.74 B/cyc/SM   709 GB/s (1.78 GHz,   8.0 KB in flight) |  8w:  4.74 B/cyc/SM   710 GB/s (1.78 GHz,  16.0 KB in flight) | 12w:  4.75 B/cyc/SM   710 GB/s (1.78 GHz,  24.0 KB in flight)
+D=8 batch |  4w:  4.74 B/cyc/SM   708 GB/s (1.78 GHz,  16.0 KB in flight) |  8w:  4.74 B/cyc/SM   711 GB/s (1.79 GHz,  32.0 KB in flight) | 12w:  4.74 B/cyc/SM   711 GB/s (1.79 GHz,  48.0 KB in flight)
+SM clock during run (samples>300 MHz): n=9 min=1800 mean=1800 max=1800 MHz

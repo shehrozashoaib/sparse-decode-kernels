@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 W = os.path.join(ROOT, "weights")
 GPU = os.path.join(ROOT, "gpu_run.sh")
-PY = "/home/shehroz/anaconda3/envs/py312/bin/python"
+PY = sys.executable if __import__("importlib.util").util.find_spec("torch") else "/home/shehroz/anaconda3/envs/py312/bin/python"
 ap = argparse.ArgumentParser()
 ap.add_argument("--models", default="opt-6.7b,llama2-7b-nm50")
 ap.add_argument("--iters", type=int, default=30)
@@ -21,8 +21,9 @@ ap.add_argument("--out", default=os.path.join(HERE, "results", "baselines_real.c
 ap.add_argument("--sparsities", default=None, help="comma list (e.g. 0.55,0.65,0.75); when given, ONLY models x --methods x these are run")
 ap.add_argument("--methods", default="wanda", help="mask methods for --sparsities mode")
 ap.add_argument("--manifest", default=os.path.join(W, "manifest_all.json"), help="harness-format manifest (e.g. weights/manifest_iso.json)")
+ap.add_argument("--only", default=None, help="run only this driver (flashllm, spinfer, sputnik, cusparse, cusparselt)")
 args = ap.parse_args()
-DONE = os.path.join(HERE, "results", "real_done.txt")
+DONE = os.path.join(HERE, "results", "real_done.txt") if args.out == ap.get_default("out") else args.out + ".done"  # another --out (another GPU) has its own list
 done = set(open(DONE).read().split()) if os.path.exists(DONE) else set()
 
 # which (model, method, sparsity) to run
@@ -72,6 +73,8 @@ for e in json.load(open(args.manifest)):
         jobs.append((f"cusparse|{tag}|{sp}", [os.path.join(HERE, "cusparse", "bench_cusparse")] + common + ["1,2,4,8,16,32"] + tail,
                      {"CUSPARSE_ALGS": "cusparse_csr_alg3,cusparse_csr_spmv"}))
 
+if args.only:
+    jobs = [j for j in jobs if j[0].split("|")[0] == args.only]
 print(f"{len(jobs)} invocations, {len(done)} already done", flush=True)
 for i, (key, cmd, env) in enumerate(jobs):
     if key in done:

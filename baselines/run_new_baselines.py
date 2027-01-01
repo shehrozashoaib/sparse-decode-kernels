@@ -27,12 +27,13 @@ ap.add_argument("--manifest", default=None, help="mask manifest (default weights
 ap.add_argument("--methods", default="wanda", help="with --sparsities: mask methods to run")
 ap.add_argument("--sparsities", default=None, help="comma list (e.g. 0.55,0.65,0.75); when given, ONLY --models x --methods x these are run")
 ap.add_argument("--dasp-raw", action="store_true", help="save DASP's raw stdout for one synthetic case (diagnostics)")
+ap.add_argument("--out", default=None, help="CSV for --real rows (default results/baselines_real.csv); gets its own .done list")
 args = ap.parse_args()
 what = args.what.split(",")
-DONE = os.path.join(HERE, "results", "newbase_done.txt")
+DONE = args.out + ".new.done" if args.out else os.path.join(HERE, "results", "newbase_done.txt")
 done = set(open(DONE).read().split()) if os.path.exists(DONE) else set()
 out_syn = os.path.join(HERE, "results", "newbase.csv")
-out_real = os.path.join(HERE, "results", "baselines_real.csv")
+out_real = args.out or os.path.join(HERE, "results", "baselines_real.csv")
 
 jobs = []
 def add(key, cmd):
