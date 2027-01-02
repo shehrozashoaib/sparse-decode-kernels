@@ -31,7 +31,7 @@ TAB = os.path.join(RES, "tables")
 FIG = os.path.join(RES, "fig")
 os.makedirs(TAB, exist_ok=True)
 os.makedirs(FIG, exist_ok=True)
-BW_ROOFLINE = 957e9          # read-only streaming bandwidth, PLAN.md
+BW_ROOFLINE = float(os.environ.get("BW_GBPS", 957)) * 1e9          # read-only streaming bandwidth (957: RTX 4090, PLAN.md); results/per_gpu.py sets it per GPU
 MODELS_MAIN = ["opt-6.7b", "llama2-7b-nm50"]
 N_MAIN = [1, 8, 32]
 N_ALL = [1, 2, 4, 8, 16, 32]
@@ -207,7 +207,7 @@ if B is not None:
     cbrows = B[B["kernel"] == "cublas_dense_fp16"].drop(columns=["method", "sp"]).merge(masks, on=["model_tag", "layer_base"])
     B = pd.concat([B[B["kernel"] != "cublas_dense_fp16"], cbrows], ignore_index=True)
     # SpInfer crashes: the case is absent from the CSV (the process dies). Infer from the cuBLAS rows of the same driver run.
-    keys = B[(B["kernel"] == "cublas_dense_fp16") & (B["method"] != "wanda_2of4")][["model_tag", "layer_base", "method", "sp", "M", "K", "shape"]].drop_duplicates()
+    keys = B[(B["kernel"] == "cublas_dense_fp16") & ~B["method"].str.endswith("2of4")][["model_tag", "layer_base", "method", "sp", "M", "K", "shape"]].drop_duplicates()
     have = set(map(tuple, B[B["kernel"] == "spinfer"][["model_tag", "layer_base", "method", "sp", "N"]].values))
     crash_rows = []
     for _, r in keys.iterrows():

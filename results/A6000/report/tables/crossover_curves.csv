@@ -1,0 +1,121 @@
+sparsity,N,kernel,us_median,K1_us_median
+50,1,bitmap (harness),48.969,35.057
+50,2,bitmap (harness),49.205,37.045
+50,4,bitmap (harness),49.272,42.451
+50,8,bitmap (harness),49.333,51.26
+50,16,bitmap (harness),51.923,120.169
+50,32,bitmap (harness),54.814,158.72
+50,1,K2 (le2of4 masks),30.775,35.057
+50,2,K2 (le2of4 masks),30.901,37.045
+50,4,K2 (le2of4 masks),31.081,42.451
+50,8,K2 (le2of4 masks),31.262,51.26
+50,16,K2 (le2of4 masks),32.041,120.169
+50,32,K2 (le2of4 masks),33.732,158.72
+50,1,SpInfer official,,35.057
+50,2,SpInfer official,,37.045
+50,4,SpInfer official,,42.451
+50,8,SpInfer official,38.815,51.26
+50,16,SpInfer official,39.94,120.169
+50,32,SpInfer official,44.03,158.72
+50,1,Flash-LLM official,,35.057
+50,2,Flash-LLM official,,37.045
+50,4,Flash-LLM official,,42.451
+50,8,Flash-LLM official,55.81,51.26
+50,16,Flash-LLM official,57.34,120.169
+50,32,Flash-LLM official,59.39,158.72
+60,1,bitmap (harness),47.202,31.208
+60,2,bitmap (harness),47.445,32.817
+60,4,bitmap (harness),47.494,38.278
+60,8,bitmap (harness),47.445,45.154
+60,16,bitmap (harness),50.225,95.614
+60,32,bitmap (harness),52.809,123.27
+60,1,K2 (le2of4 masks),25.454,31.208
+60,2,K2 (le2of4 masks),25.649,32.817
+60,4,K2 (le2of4 masks),25.795,38.278
+60,8,K2 (le2of4 masks),25.99,45.154
+60,16,K2 (le2of4 masks),26.77,95.614
+60,32,K2 (le2of4 masks),28.818,123.27
+60,1,SpInfer official,,31.208
+60,2,SpInfer official,,32.817
+60,4,SpInfer official,,38.278
+60,8,SpInfer official,33.805,45.154
+60,16,SpInfer official,35.7,95.614
+60,32,SpInfer official,41.98,123.27
+60,1,Flash-LLM official,,31.208
+60,2,Flash-LLM official,,32.817
+60,4,Flash-LLM official,,38.278
+60,8,Flash-LLM official,50.625,45.154
+60,16,Flash-LLM official,51.230000000000004,95.614
+60,32,Flash-LLM official,54.144999999999996,123.27
+70,1,bitmap (harness),45.726,25.167
+70,2,bitmap (harness),45.928,26.501
+70,4,bitmap (harness),45.957,29.696
+70,8,bitmap (harness),45.883,35.486
+70,16,bitmap (harness),48.64,76.209
+70,32,bitmap (harness),51.003,93.105
+70,1,K2 (le2of4 masks),20.716,25.167
+70,2,K2 (le2of4 masks),20.874,26.501
+70,4,K2 (le2of4 masks),21.031,29.696
+70,8,K2 (le2of4 masks),21.228,35.486
+70,16,K2 (le2of4 masks),22.016,76.209
+70,32,K2 (le2of4 masks),23.946,93.105
+70,1,SpInfer official,,25.167
+70,2,SpInfer official,,26.501
+70,4,SpInfer official,,29.696
+70,8,SpInfer official,31.65,35.486
+70,16,SpInfer official,32.74,76.209
+70,32,SpInfer official,39.94,93.105
+70,1,Flash-LLM official,,25.167
+70,2,Flash-LLM official,,26.501
+70,4,Flash-LLM official,,29.696
+70,8,Flash-LLM official,38.959999999999994,35.486
+70,16,Flash-LLM official,39.97,76.209
+70,32,Flash-LLM official,42.02,93.105
+80,1,bitmap (harness),44.373,18.716
+80,2,bitmap (harness),44.544,19.456
+80,4,bitmap (harness),44.572,22.552
+80,8,bitmap (harness),44.487,26.311
+80,16,bitmap (harness),47.275,52.364
+80,32,bitmap (harness),49.636,71.595
+80,1,K2 (le2of4 masks),16.242,18.716
+80,2,K2 (le2of4 masks),16.384,19.456
+80,4,K2 (le2of4 masks),16.526,22.552
+80,8,K2 (le2of4 masks),16.663,26.311
+80,16,K2 (le2of4 masks),17.493,52.364
+80,32,K2 (le2of4 masks),20.196,71.595
+80,1,SpInfer official,,18.716
+80,2,SpInfer official,,19.456
+80,4,SpInfer official,,22.552
+80,8,SpInfer official,30.545,26.311
+80,16,SpInfer official,31.585,52.364
+80,32,SpInfer official,37.89,71.595
+80,1,Flash-LLM official,,18.716
+80,2,Flash-LLM official,,19.456
+80,4,Flash-LLM official,,22.552
+80,8,Flash-LLM official,29.76,26.311
+80,16,Flash-LLM official,30.78,52.364
+80,32,Flash-LLM official,33.79,71.595
+90,1,bitmap (harness),42.937,14.083
+90,2,bitmap (harness),43.132,14.857
+90,4,bitmap (harness),43.112,16.543
+90,8,bitmap (harness),41.596,19.995
+90,16,bitmap (harness),43.977,34.044
+90,32,bitmap (harness),46.627,54.308
+90,1,K2 (le2of4 masks),12.782,14.083
+90,2,K2 (le2of4 masks),12.888,14.857
+90,4,K2 (le2of4 masks),12.905,16.543
+90,8,K2 (le2of4 masks),12.871,19.995
+90,16,K2 (le2of4 masks),14.513,34.044
+90,32,K2 (le2of4 masks),20.798,54.308
+90,1,SpInfer official,,14.083
+90,2,SpInfer official,,14.857
+90,4,SpInfer official,,16.543
+90,8,SpInfer official,28.67,19.995
+90,16,SpInfer official,29.92,34.044
+90,32,SpInfer official,36.86,54.308
+90,1,Flash-LLM official,,14.083
+90,2,Flash-LLM official,,14.857
+90,4,Flash-LLM official,,16.543
+90,8,Flash-LLM official,23.55,19.995
+90,16,Flash-LLM official,24.58,34.044
+90,32,Flash-LLM official,28.9,54.308

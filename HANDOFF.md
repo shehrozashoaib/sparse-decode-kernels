@@ -1,5 +1,9 @@
 # HANDOFF: how to continue this program without any agent context (updated 2026-11-25 21:15)
 
+**Update 2027-01-02.** The paper now uses the three-GPU cluster data. Open: the PRO 6000 real-mask runs (`slurm/remaining.sh PRO6000`).
+When they finish: copy `results/PRO6000/` and the `PRO6000_E2E_lt080_*` cuSPARSELt rows in, run `results/per_gpu.py`, `results/make_multi_gpu.py`,
+`results/make_paper.py`, rebuild `paper/main.tex`, and update the sentences that say the PRO 6000 is not finished. The rest of this file is older.
+
 State of play: see JOURNAL.md (append-only, newest at bottom) and PLAN.md "Waves". Wave 3 kernels exist and are
 measured; wave 4 (full sweeps) runs unattended through queue/; wave 5 (consolidation + write-up) is next.
 

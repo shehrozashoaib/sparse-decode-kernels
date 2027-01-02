@@ -1,0 +1,469 @@
+model,method,sparsity,N,kernel,us_median_over_layers,speedup_vs_cublas_median,layers,wrong,crashed
+llama2-7b-nm50,wanda,50,1,cuBLAS,36.858,1.0,21,0,0
+llama2-7b-nm50,wanda,50,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm50,wanda,50,1,SpInfer official,,,0,0,0
+llama2-7b-nm50,wanda,50,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm50,wanda,50,1,cuSPARSE CSR ALG3,62.46,0.6633376071259869,21,0,0
+llama2-7b-nm50,wanda,50,1,MACKO-SpMV official,26.62,1.544383346425766,21,0,0
+llama2-7b-nm50,wanda,50,1,Tiled-CSL (harness),37.754,0.9943079122717093,21,0,0
+llama2-7b-nm50,wanda,50,1,bitmap (harness),24.817,1.492831105710814,21,0,0
+llama2-7b-nm50,wanda,50,1,K1 (best),24.152,1.5613722998729351,21,0,0
+llama2-7b-nm50,wanda,50,1,K2 (le2of4),23.17,1.5937743190661477,21,0,0
+llama2-7b-nm50,wanda,50,1,K2-w4 (le2of4),9.726,3.7973627279282987,21,0,0
+llama2-7b-nm50,wanda,50,1,K0 (2:4),22.046,1.66751338111222,21,0,0
+llama2-7b-nm50,wanda,50,1,cuSPARSELt (2:4),29.692,1.2413816343723674,21,0,0
+llama2-7b-nm50,wanda,50,8,cuBLAS,37.878,1.0,21,0,0
+llama2-7b-nm50,wanda,50,8,Flash-LLM official,38.91,1.0264713441274738,2,19,0
+llama2-7b-nm50,wanda,50,8,SpInfer official,26.62,1.6248982912937349,21,0,0
+llama2-7b-nm50,wanda,50,8,Sputnik fp16,52.22,0.7648410570662582,21,0,0
+llama2-7b-nm50,wanda,50,8,cuSPARSE CSR ALG3,84.96,0.47099658783386283,21,0,0
+llama2-7b-nm50,wanda,50,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,50,8,Tiled-CSL (harness),37.786,1.0106087808062674,21,0,0
+llama2-7b-nm50,wanda,50,8,bitmap (harness),24.919,1.5279676440849344,21,0,0
+llama2-7b-nm50,wanda,50,8,K1 (best),32.768,1.4622499129290663,21,0,0
+llama2-7b-nm50,wanda,50,8,K2 (le2of4),23.251,1.6295213109113584,21,0,0
+llama2-7b-nm50,wanda,50,8,K2-w4 (le2of4),9.792,3.869281045751634,21,0,0
+llama2-7b-nm50,wanda,50,8,K0 (2:4),22.106,1.7093096896770108,21,0,0
+llama2-7b-nm50,wanda,50,8,cuSPARSELt (2:4),29.69,1.2762106965928623,21,0,0
+llama2-7b-nm50,wanda,50,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm50,wanda,50,32,Flash-LLM official,41.79,1.0208183776022972,1,20,0
+llama2-7b-nm50,wanda,50,32,SpInfer official,27.65,1.6418149751483087,21,0,0
+llama2-7b-nm50,wanda,50,32,Sputnik fp16,55.17,0.770658900618857,21,0,0
+llama2-7b-nm50,wanda,50,32,cuSPARSE CSR ALG3,307.17,0.1389698093220339,21,0,0
+llama2-7b-nm50,wanda,50,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,50,32,Tiled-CSL (harness),39.117,1.0129947916666668,21,0,0
+llama2-7b-nm50,wanda,50,32,bitmap (harness),26.805,1.4590772693173293,21,0,0
+llama2-7b-nm50,wanda,50,32,K1 (best),92.395,0.6197602234337078,21,0,0
+llama2-7b-nm50,wanda,50,32,K2 (le2of4),24.631,1.5833333333333333,21,0,0
+llama2-7b-nm50,wanda,50,32,K2-w4 (le2of4),12.075,3.2284078652617603,21,0,0
+llama2-7b-nm50,wanda,50,32,K0 (2:4),23.962,1.6271065947392631,21,0,0
+llama2-7b-nm50,wanda,50,32,cuSPARSELt (2:4),29.696,1.3108303857166919,21,0,0
+llama2-7b-nm50,wanda,60,1,cuBLAS,36.858,1.0,21,0,0
+llama2-7b-nm50,wanda,60,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm50,wanda,60,1,SpInfer official,,,0,0,0
+llama2-7b-nm50,wanda,60,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm50,wanda,60,1,cuSPARSE CSR ALG3,52.22,0.7999674479166666,21,0,0
+llama2-7b-nm50,wanda,60,1,MACKO-SpMV official,22.53,1.84537505752416,21,0,0
+llama2-7b-nm50,wanda,60,1,Tiled-CSL (harness),31.061,1.1927621384297522,21,0,0
+llama2-7b-nm50,wanda,60,1,bitmap (harness),22.918,1.6143902545900704,21,0,0
+llama2-7b-nm50,wanda,60,1,K1 (best),20.675,1.847272362615323,21,0,0
+llama2-7b-nm50,wanda,60,1,K2 (le2of4),19.066,1.9367933953830785,21,0,0
+llama2-7b-nm50,wanda,60,1,K2-w4 (le2of4),9.42,3.9363043710591006,21,0,0
+llama2-7b-nm50,wanda,60,1,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,60,1,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,60,8,cuBLAS,37.786,1.0,21,0,0
+llama2-7b-nm50,wanda,60,8,Flash-LLM official,35.84,1.1820065108020124,19,2,0
+llama2-7b-nm50,wanda,60,8,SpInfer official,23.55,1.7727474478473144,21,0,0
+llama2-7b-nm50,wanda,60,8,Sputnik fp16,41.98,0.9514054311576942,21,0,0
+llama2-7b-nm50,wanda,60,8,cuSPARSE CSR ALG3,69.54,0.5748958782134138,21,0,0
+llama2-7b-nm50,wanda,60,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,60,8,Tiled-CSL (harness),31.147,1.2165094491484498,21,0,0
+llama2-7b-nm50,wanda,60,8,bitmap (harness),23.016,1.6491794692737431,21,0,0
+llama2-7b-nm50,wanda,60,8,K1 (best),28.562,1.7258609664748334,21,0,0
+llama2-7b-nm50,wanda,60,8,K2 (le2of4),19.115,1.9818525123256059,21,0,0
+llama2-7b-nm50,wanda,60,8,K2-w4 (le2of4),9.482,4.020601040671127,21,0,0
+llama2-7b-nm50,wanda,60,8,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,60,8,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,60,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm50,wanda,60,32,Flash-LLM official,37.89,1.1649601820250284,19,2,0
+llama2-7b-nm50,wanda,60,32,SpInfer official,24.58,1.785504817762882,21,0,0
+llama2-7b-nm50,wanda,60,32,Sputnik fp16,44.7,0.9492204899777282,21,0,0
+llama2-7b-nm50,wanda,60,32,cuSPARSE CSR ALG3,255.1,0.166484375,21,0,0
+llama2-7b-nm50,wanda,60,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,60,32,Tiled-CSL (harness),32.597,1.1944990176817287,21,0,0
+llama2-7b-nm50,wanda,60,32,bitmap (harness),25.259,1.5438206705018847,21,0,0
+llama2-7b-nm50,wanda,60,32,K1 (best),74.898,0.7452464788732395,21,0,0
+llama2-7b-nm50,wanda,60,32,K2 (le2of4),21.163,1.8472347495846189,21,0,0
+llama2-7b-nm50,wanda,60,32,K2-w4 (le2of4),11.94,3.2666218938885154,21,0,0
+llama2-7b-nm50,wanda,60,32,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,60,32,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,70,1,cuBLAS,36.854,1.0,21,0,0
+llama2-7b-nm50,wanda,70,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm50,wanda,70,1,SpInfer official,,,0,0,0
+llama2-7b-nm50,wanda,70,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm50,wanda,70,1,cuSPARSE CSR ALG3,41.98,0.9812011718749999,21,0,0
+llama2-7b-nm50,wanda,70,1,MACKO-SpMV official,18.05,2.308443423319931,21,0,0
+llama2-7b-nm50,wanda,70,1,Tiled-CSL (harness),24.192,1.572940674349125,21,0,0
+llama2-7b-nm50,wanda,70,1,bitmap (harness),21.465,1.7226804123711341,21,0,0
+llama2-7b-nm50,wanda,70,1,K1 (best),17.211,2.2505050505050503,21,0,0
+llama2-7b-nm50,wanda,70,1,K2 (le2of4),15.596,2.3634906386252883,21,0,0
+llama2-7b-nm50,wanda,70,1,K2-w4 (le2of4),8.769,4.223575367647059,21,0,0
+llama2-7b-nm50,wanda,70,1,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,70,1,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,70,8,cuBLAS,37.856,1.0,21,0,0
+llama2-7b-nm50,wanda,70,8,Flash-LLM official,28.67,1.4481508339376359,19,2,0
+llama2-7b-nm50,wanda,70,8,SpInfer official,21.12,1.9530562347188263,21,0,0
+llama2-7b-nm50,wanda,70,8,Sputnik fp16,33.54,1.1908169350029816,21,0,0
+llama2-7b-nm50,wanda,70,8,cuSPARSE CSR ALG3,54.46,0.7333822989349981,21,0,0
+llama2-7b-nm50,wanda,70,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,70,8,Tiled-CSL (harness),24.296,1.6084624553039333,21,0,0
+llama2-7b-nm50,wanda,70,8,bitmap (harness),21.543,1.7665264142122488,21,0,0
+llama2-7b-nm50,wanda,70,8,K1 (best),22.213,2.1231668258695287,21,0,0
+llama2-7b-nm50,wanda,70,8,K2 (le2of4),15.675,2.4206958301355845,21,0,0
+llama2-7b-nm50,wanda,70,8,K2-w4 (le2of4),8.842,4.305115643158255,21,0,0
+llama2-7b-nm50,wanda,70,8,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,70,8,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,70,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm50,wanda,70,32,Flash-LLM official,30.72,1.4648092815533156,20,1,0
+llama2-7b-nm50,wanda,70,32,SpInfer official,21.73,1.9841860465116277,21,0,0
+llama2-7b-nm50,wanda,70,32,Sputnik fp16,34.82,1.2346274415239933,21,0,0
+llama2-7b-nm50,wanda,70,32,cuSPARSE CSR ALG3,198.37,0.21318578261277316,21,0,0
+llama2-7b-nm50,wanda,70,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,70,32,Tiled-CSL (harness),25.92,1.5049504950495047,21,0,0
+llama2-7b-nm50,wanda,70,32,bitmap (harness),24.222,1.6141559142015516,21,0,0
+llama2-7b-nm50,wanda,70,32,K1 (best),56.241,0.8316484643826539,21,0,0
+llama2-7b-nm50,wanda,70,32,K2 (le2of4),17.644,2.206896551724138,21,0,0
+llama2-7b-nm50,wanda,70,32,K2-w4 (le2of4),11.631,3.3628899835796386,21,0,0
+llama2-7b-nm50,wanda,70,32,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,70,32,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,80,1,cuBLAS,36.851,1.0,21,0,0
+llama2-7b-nm50,wanda,80,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm50,wanda,80,1,SpInfer official,,,0,0,0
+llama2-7b-nm50,wanda,80,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm50,wanda,80,1,cuSPARSE CSR ALG3,31.74,1.2774234693877553,21,0,0
+llama2-7b-nm50,wanda,80,1,MACKO-SpMV official,14.34,2.819141449683322,21,0,0
+llama2-7b-nm50,wanda,80,1,Tiled-CSL (harness),17.019,2.1762795914752937,21,0,0
+llama2-7b-nm50,wanda,80,1,bitmap (harness),20.281,1.825504022246499,21,0,0
+llama2-7b-nm50,wanda,80,1,K1 (best),13.084,2.911281403065255,21,0,0
+llama2-7b-nm50,wanda,80,1,K2 (le2of4),12.004,3.100168208578637,21,0,0
+llama2-7b-nm50,wanda,80,1,K2-w4 (le2of4),7.968,4.657544659825161,21,0,0
+llama2-7b-nm50,wanda,80,1,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,80,1,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,80,8,cuBLAS,37.786,1.0,21,0,0
+llama2-7b-nm50,wanda,80,8,Flash-LLM official,21.759999999999998,1.9501953124999998,20,1,0
+llama2-7b-nm50,wanda,80,8,SpInfer official,18.37,2.2940838598506605,21,0,0
+llama2-7b-nm50,wanda,80,8,Sputnik fp16,24.58,1.6248982912937349,21,0,0
+llama2-7b-nm50,wanda,80,8,cuSPARSE CSR ALG3,39.71,1.0163835561362953,21,0,0
+llama2-7b-nm50,wanda,80,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,80,8,Tiled-CSL (harness),17.183,2.2251928626111535,21,0,0
+llama2-7b-nm50,wanda,80,8,bitmap (harness),20.309,1.8704693998811646,21,0,0
+llama2-7b-nm50,wanda,80,8,K1 (best),15.872,2.7333622685185186,21,0,0
+llama2-7b-nm50,wanda,80,8,K2 (le2of4),12.084,3.165245737211635,21,0,0
+llama2-7b-nm50,wanda,80,8,K2-w4 (le2of4),8.048,4.742218875502008,21,0,0
+llama2-7b-nm50,wanda,80,8,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,80,8,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,80,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm50,wanda,80,32,Flash-LLM official,23.555,1.8987978628673194,20,1,0
+llama2-7b-nm50,wanda,80,32,SpInfer official,19.62,2.19218910585817,21,0,0
+llama2-7b-nm50,wanda,80,32,Sputnik fp16,26.62,1.6788665879574969,21,0,0
+llama2-7b-nm50,wanda,80,32,cuSPARSE CSR ALG3,141.47,0.3018894628830231,21,0,0
+llama2-7b-nm50,wanda,80,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,80,32,Tiled-CSL (harness),19.456,2.0081048990759385,21,0,0
+llama2-7b-nm50,wanda,80,32,bitmap (harness),23.467,1.6656960561812186,21,0,0
+llama2-7b-nm50,wanda,80,32,K1 (best),40.107,1.142768959435626,21,0,0
+llama2-7b-nm50,wanda,80,32,K2 (le2of4),14.411,2.736042750667979,21,0,0
+llama2-7b-nm50,wanda,80,32,K2-w4 (le2of4),11.36,3.4359381898454746,21,0,0
+llama2-7b-nm50,wanda,80,32,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,80,32,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,90,1,cuBLAS,36.851,1.0,21,0,0
+llama2-7b-nm50,wanda,90,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm50,wanda,90,1,SpInfer official,,,0,0,0
+llama2-7b-nm50,wanda,90,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm50,wanda,90,1,cuSPARSE CSR ALG3,24.19,1.7065817409766453,21,0,0
+llama2-7b-nm50,wanda,90,1,MACKO-SpMV official,11.26,3.9248046874999996,21,0,0
+llama2-7b-nm50,wanda,90,1,Tiled-CSL (harness),13.134,2.935558572227102,21,0,0
+llama2-7b-nm50,wanda,90,1,bitmap (harness),19.24,1.9137904107449633,21,0,0
+llama2-7b-nm50,wanda,90,1,K1 (best),9.863,4.110999553770638,21,0,0
+llama2-7b-nm50,wanda,90,1,K2 (le2of4),8.579,4.312580456407256,21,0,0
+llama2-7b-nm50,wanda,90,1,K2-w4 (le2of4),7.056,5.2352606095129595,21,0,0
+llama2-7b-nm50,wanda,90,1,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,90,1,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,90,8,cuBLAS,37.856,1.0,21,0,0
+llama2-7b-nm50,wanda,90,8,Flash-LLM official,14.785,3.0007513148009015,20,1,0
+llama2-7b-nm50,wanda,90,8,SpInfer official,16.38,2.462392108508015,21,0,0
+llama2-7b-nm50,wanda,90,8,Sputnik fp16,16.48,2.7852161785216176,21,0,0
+llama2-7b-nm50,wanda,90,8,cuSPARSE CSR ALG3,24.48,1.6442980650473447,21,0,0
+llama2-7b-nm50,wanda,90,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,90,8,Tiled-CSL (harness),13.202,2.992239467849224,21,0,0
+llama2-7b-nm50,wanda,90,8,bitmap (harness),19.311,1.9595870512554474,21,0,0
+llama2-7b-nm50,wanda,90,8,K1 (best),12.68,3.75183349851338,21,0,0
+llama2-7b-nm50,wanda,90,8,K2 (le2of4),8.664,4.386192517085602,21,0,0
+llama2-7b-nm50,wanda,90,8,K2-w4 (le2of4),7.118,5.335498446766451,21,0,0
+llama2-7b-nm50,wanda,90,8,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,90,8,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,wanda,90,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm50,wanda,90,32,Flash-LLM official,18.785,2.441002440275086,20,1,0
+llama2-7b-nm50,wanda,90,32,SpInfer official,18.53,2.316332067281606,21,0,0
+llama2-7b-nm50,wanda,90,32,Sputnik fp16,18.18,2.723404255319149,21,0,0
+llama2-7b-nm50,wanda,90,32,cuSPARSE CSR ALG3,81.6,0.5268022181146026,21,0,0
+llama2-7b-nm50,wanda,90,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,wanda,90,32,Tiled-CSL (harness),16.035,2.4298738603721746,21,0,0
+llama2-7b-nm50,wanda,90,32,bitmap (harness),22.734,1.7178174112661133,21,0,0
+llama2-7b-nm50,wanda,90,32,K1 (best),29.315,1.6020420766602164,21,0,0
+llama2-7b-nm50,wanda,90,32,K2 (le2of4),13.559,3.3804187299105206,21,0,0
+llama2-7b-nm50,wanda,90,32,K2-w4 (le2of4),10.989,3.553282805223267,21,0,0
+llama2-7b-nm50,wanda,90,32,K0 (2:4),,,0,0,0
+llama2-7b-nm50,wanda,90,32,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,cuBLAS,36.842,1.0,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,SpInfer official,,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,cuSPARSE CSR ALG3,62.66,0.6439321165545949,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,MACKO-SpMV official,29.7,1.4593023255813953,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,Tiled-CSL (harness),39.014,0.9599937326996397,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,bitmap (harness),25.239,1.463571940441118,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,K1 (best),23.672,1.558372191606613,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,K2 (le2of4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,K2-w4 (le2of4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,K0 (2:4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,1,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,cuBLAS,37.888,1.0,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,Flash-LLM official,,,0,21,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,SpInfer official,43.665,1.5671740790285438,18,0,3
+llama2-7b-nm50,sparsegpt_retrained,50,8,Sputnik fp16,74.75,0.6054503798384179,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,cuSPARSE CSR ALG3,125.89,0.3677092916283348,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,Tiled-CSL (harness),39.098,0.9840104166666668,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,bitmap (harness),25.299,1.5007546270553658,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,K1 (best),28.311,1.4691290824261276,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,K2 (le2of4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,K2-w4 (le2of4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,K0 (2:4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,8,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,Flash-LLM official,,,0,21,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,SpInfer official,45.12,1.5786444169442733,18,0,3
+llama2-7b-nm50,sparsegpt_retrained,50,32,Sputnik fp16,76.83,0.6074967686342094,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,cuSPARSE CSR ALG3,325.31,0.1301527773508346,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,Tiled-CSL (harness),40.448,0.9819071891796411,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,bitmap (harness),27.106,1.4390532544378698,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,K1 (best),72.277,0.665982063394263,21,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,K2 (le2of4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,K2-w4 (le2of4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,K0 (2:4),,,0,0,0
+llama2-7b-nm50,sparsegpt_retrained,50,32,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,cuBLAS,36.848,1.0,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,Flash-LLM official,,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,SpInfer official,,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,Sputnik fp16,,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,cuSPARSE CSR ALG3,41.98,0.9680800381133874,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,MACKO-SpMV official,21.5,2.1555989583333335,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,Tiled-CSL (harness),24.818,1.5291237968801858,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,bitmap (harness),21.543,1.7199401141573876,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,K1 (best),16.62,2.24786376953125,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,K2 (le2of4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,K2-w4 (le2of4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,K0 (2:4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,1,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,cuBLAS,37.859,1.0,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,Flash-LLM official,46.08,1.506118815505011,18,3,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,SpInfer official,21.12,1.953125,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,Sputnik fp16,59.3,0.7533006412674461,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,cuSPARSE CSR ALG3,104.29,0.47620176353465443,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,Tiled-CSL (harness),24.832,1.5628257093225246,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,bitmap (harness),21.583,1.7640522875816993,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,K1 (best),21.386,2.090081139261467,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,K2 (le2of4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,K2-w4 (le2of4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,K0 (2:4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,8,cuSPARSELt (2:4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,cuBLAS,38.912,1.0,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,Flash-LLM official,47.615,1.4998891878812537,18,3,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,SpInfer official,21.79,1.9841860465116277,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,Sputnik fp16,62.46,0.811277658815132,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,cuSPARSE CSR ALG3,218.11,0.20107916850950905,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,MACKO-SpMV official,,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,Tiled-CSL (harness),26.028,1.5084522332506203,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,bitmap (harness),24.174,1.611730108105869,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,K1 (best),54.469,0.8006419620995453,21,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,K2 (le2of4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,K2-w4 (le2of4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,K0 (2:4),,,0,0,0
+llama2-7b-nm70,sparsegpt_retrained,70,32,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,50,1,cuBLAS,36.762,1.0,18,0,0
+opt-6.7b,wanda,50,1,Flash-LLM official,,,0,0,0
+opt-6.7b,wanda,50,1,SpInfer official,,,0,0,0
+opt-6.7b,wanda,50,1,Sputnik fp16,,,0,0,0
+opt-6.7b,wanda,50,1,cuSPARSE CSR ALG3,62.56,0.6414505283381364,18,0,0
+opt-6.7b,wanda,50,1,MACKO-SpMV official,27.65,1.4548265304719687,18,0,0
+opt-6.7b,wanda,50,1,Tiled-CSL (harness),38.218,0.9650591972278371,18,0,0
+opt-6.7b,wanda,50,1,bitmap (harness),24.959000000000003,1.4741949713277458,18,0,0
+opt-6.7b,wanda,50,1,K1 (best),23.636499999999998,1.5574150569320055,18,0,0
+opt-6.7b,wanda,50,1,K2 (le2of4),23.15,1.5893644617380027,18,0,0
+opt-6.7b,wanda,50,1,K2-w4 (le2of4),9.726500000000001,3.7868282505113644,18,0,0
+opt-6.7b,wanda,50,1,K0 (2:4),22.046,1.6712782364147691,18,0,0
+opt-6.7b,wanda,50,1,cuSPARSELt (2:4),29.6885,1.2410529037872546,18,0,0
+opt-6.7b,wanda,50,8,cuBLAS,37.786,1.0,18,0,0
+opt-6.7b,wanda,50,8,Flash-LLM official,,,0,18,0
+opt-6.7b,wanda,50,8,SpInfer official,26.82,1.5003756574004508,15,0,3
+opt-6.7b,wanda,50,8,Sputnik fp16,47.1,0.8479830148619957,18,0,0
+opt-6.7b,wanda,50,8,cuSPARSE CSR ALG3,85.2,0.46877936855448477,18,0,0
+opt-6.7b,wanda,50,8,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,50,8,Tiled-CSL (harness),38.3825,0.9892917921193873,18,0,0
+opt-6.7b,wanda,50,8,bitmap (harness),25.088,1.5115609248739899,18,0,0
+opt-6.7b,wanda,50,8,K1 (best),26.405,1.4803817219696151,18,0,0
+opt-6.7b,wanda,50,8,K2 (le2of4),23.251,1.6284890972431292,18,0,0
+opt-6.7b,wanda,50,8,K2-w4 (le2of4),9.792,3.866830065359477,18,0,0
+opt-6.7b,wanda,50,8,K0 (2:4),22.106,1.7094256904250773,18,0,0
+opt-6.7b,wanda,50,8,cuSPARSELt (2:4),29.688,1.275003374274531,18,0,0
+opt-6.7b,wanda,50,32,cuBLAS,38.912,1.0,18,0,0
+opt-6.7b,wanda,50,32,Flash-LLM official,,,0,18,0
+opt-6.7b,wanda,50,32,SpInfer official,27.84,1.5428571428571427,15,0,3
+opt-6.7b,wanda,50,32,Sputnik fp16,49.15,0.8594099694811801,18,0,0
+opt-6.7b,wanda,50,32,cuSPARSE CSR ALG3,313.40999999999997,0.13510620756128489,18,0,0
+opt-6.7b,wanda,50,32,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,50,32,Tiled-CSL (harness),39.669,0.9821178444434895,18,0,0
+opt-6.7b,wanda,50,32,bitmap (harness),26.9765,1.445329789035195,18,0,0
+opt-6.7b,wanda,50,32,K1 (best),61.7375,0.6670898744674159,18,0,0
+opt-6.7b,wanda,50,32,K2 (le2of4),24.6275,1.5832112630208333,18,0,0
+opt-6.7b,wanda,50,32,K2-w4 (le2of4),12.075,3.223326728546099,18,0,0
+opt-6.7b,wanda,50,32,K0 (2:4),23.955,1.6272320495128172,18,0,0
+opt-6.7b,wanda,50,32,cuSPARSELt (2:4),29.692999999999998,1.3107752899558918,18,0,0
+opt-6.7b,wanda,60,1,cuBLAS,36.84,1.0,18,0,0
+opt-6.7b,wanda,60,1,Flash-LLM official,,,0,0,0
+opt-6.7b,wanda,60,1,SpInfer official,,,0,0,0
+opt-6.7b,wanda,60,1,Sputnik fp16,,,0,0,0
+opt-6.7b,wanda,60,1,cuSPARSE CSR ALG3,52.22,0.7672347759479128,18,0,0
+opt-6.7b,wanda,60,1,MACKO-SpMV official,22.53,1.7789613848202397,18,0,0
+opt-6.7b,wanda,60,1,Tiled-CSL (harness),31.1465,1.186807847955343,18,0,0
+opt-6.7b,wanda,60,1,bitmap (harness),22.8935,1.6139520616975593,18,0,0
+opt-6.7b,wanda,60,1,K1 (best),19.992,1.8432717965068266,18,0,0
+opt-6.7b,wanda,60,1,K2 (le2of4),19.0325,1.9331124783088816,18,0,0
+opt-6.7b,wanda,60,1,K2-w4 (le2of4),9.421,3.92087450051761,18,0,0
+opt-6.7b,wanda,60,1,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,60,1,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,60,8,cuBLAS,37.818,1.0,18,0,0
+opt-6.7b,wanda,60,8,Flash-LLM official,35.84,1.1143973214285712,15,3,0
+opt-6.7b,wanda,60,8,SpInfer official,23.55,1.6972399150743098,15,0,3
+opt-6.7b,wanda,60,8,Sputnik fp16,41.98,0.9514054311576942,18,0,0
+opt-6.7b,wanda,60,8,cuSPARSE CSR ALG3,68.93,0.5794284056288987,18,0,0
+opt-6.7b,wanda,60,8,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,60,8,Tiled-CSL (harness),31.36,1.2131505441936623,18,0,0
+opt-6.7b,wanda,60,8,bitmap (harness),22.9915,1.6487477092241907,18,0,0
+opt-6.7b,wanda,60,8,K1 (best),22.430500000000002,1.7374471215743976,18,0,0
+opt-6.7b,wanda,60,8,K2 (le2of4),19.104,1.9818525123256059,18,0,0
+opt-6.7b,wanda,60,8,K2-w4 (le2of4),9.503,4.001210505047469,18,0,0
+opt-6.7b,wanda,60,8,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,60,8,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,60,32,cuBLAS,38.912,1.0,18,0,0
+opt-6.7b,wanda,60,32,Flash-LLM official,37.89,1.1282660332541568,15,3,0
+opt-6.7b,wanda,60,32,SpInfer official,24.58,1.7367778681855166,15,0,3
+opt-6.7b,wanda,60,32,Sputnik fp16,44.175,0.9566150446070107,18,0,0
+opt-6.7b,wanda,60,32,cuSPARSE CSR ALG3,254.89999999999998,0.16603263001019686,18,0,0
+opt-6.7b,wanda,60,32,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,60,32,Tiled-CSL (harness),32.768,1.1908434503336902,18,0,0
+opt-6.7b,wanda,60,32,bitmap (harness),25.249000000000002,1.5435144783815946,18,0,0
+opt-6.7b,wanda,60,32,K1 (best),56.7795,0.7332007073386384,18,0,0
+opt-6.7b,wanda,60,32,K2 (le2of4),21.102,1.8557802365509346,18,0,0
+opt-6.7b,wanda,60,32,K2-w4 (le2of4),11.9685,3.2614353189226257,18,0,0
+opt-6.7b,wanda,60,32,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,60,32,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,70,1,cuBLAS,36.835,1.0,18,0,0
+opt-6.7b,wanda,70,1,Flash-LLM official,,,0,0,0
+opt-6.7b,wanda,70,1,SpInfer official,,,0,0,0
+opt-6.7b,wanda,70,1,Sputnik fp16,,,0,0,0
+opt-6.7b,wanda,70,1,cuSPARSE CSR ALG3,41.98,0.9542853637835292,18,0,0
+opt-6.7b,wanda,70,1,MACKO-SpMV official,17.634999999999998,2.299253302699598,18,0,0
+opt-6.7b,wanda,70,1,Tiled-CSL (harness),24.224,1.5230553888959062,18,0,0
+opt-6.7b,wanda,70,1,bitmap (harness),21.346,1.725411987974422,18,0,0
+opt-6.7b,wanda,70,1,K1 (best),16.345,2.251269501376568,18,0,0
+opt-6.7b,wanda,70,1,K2 (le2of4),15.591,2.363052002314071,18,0,0
+opt-6.7b,wanda,70,1,K2-w4 (le2of4),8.775,4.215947269607022,18,0,0
+opt-6.7b,wanda,70,1,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,70,1,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,70,8,cuBLAS,37.786,1.0,18,0,0
+opt-6.7b,wanda,70,8,Flash-LLM official,27.65,1.444484629294756,15,3,0
+opt-6.7b,wanda,70,8,SpInfer official,20.48,1.950927734375,16,0,2
+opt-6.7b,wanda,70,8,Sputnik fp16,32.77,1.2187976808056147,18,0,0
+opt-6.7b,wanda,70,8,cuSPARSE CSR ALG3,54.27,0.7359498802284871,18,0,0
+opt-6.7b,wanda,70,8,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,70,8,Tiled-CSL (harness),24.375,1.5579928494682154,18,0,0
+opt-6.7b,wanda,70,8,bitmap (harness),21.445,1.7687601894817422,18,0,0
+opt-6.7b,wanda,70,8,K1 (best),18.741,2.1301105327608494,18,0,0
+opt-6.7b,wanda,70,8,K2 (le2of4),15.662,2.41660271169097,18,0,0
+opt-6.7b,wanda,70,8,K2-w4 (le2of4),8.841999999999999,4.302767697926686,18,0,0
+opt-6.7b,wanda,70,8,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,70,8,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,70,32,cuBLAS,38.912,1.0,18,0,0
+opt-6.7b,wanda,70,32,Flash-LLM official,29.7,1.4373737373737374,15,3,0
+opt-6.7b,wanda,70,32,SpInfer official,21.52,1.9830413940532485,16,0,2
+opt-6.7b,wanda,70,32,Sputnik fp16,34.82,1.2144910868315124,18,0,0
+opt-6.7b,wanda,70,32,cuSPARSE CSR ALG3,198.66,0.21277559649652672,18,0,0
+opt-6.7b,wanda,70,32,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,70,32,Tiled-CSL (harness),25.975,1.5022778969943262,18,0,0
+opt-6.7b,wanda,70,32,bitmap (harness),24.123,1.614572329151188,18,0,0
+opt-6.7b,wanda,70,32,K1 (best),49.2705,0.8196955623916066,18,0,0
+opt-6.7b,wanda,70,32,K2 (le2of4),17.636499999999998,2.210281170122124,18,0,0
+opt-6.7b,wanda,70,32,K2-w4 (le2of4),11.626000000000001,3.3592655806358884,18,0,0
+opt-6.7b,wanda,70,32,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,70,32,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,80,1,cuBLAS,36.851,1.0,18,0,0
+opt-6.7b,wanda,80,1,Flash-LLM official,,,0,0,0
+opt-6.7b,wanda,80,1,SpInfer official,,,0,0,0
+opt-6.7b,wanda,80,1,Sputnik fp16,,,0,0,0
+opt-6.7b,wanda,80,1,cuSPARSE CSR ALG3,31.74,1.2676078680203045,18,0,0
+opt-6.7b,wanda,80,1,MACKO-SpMV official,14.34,2.8041345480028035,18,0,0
+opt-6.7b,wanda,80,1,Tiled-CSL (harness),16.981,2.170450798644446,18,0,0
+opt-6.7b,wanda,80,1,bitmap (harness),20.1515,1.8298326629922042,18,0,0
+opt-6.7b,wanda,80,1,K1 (best),12.709,2.9092151132686936,18,0,0
+opt-6.7b,wanda,80,1,K2 (le2of4),11.947,3.084577949320356,18,0,0
+opt-6.7b,wanda,80,1,K2-w4 (le2of4),7.968,4.6489207847132565,18,0,0
+opt-6.7b,wanda,80,1,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,80,1,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,80,8,cuBLAS,37.8625,1.0,18,0,0
+opt-6.7b,wanda,80,8,Flash-LLM official,20.64,1.9501953124999998,15,3,0
+opt-6.7b,wanda,80,8,SpInfer official,17.54,2.2940838598506605,17,0,1
+opt-6.7b,wanda,80,8,Sputnik fp16,24.58,1.626832829017303,18,0,0
+opt-6.7b,wanda,80,8,cuSPARSE CSR ALG3,39.2,1.018877551020408,18,0,0
+opt-6.7b,wanda,80,8,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,80,8,Tiled-CSL (harness),17.107,2.219510115984748,18,0,0
+opt-6.7b,wanda,80,8,bitmap (harness),20.21,1.8754195588137195,18,0,0
+opt-6.7b,wanda,80,8,K1 (best),14.691500000000001,2.740815763201058,18,0,0
+opt-6.7b,wanda,80,8,K2 (le2of4),12.004,3.1571697905000127,18,0,0
+opt-6.7b,wanda,80,8,K2-w4 (le2of4),8.043,4.7350333685399395,18,0,0
+opt-6.7b,wanda,80,8,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,80,8,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,80,32,cuBLAS,38.912,1.0,18,0,0
+opt-6.7b,wanda,80,32,Flash-LLM official,22.53,1.8974700399467377,15,3,0
+opt-6.7b,wanda,80,32,SpInfer official,19.49,2.19218910585817,17,0,1
+opt-6.7b,wanda,80,32,Sputnik fp16,26.515,1.610921393235159,18,0,0
+opt-6.7b,wanda,80,32,cuSPARSE CSR ALG3,142.34,0.3001153163939442,18,0,0
+opt-6.7b,wanda,80,32,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,80,32,Tiled-CSL (harness),19.491500000000002,2.005153306348377,18,0,0
+opt-6.7b,wanda,80,32,bitmap (harness),23.365000000000002,1.6672886012440957,18,0,0
+opt-6.7b,wanda,80,32,K1 (best),38.997,1.0228292995993917,18,0,0
+opt-6.7b,wanda,80,32,K2 (le2of4),14.4145,2.703536441325644,18,0,0
+opt-6.7b,wanda,80,32,K2-w4 (le2of4),11.344,3.44004621814062,18,0,0
+opt-6.7b,wanda,80,32,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,80,32,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,90,1,cuBLAS,36.798500000000004,1.0,18,0,0
+opt-6.7b,wanda,90,1,Flash-LLM official,,,0,0,0
+opt-6.7b,wanda,90,1,SpInfer official,,,0,0,0
+opt-6.7b,wanda,90,1,Sputnik fp16,,,0,0,0
+opt-6.7b,wanda,90,1,cuSPARSE CSR ALG3,24.26,1.6869217830109335,18,0,0
+opt-6.7b,wanda,90,1,MACKO-SpMV official,11.149999999999999,3.90185546875,18,0,0
+opt-6.7b,wanda,90,1,Tiled-CSL (harness),12.514,2.9485971219178504,18,0,0
+opt-6.7b,wanda,90,1,bitmap (harness),19.243000000000002,1.9149222102428172,18,0,0
+opt-6.7b,wanda,90,1,K1 (best),9.2035,4.1129428858835375,18,0,0
+opt-6.7b,wanda,90,1,K2 (le2of4),8.5715,4.3049287773749905,18,0,0
+opt-6.7b,wanda,90,1,K2-w4 (le2of4),7.061999999999999,5.224275740056235,18,0,0
+opt-6.7b,wanda,90,1,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,90,1,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,90,8,cuBLAS,37.786,1.0,18,0,0
+opt-6.7b,wanda,90,8,Flash-LLM official,14.05,3.0007513148009015,17,1,0
+opt-6.7b,wanda,90,8,SpInfer official,16.38,2.454072745147341,18,0,0
+opt-6.7b,wanda,90,8,Sputnik fp16,16.415,2.4383394383394386,18,0,0
+opt-6.7b,wanda,90,8,cuSPARSE CSR ALG3,24.435000000000002,1.6725082006588576,18,0,0
+opt-6.7b,wanda,90,8,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,90,8,Tiled-CSL (harness),12.571,3.011225983802234,18,0,0
+opt-6.7b,wanda,90,8,bitmap (harness),19.296,1.9610085867741043,18,0,0
+opt-6.7b,wanda,90,8,K1 (best),11.0845,3.7269861040645864,18,0,0
+opt-6.7b,wanda,90,8,K2 (le2of4),8.6475,4.385297958396562,18,0,0
+opt-6.7b,wanda,90,8,K2-w4 (le2of4),7.1175,5.322408732012988,18,0,0
+opt-6.7b,wanda,90,8,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,90,8,cuSPARSELt (2:4),,,0,0,0
+opt-6.7b,wanda,90,32,cuBLAS,38.912,1.0,18,0,0
+opt-6.7b,wanda,90,32,Flash-LLM official,18.05,2.424468696151637,17,1,0
+opt-6.7b,wanda,90,32,SpInfer official,18.64,2.304123711340206,18,0,0
+opt-6.7b,wanda,90,32,Sputnik fp16,17.73,2.5049668260887494,18,0,0
+opt-6.7b,wanda,90,32,cuSPARSE CSR ALG3,81.68,0.5214725165554812,18,0,0
+opt-6.7b,wanda,90,32,MACKO-SpMV official,,,0,0,0
+opt-6.7b,wanda,90,32,Tiled-CSL (harness),15.992,2.4365685660613647,18,0,0
+opt-6.7b,wanda,90,32,bitmap (harness),22.6685,1.7180070409534083,18,0,0
+opt-6.7b,wanda,90,32,K1 (best),26.110500000000002,1.5868199983688118,18,0,0
+opt-6.7b,wanda,90,32,K2 (le2of4),12.4115,3.3751409489114406,18,0,0
+opt-6.7b,wanda,90,32,K2-w4 (le2of4),10.968,3.557999295190869,18,0,0
+opt-6.7b,wanda,90,32,K0 (2:4),,,0,0,0
+opt-6.7b,wanda,90,32,cuSPARSELt (2:4),,,0,0,0

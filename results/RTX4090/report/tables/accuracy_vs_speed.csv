@@ -1,0 +1,25 @@
+model,sparsity,dense_line,wanda,wanda_le2of4,wanda_le2of4_perm,wanda_tilebal,wanda_le2of4_tilebal,sgpt,sgpt_le2of4,sgpt_2of4,K1_N1_speedup_wanda,K2_N8_speedup_le2of4,K2w4_N8_speedup_le2of4
+llama2-7b-nm50,50,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",5.92,7.31,7.07,-,-,5.84,6.72,6.72,1.5613722998729351,1.6295213109113584,3.869281045751634
+llama2-7b-nm50,55,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",6.05,7.31,7.08,-,-,5.89,6.73,-,,,
+llama2-7b-nm50,60,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",6.40,7.44,7.20,6.36,7.33,6.06,6.75,-,1.847272362615323,1.9818525123256059,4.020601040671127
+llama2-7b-nm50,65,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",7.30,8.43,8.11,-,-,6.46,7.10,-,,,
+llama2-7b-nm50,70,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",10.23,12.37,11.31,12.27,12.57,7.61,8.53,-,2.2505050505050503,2.4206958301355845,4.305115643158255
+llama2-7b-nm50,75,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",25.79,30.13,27.44,-,-,11.54,12.41,-,,,
+llama2-7b-nm50,80,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",140.17,150.73,147.48,183.68,208.88,-,-,-,2.911281403065255,3.165245737211635,4.742218875502008
+llama2-7b-nm50,90,"dense ppl = 5.843; magnitude 2:4 (50%, structured reference) ppl = 8.349  (the 'dense' base of this tag is the released 50%-sparse SparseGPT+retrained checkpoint; Llama-2-7b dense is 5.47 on this protocol)",2785.86,3048.43,-,3810.05,4468.80,-,-,-,4.110999553770638,4.386192517085602,5.335498446766451
+opt-1.3b,50,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",19.09,26.78,-,21.41,26.78,-,-,-,,,
+opt-1.3b,55,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",21.40,28.47,-,-,-,-,-,-,,,
+opt-1.3b,60,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",25.55,33.26,-,37.46,35.54,-,-,-,,,
+opt-1.3b,65,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",35.62,46.26,-,-,-,-,-,-,,,
+opt-1.3b,70,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",68.12,95.81,-,182.28,171.91,-,-,-,,,
+opt-1.3b,75,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",251.32,298.90,-,-,-,-,-,-,,,
+opt-1.3b,80,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",1911.28,1673.17,-,3655.80,3285.06,-,-,-,,,
+opt-1.3b,90,"dense ppl = 14.624; magnitude 2:4 (50%, structured reference) ppl = 429.321",7705.93,6356.84,-,9388.71,8302.66,-,-,-,,,
+opt-6.7b,50,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",12.39,15.82,15.02,13.80,15.82,11.55,13.12,13.12,1.5574150569320055,1.6284890972431292,3.866830065359477
+opt-6.7b,55,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",13.22,16.47,15.72,-,-,11.96,13.26,-,,,
+opt-6.7b,60,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",15.00,18.74,17.83,29.89,19.44,12.58,13.84,-,1.8432717965068266,1.9818525123256059,4.001210505047469
+opt-6.7b,65,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",22.96,36.97,34.82,-,-,13.66,15.18,-,,,
+opt-6.7b,70,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",284.95,375.27,362.70,352.65,214.20,16.25,18.47,-,2.251269501376568,2.41660271169097,4.302767697926686
+opt-6.7b,75,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",1612.93,1331.05,1615.81,-,-,25.32,30.42,-,,,
+opt-6.7b,80,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",5919.33,6612.64,5731.17,5124.10,5104.31,-,-,-,2.9092151132686936,3.1571697905000127,4.7350333685399395
+opt-6.7b,90,"dense ppl = 10.860; magnitude 2:4 (50%, structured reference) ppl = 263.238",7126.25,6850.64,-,6188.01,7654.33,-,-,-,4.1129428858835375,4.385297958396562,5.322408732012988

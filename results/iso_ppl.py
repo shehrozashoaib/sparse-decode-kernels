@@ -92,7 +92,7 @@ def rd(p):
     p = os.path.join(ROOT, p)
     return pd.read_csv(p) if os.path.exists(p) else None
 
-parts = [rd(f"results/{t}.csv") for t in ["FULL_wanda", "FULL_le2of4", "ISO_wanda", "ISO_le2of4", "ISO_sgpt", "ISO_sgpt_le2of4"]]
+parts = [rd(f"results/{t}.csv") for t in ["FULL_wanda", "FULL_le2of4", "ISO_wanda", "ISO_le2of4", "ISO_sgpt", "ISO_sgpt_le2of4", "FULL_2of4", "ISO_sgpt_2of4"]]
 H = pd.concat([d for d in parts if d is not None], ignore_index=True)
 H = H[H["pass"].astype(int) == 1].copy()
 H["model_tag"] = H["model"].str.split(":").str[0]
@@ -132,6 +132,9 @@ def T_official_best(model, method, sp, N):
     return per_token(best, model), best["kernel"].map(OFFICIAL_NAMES).value_counts().to_dict()
 
 def T_cusparselt(model, method, N):
+    T = T_harness(model, ["cusparselt_24"], method, 0.5, N)   # harness plugin first (cuSPARSELt 0.8.0, N padded to a multiple of 8)
+    if T is not None:
+        return T
     if B is None:
         return None
     for k in ["cusparselt_24_best", "cusparselt_24"]:

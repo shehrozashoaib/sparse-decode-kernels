@@ -1,9 +1,9 @@
-"""Three-GPU comparison (paper Section "Three GPUs"): results/MULTI_GPU.md and paper/gpu_*.tex from
+"""Three-GPU comparison (paper Section "Three GPUs"): results/MULTI_GPU.md and paper/gen/gpu_*.tex from
 {RTX4090,A6000,PRO6000}_synthetic_*.csv, *_E2E_decode.csv and <GPU>/baselines_synthetic.csv (all measured on the cluster).
 A missing file or row gives "--", so this can be re-run as results arrive.   usage: python results/make_multi_gpu.py"""
 import collections, csv, math, os
-R = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(R); PAPER = os.path.join(ROOT, "paper")
-GPUS = [("RTX4090", "RTX 4090", 956), ("A6000", "RTX A6000", 713), ("PRO6000", "RTX PRO 6000", 1644)]  # GB/s: microbench/logs_*/cpasync.txt
+R = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(R); PAPER = os.path.join(ROOT, "paper", "gen")
+GPUS = [("RTX4090", "RTX 4090", 956), ("A6000", "RTX A6000", 711), ("PRO6000", "RTX PRO 6000", 1644)]  # GB/s: microbench/logs_*/cpasync.txt
 Ns = [1, 8, 32]
 
 

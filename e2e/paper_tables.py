@@ -1,4 +1,4 @@
-"""LaTeX tables for the paper's whole-model section, from results/E2E_decode.csv and E2E_breakdown.csv -> paper/e2e_tables.tex.
+"""(Workstation version; the paper now uses results/make_paper.py.) LaTeX tables for the whole-model section, from results/E2E_decode.csv and E2E_breakdown.csv -> paper/e2e_tables.tex.
 Also prints the summary numbers quoted in the text (speedups, accuracy-matched pairs, estimate-vs-measured range)."""
 import csv, json, os, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, "..", "results")

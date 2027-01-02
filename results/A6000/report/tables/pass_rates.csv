@@ -1,0 +1,55 @@
+source,kernel,rows,passed,wrong,crashed,max_rel_err_worst,mask_cases
+harness wanda,K1,1170,1170,0,0,1.05e-06,195
+harness wanda,K1-xsmem,1170,1170,0,0,1.163e-06,195
+harness wanda,Tiled-CSL (harness),1170,1170,0,0,6.1e-06,195
+harness wanda,bitmap (harness),1170,1170,0,0,6.1e-06,195
+harness wanda,cuBLAS,1170,1170,0,0,3.816e-05,195
+harness wanda,"cuSPARSE CSR (harness, best alg)",1170,1170,0,0,5.261e-06,195
+harness wanda,dense GEMM (harness),1170,1170,0,0,6.1e-06,195
+harness sparsegpt,K1,252,252,0,0,6.521e-07,42
+harness sparsegpt,K1-xsmem,252,252,0,0,6.521e-07,42
+harness sparsegpt,Tiled-CSL (harness),252,252,0,0,6.032e-06,42
+harness sparsegpt,bitmap (harness),252,252,0,0,6.032e-06,42
+harness sparsegpt,cuBLAS,252,252,0,0,2.389e-05,42
+harness sparsegpt,"cuSPARSE CSR (harness, best alg)",252,252,0,0,3.278e-06,42
+harness sparsegpt,dense GEMM (harness),252,252,0,0,6.032e-06,42
+harness le2of4,K0 (2:4 mma.sp),1170,1170,0,0,2.881e-06,195
+harness le2of4,K1,1170,1170,0,0,8.156e-07,195
+harness le2of4,K2,1170,1170,0,0,1.891e-06,195
+harness le2of4,K2-w4,1170,1170,0,0,2.771e-05,195
+harness le2of4,Tiled-CSL (harness),1170,1170,0,0,5.617e-06,195
+harness le2of4,bitmap (harness),1170,1170,0,0,5.556e-06,195
+harness le2of4,cuBLAS,1170,1170,0,0,3.046e-05,195
+harness 2of4,K0 (2:4 mma.sp),234,234,0,0,2.759e-06,39
+harness 2of4,K2,234,234,0,0,1.478e-06,39
+harness 2of4,K2-w4,234,234,0,0,2.401e-05,39
+harness 2of4,cuBLAS,234,234,0,0,3.041e-05,39
+harness 2of4,cuSPARSELt 2:4 (harness),234,234,0,0,0.0004596,39
+harness synth_iid,K1,150,150,0,0,6.515e-07,25
+harness synth_iid,K1-xsmem,150,150,0,0,6.811e-07,25
+harness synth_iid,Tiled-CSL (harness),150,150,0,0,4.927e-06,25
+harness synth_iid,bitmap (harness),150,150,0,0,4.927e-06,25
+harness synth_iid,cuBLAS,150,150,0,0,2.878e-05,25
+harness synth_iid,"cuSPARSE CSR (harness, best alg)",150,150,0,0,3.893e-06,25
+harness synth_iid,dense GEMM (harness),150,150,0,0,4.993e-06,25
+harness synth_le2of4,K0 (2:4 mma.sp),210,210,0,0,2.739e-06,20
+harness synth_le2of4,K1,210,210,0,0,6.767e-07,20
+harness synth_le2of4,K2,210,210,0,0,1.433e-06,20
+harness synth_le2of4,K2-w4,210,210,0,0,2.402e-06,20
+harness synth_le2of4,Tiled-CSL (harness),210,210,0,0,4.934e-06,20
+harness synth_le2of4,bitmap (harness),210,210,0,0,5.005e-06,20
+harness synth_le2of4,cuBLAS,210,210,0,0,2.923e-05,20
+harness tilebal,K1,1170,1170,0,0,1.348e-06,390
+harness tilebal,K2,585,585,0,0,1.644e-06,195
+harness tilebal,Tiled-CSL (harness),1170,1170,0,0,6.561e-06,390
+harness tilebal,bitmap (harness),1170,1170,0,0,6.561e-06,390
+harness tilebal,cuBLAS,1170,1170,0,0,4.221e-05,390
+official driver (real masks),CUTLASS 2:4 (torch),234,234,0,0,0.00089,78
+official driver (real masks),Flash-LLM official,1764,1227,537,0,0.0094,588
+official driver (real masks),Flash-LLM official (no reorder),1764,1224,540,0,0.0097,588
+official driver (real masks),MACKO-SpMV official,588,588,0,0,0.001,588
+official driver (real masks),SpInfer official,1764,1680,0,84,0.00097,588
+official driver (real masks),Sputnik fp16,2940,2940,0,0,0.00095,588
+official driver (real masks),cuBLAS (official driver),360,360,0,0,,60
+official driver (real masks),cuSPARSE CSR ALG3,3528,3528,0,0,0.001,588
+official driver (real masks),cuSPARSE SpMV,588,588,0,0,0.0034,588
