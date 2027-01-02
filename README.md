@@ -48,13 +48,15 @@ The same benchmarks on an RTX 4090, an RTX A6000 and an RTX PRO 6000, with cuSPA
 | data | RTX 4090 | RTX A6000 | RTX PRO 6000 |
 |---|---|---|---|
 | single layer, random masks (`results/<GPU>_synthetic_*.csv`) | done | done | done |
-| whole-model decode (`results/<GPU>_E2E_*.csv`) | done | done | LLaMA-2-7B without cuSPARSELt; rest pending |
-| real masks, our kernels (`results/<GPU>/{FULL,ISO}_*.csv`) | all but `ISO_sgpt_le2of4` | all but SparseGPT masks | pending |
-| published kernels | pending | random masks done, real masks pending | pending |
+| whole-model decode (`results/<GPU>_E2E_*.csv`) | done | done | done except cuSPARSELt on LLaMA-2-7B |
+| real masks, our kernels (`results/<GPU>/{FULL,ISO}_*.csv`) | done | done | queued |
+| bitmap and Tiled-CSL kernels (`results/<GPU>/FLASH_*.csv`) | done | done | queued |
+| published kernels (`results/<GPU>/baselines_*.csv`) | done | done | queued |
 
 `slurm/` has the job scripts (`slurm/masks/` re-creates the pruned masks and checks them against `weights/manifest*.json` and
-`weights/ppl_results.jsonl`). The harness plugins `flashllm_*` are not in these runs: they need `flash_llm/kernels.cuh`, which is not in the
-repository. Fixed on the way: `e2e/sparse_lib.py` kept a cuSPARSELt plan for the wrong batch size when N changed back to an earlier value.
+`weights/ppl_results.jsonl`). In `baselines_real.csv` and
+`synthetic_cusparselt.csv` the kernels `cusparselt_24` and `cusparselt_24_best` go through torch, which bundles cuSPARSELt 0.7.1: use the 0.8.0
+harness rows (`FULL_2of4.csv`, `ISO_sgpt_2of4.csv`, `<GPU>_synthetic_24.csv`) instead. The `cutlass_24` rows are not affected. Fixed on the way: `e2e/sparse_lib.py` kept a cuSPARSELt plan for the wrong batch size when N changed back to an earlier value.
 In the `*_E2E_decode.csv` files the column `roofline_ms_957GBps` uses the RTX 4090 bandwidth on every GPU.
 
 ## What is not in the repository, and how to get it back

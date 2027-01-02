@@ -25,7 +25,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BENCH = os.path.join(HERE, "bench")
+BENCH = os.environ.get("HARNESS_BENCH") or os.path.join(HERE, "bench")
 GPU_RUN = os.path.join(ROOT, "gpu_run.sh")
 RESULTS = os.path.join(ROOT, "results")
 

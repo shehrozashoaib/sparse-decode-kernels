@@ -61,3 +61,7 @@ baselines/cusparselt/lib_path.txt
 harness/bench_lt071
 microbench/build_*/
 paper/gpu_*.tex
+harness/bench_flash
+harness/build_flash/
+results/*/FLASH_smoke.csv
+flash_llm/flash_bench

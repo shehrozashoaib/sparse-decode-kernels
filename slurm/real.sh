@@ -1,7 +1,7 @@
 #!/bin/bash
 # Real-weight latency study on one GPU. usage: slurm/real.sh <GPU tag> <parts: w s bw bs>     (resumable; run from the repository root)
 # w: Wanda / retrained / 2:4 masks, s: SparseGPT masks, bw / bs: the published kernels on them. Output: results/<GPU tag>/*.csv, same names as the
-# workstation study. The flashllm_* plugins (our re-implementations) are left out: flash_llm/kernels.cuh is not in the repository.
+# workstation study. The flashllm_* plugins (our re-implementations) are measured by slurm/flash.sh.
 G=$1; shift; ROOT=${ROOT:-$SLURM_SUBMIT_DIR}; W=$HOME/sparse-weights/weights; O=$ROOT/results/$G; mkdir -p $O
 export GPU_LOCK=/tmp/gpu.$SLURM_JOB_ID.lock PYTHONDONTWRITEBYTECODE=1 PATH=$HOME/venvs/py312/bin:$PATH
 [ -d $ROOT/cudalib ] && BL=$ROOT/cudalib
